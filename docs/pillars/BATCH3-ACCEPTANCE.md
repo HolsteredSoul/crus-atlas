@@ -101,3 +101,18 @@ Evidence: [PM browser cases](evidence/pm/batch3-browser.cjs),
 
 Full screen-reader conformance, physical-device testing, independent anatomical
 validation and representative-device performance remain outside this batch.
+
+## Publication and handoff
+
+Committed as `c1dd0e6` and pushed to `origin/master` under the user's continued
+workflow authorization. Both build and deploy jobs in the
+[Pages run](https://github.com/HolsteredSoul/crus-atlas/actions/runs/42047418072)
+completed successfully. A fresh Chromium session on the public site verified
+mobile Search → structure reading → clinical card → Locate → return, plus Escape
+context retention. The live GLB checksum still matches the preserved model.
+No application page errors were recorded. PM opened and inspected the resulting
+[published screenshot](evidence/pm/published-batch3-locate.png); see
+[live verification results](evidence/pm/published-batch3.json).
+
+All four chats completed their bounded assignments and paused. No further
+refinement, deployment or anatomy-candidate work is started by this handoff.

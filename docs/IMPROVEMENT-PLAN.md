@@ -241,5 +241,7 @@ nine content/coverage samples and seven resize transitions; Visual passed eight
 journeys plus eight targeted final resize/focus checks. Two observed hidden-scroll
 and breakpoint-focus failures were fixed and rechecked before acceptance. FHB
 remains withheld after source review; all production anatomy/content is unchanged.
-See `docs/pillars/BATCH3-ACCEPTANCE.md`. PM is completing the authorized commit/push
-workflow and will verify the deployed result before closing this batch.
+See `docs/pillars/BATCH3-ACCEPTANCE.md`. PM committed/pushed the completed batch as
+`c1dd0e6`, verified successful Pages build/deploy and exercised the public mobile
+flow. The live model checksum is unchanged. All four chats are finished and
+paused for user review; no further batch is automatically started.
