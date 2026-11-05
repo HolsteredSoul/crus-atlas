@@ -1,0 +1,88 @@
+{
+  "checkedAtUtc": "2026-11-05T14:32:36.126Z",
+  "browser": "153.0.8010.12",
+  "fingerprints": {
+    "src/main.ts": "b074840dc1fa421aa3b6d7343fd01401eba3102cc6a8d69441a147a59c5aac44",
+    "src/style.css": "a4c6f2b04fec7d324e49944dbde82efe9bb0fdb3e7795a91d77925580cf6f00d"
+  },
+  "results": [
+    {
+      "check": "Search opens a visible field and structure reading is reachable",
+      "width": 320,
+      "pass": true
+    },
+    {
+      "check": "clinical Locate, return, retained context and scroll",
+      "width": 320,
+      "id": "plantar_fasciopathy",
+      "pass": true
+    },
+    {
+      "check": "clinical Locate, return, retained context and scroll",
+      "width": 320,
+      "id": "soleus_strain",
+      "pass": true
+    },
+    {
+      "check": "Search opens a visible field and structure reading is reachable",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "check": "nonzero notes scroll survives structure view and hidden-panel return",
+      "width": 390,
+      "pass": true
+    },
+    {
+      "check": "clinical Locate, return, retained context and scroll",
+      "width": 390,
+      "id": "plantar_fasciopathy",
+      "pass": true
+    },
+    {
+      "check": "clinical Locate, return, retained context and scroll",
+      "width": 390,
+      "id": "soleus_strain",
+      "pass": true
+    },
+    {
+      "check": "Search opens a visible field and structure reading is reachable",
+      "width": 768,
+      "pass": true
+    },
+    {
+      "check": "clinical Locate, return, retained context and scroll",
+      "width": 768,
+      "id": "plantar_fasciopathy",
+      "pass": true
+    },
+    {
+      "check": "clinical Locate, return, retained context and scroll",
+      "width": 768,
+      "id": "soleus_strain",
+      "pass": true
+    },
+    {
+      "check": "resize recovers focus when return control and Search become hidden",
+      "pass": true
+    },
+    {
+      "check": "Search opens a visible field and structure reading is reachable",
+      "width": 1440,
+      "pass": true
+    },
+    {
+      "check": "clinical Locate, return, retained context and scroll",
+      "width": 1440,
+      "id": "plantar_fasciopathy",
+      "pass": true
+    },
+    {
+      "check": "clinical Locate, return, retained context and scroll",
+      "width": 1440,
+      "id": "soleus_strain",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

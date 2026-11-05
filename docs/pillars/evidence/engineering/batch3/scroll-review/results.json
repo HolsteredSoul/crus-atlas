@@ -1,0 +1,1201 @@
+{
+  "timestamp": "2026-11-05T14:19:28.494Z",
+  "browser": "153.0.8010.12",
+  "fingerprints": {
+    "src/main.ts": "e2de920b80e538dbd0ce48db160169e0dc6f62a14fbebfe820f07afafa1827e7",
+    "src/style.css": "a4c6f2b04fec7d324e49944dbde82efe9bb0fdb3e7795a91d77925580cf6f00d",
+    "src/viewer.ts": "98b522218de7faf3643c59d34549f6893c3d2ff41a89a9fda0ebdf949fee5a11",
+    "src/catalogue.ts": "60828aae7ace97d77e3e07e2665bca373159e307a32dac9d21586acd242e3557",
+    "src/conditions.ts": "fa8df6288bbbcb343432ef120c27f794b0496b5fbe1ecd43dddb0cd539f5e399",
+    "tests/atlas.test.ts": "a81475ee49b6b35e51824145684619381d27124b1c5772b9befdcfb237e74c1a",
+    "public/models/right-lower-leg.glb": "a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda"
+  },
+  "results": [
+    {
+      "name": "320 / opens usable Search and Escape restores opener",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "help",
+        "condition": null,
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": true
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ],
+        "title": "A closer look."
+      }
+    },
+    {
+      "name": "320 pointer search → selection → readable details",
+      "pass": true,
+      "observation": {
+        "classes": "workspace show-right",
+        "focus": "detail",
+        "condition": null,
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": true
+          },
+          {
+            "class": "center-panel",
+            "inert": true
+          },
+          {
+            "class": "right-panel",
+            "inert": false
+          }
+        ],
+        "title": "Abductor hallucis"
+      }
+    },
+    {
+      "name": "320 lateral_sprain pointer read → Locate → return",
+      "pass": true,
+      "observation": {
+        "id": "lateral_sprain",
+        "title": "Lateral ankle sprain · ATFL → CFL",
+        "scroll": 0,
+        "classes": "workspace",
+        "focus": "right-panel",
+        "condition": "lateral_sprain",
+        "tab": "clinical-tab",
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": true
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "320 soleus_strain keyboard read → Locate → return",
+      "pass": true,
+      "observation": {
+        "id": "soleus_strain",
+        "title": "Soleus strain",
+        "scroll": 0,
+        "classes": "workspace",
+        "focus": "right-panel",
+        "condition": "soleus_strain",
+        "tab": "clinical-tab",
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": true
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "320 nonzero reading scroll survives hidden details and structure detour",
+      "pass": true,
+      "observation": {
+        "expectedScroll": 439,
+        "classes": "workspace",
+        "focus": "return-notes",
+        "condition": "soleus_strain",
+        "tab": "clinical-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": true
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ],
+        "title": "Soleus strain"
+      }
+    },
+    {
+      "name": "320 retained card survives Search and return across structure tab",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "return-notes",
+        "condition": "soleus_strain",
+        "tab": "clinical-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": true
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ],
+        "title": "Soleus strain"
+      }
+    },
+    {
+      "name": "320 explicit Clear overlay and Reset remove retained return route",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "reset",
+        "condition": null,
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": true
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ],
+        "title": "A closer look."
+      }
+    },
+    {
+      "name": "320 tree disclosure and visibility keep logical keyboard focus",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "help",
+        "condition": null,
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": true
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ],
+        "title": "A closer look."
+      }
+    },
+    {
+      "name": "320 panel IDs, expanded state and document width",
+      "pass": true,
+      "observation": {
+        "controls": [
+          {
+            "controls": "anatomy-panel",
+            "expanded": "false",
+            "visible": true
+          },
+          {
+            "controls": "details-panel",
+            "expanded": "false",
+            "visible": true
+          }
+        ],
+        "dims": {
+          "width": 320,
+          "document": 320,
+          "detail": 0,
+          "detailScroll": 0
+        }
+      }
+    },
+    {
+      "name": "390 / opens usable Search and Escape restores opener",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "help",
+        "condition": null,
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": true
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ],
+        "title": "A closer look."
+      }
+    },
+    {
+      "name": "390 pointer search → selection → readable details",
+      "pass": true,
+      "observation": {
+        "classes": "workspace show-right",
+        "focus": "detail",
+        "condition": null,
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": true
+          },
+          {
+            "class": "center-panel",
+            "inert": true
+          },
+          {
+            "class": "right-panel",
+            "inert": false
+          }
+        ],
+        "title": "Abductor hallucis"
+      }
+    },
+    {
+      "name": "390 lateral_sprain pointer read → Locate → return",
+      "pass": true,
+      "observation": {
+        "id": "lateral_sprain",
+        "title": "Lateral ankle sprain · ATFL → CFL",
+        "scroll": 0,
+        "classes": "workspace",
+        "focus": "right-panel",
+        "condition": "lateral_sprain",
+        "tab": "clinical-tab",
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": true
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "390 soleus_strain keyboard read → Locate → return",
+      "pass": true,
+      "observation": {
+        "id": "soleus_strain",
+        "title": "Soleus strain",
+        "scroll": 0,
+        "classes": "workspace",
+        "focus": "right-panel",
+        "condition": "soleus_strain",
+        "tab": "clinical-tab",
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": true
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "390 nonzero reading scroll survives hidden details and structure detour",
+      "pass": true,
+      "observation": {
+        "expectedScroll": 277,
+        "classes": "workspace",
+        "focus": "return-notes",
+        "condition": "soleus_strain",
+        "tab": "clinical-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": true
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ],
+        "title": "Soleus strain"
+      }
+    },
+    {
+      "name": "390 retained card survives Search and return across structure tab",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "return-notes",
+        "condition": "soleus_strain",
+        "tab": "clinical-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": true
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ],
+        "title": "Soleus strain"
+      }
+    },
+    {
+      "name": "390 explicit Clear overlay and Reset remove retained return route",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "reset",
+        "condition": null,
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": true
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ],
+        "title": "A closer look."
+      }
+    },
+    {
+      "name": "390 tree disclosure and visibility keep logical keyboard focus",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "help",
+        "condition": null,
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": true
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ],
+        "title": "A closer look."
+      }
+    },
+    {
+      "name": "390 panel IDs, expanded state and document width",
+      "pass": true,
+      "observation": {
+        "controls": [
+          {
+            "controls": "anatomy-panel",
+            "expanded": "false",
+            "visible": true
+          },
+          {
+            "controls": "details-panel",
+            "expanded": "false",
+            "visible": true
+          }
+        ],
+        "dims": {
+          "width": 390,
+          "document": 390,
+          "detail": 0,
+          "detailScroll": 0
+        }
+      }
+    },
+    {
+      "name": "768 / opens usable Search and Escape restores opener",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "search",
+        "condition": null,
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": false
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ],
+        "title": "A closer look."
+      }
+    },
+    {
+      "name": "768 pointer search → selection → readable details",
+      "pass": true,
+      "observation": {
+        "classes": "workspace show-right",
+        "focus": "detail",
+        "condition": null,
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": false
+          },
+          {
+            "class": "center-panel",
+            "inert": true
+          },
+          {
+            "class": "right-panel",
+            "inert": false
+          }
+        ],
+        "title": "Abductor hallucis"
+      }
+    },
+    {
+      "name": "768 lateral_sprain pointer read → Locate → return",
+      "pass": true,
+      "observation": {
+        "id": "lateral_sprain",
+        "title": "Lateral ankle sprain · ATFL → CFL",
+        "scroll": 0,
+        "classes": "workspace",
+        "focus": "right-panel",
+        "condition": "lateral_sprain",
+        "tab": "clinical-tab",
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": false
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "768 soleus_strain keyboard read → Locate → return",
+      "pass": true,
+      "observation": {
+        "id": "soleus_strain",
+        "title": "Soleus strain",
+        "scroll": 0,
+        "classes": "workspace",
+        "focus": "right-panel",
+        "condition": "soleus_strain",
+        "tab": "clinical-tab",
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": false
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "768 nonzero reading scroll survives hidden details and structure detour",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Use a genuinely scrolled reading position\n    at C:\\DEV\\Leg\\docs\\pillars\\evidence\\engineering\\batch3\\flow.cjs:43:346\n    at async check (C:\\DEV\\Leg\\docs\\pillars\\evidence\\engineering\\batch3\\flow.cjs:8:77)\n    at async C:\\DEV\\Leg\\docs\\pillars\\evidence\\engineering\\batch3\\flow.cjs:43:1"
+    },
+    {
+      "name": "768 retained card survives Search and return across structure tab",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "return-notes",
+        "condition": "soleus_strain",
+        "tab": "clinical-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": false
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ],
+        "title": "Soleus strain"
+      }
+    },
+    {
+      "name": "768 explicit Clear overlay and Reset remove retained return route",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "reset",
+        "condition": null,
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": false
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ],
+        "title": "A closer look."
+      }
+    },
+    {
+      "name": "768 tree disclosure and visibility keep logical keyboard focus",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "system",
+        "condition": null,
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": false
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": true
+          }
+        ],
+        "title": "A closer look."
+      }
+    },
+    {
+      "name": "768 panel IDs, expanded state and document width",
+      "pass": true,
+      "observation": {
+        "controls": [
+          {
+            "controls": "anatomy-panel",
+            "expanded": "true",
+            "visible": false
+          },
+          {
+            "controls": "details-panel",
+            "expanded": "false",
+            "visible": true
+          }
+        ],
+        "dims": {
+          "width": 768,
+          "document": 768,
+          "detail": 0,
+          "detailScroll": 0
+        }
+      }
+    },
+    {
+      "name": "1440 / opens usable Search and Escape restores opener",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "search",
+        "condition": null,
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": false
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": false
+          }
+        ],
+        "title": "A closer look."
+      }
+    },
+    {
+      "name": "1440 pointer search → selection → readable details",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "select",
+        "condition": null,
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": false
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": false
+          }
+        ],
+        "title": "Abductor hallucis"
+      }
+    },
+    {
+      "name": "1440 lateral_sprain pointer read → Locate → return",
+      "pass": true,
+      "observation": {
+        "id": "lateral_sprain",
+        "title": "Lateral ankle sprain · ATFL → CFL",
+        "scroll": 180,
+        "classes": "workspace",
+        "focus": "locate",
+        "condition": "lateral_sprain",
+        "tab": "clinical-tab",
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": false
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "1440 soleus_strain keyboard read → Locate → return",
+      "pass": true,
+      "observation": {
+        "id": "soleus_strain",
+        "title": "Soleus strain",
+        "scroll": 180,
+        "classes": "workspace",
+        "focus": "locate",
+        "condition": "soleus_strain",
+        "tab": "clinical-tab",
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": false
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "1440 nonzero reading scroll survives hidden details and structure detour",
+      "pass": true,
+      "observation": {
+        "applicable": false
+      }
+    },
+    {
+      "name": "1440 retained card survives Search and return across structure tab",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "select",
+        "condition": "soleus_strain",
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": false
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": false
+          }
+        ],
+        "title": "Tibia"
+      }
+    },
+    {
+      "name": "1440 explicit Clear overlay and Reset remove retained return route",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "reset",
+        "condition": null,
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": false
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": false
+          }
+        ],
+        "title": "A closer look."
+      }
+    },
+    {
+      "name": "1440 tree disclosure and visibility keep logical keyboard focus",
+      "pass": true,
+      "observation": {
+        "classes": "workspace",
+        "focus": "system",
+        "condition": null,
+        "tab": "structure-tab",
+        "scroll": 0,
+        "inert": [
+          {
+            "class": "left-panel",
+            "inert": false
+          },
+          {
+            "class": "center-panel",
+            "inert": false
+          },
+          {
+            "class": "right-panel",
+            "inert": false
+          }
+        ],
+        "title": "A closer look."
+      }
+    },
+    {
+      "name": "1440 panel IDs, expanded state and document width",
+      "pass": true,
+      "observation": {
+        "controls": [
+          {
+            "controls": "anatomy-panel",
+            "expanded": "true",
+            "visible": false
+          },
+          {
+            "controls": "details-panel",
+            "expanded": "true",
+            "visible": false
+          }
+        ],
+        "dims": {
+          "width": 1440,
+          "document": 1440,
+          "detail": 311,
+          "detailScroll": 311
+        }
+      }
+    },
+    {
+      "name": "resize across both panel breakpoints never strands hidden or inert focus",
+      "pass": true,
+      "observation": [
+        {
+          "width": 701,
+          "classes": "workspace",
+          "focus": "search",
+          "condition": null,
+          "tab": "structure-tab",
+          "scroll": 0,
+          "inert": [
+            {
+              "class": "left-panel",
+              "inert": false
+            },
+            {
+              "class": "center-panel",
+              "inert": false
+            },
+            {
+              "class": "right-panel",
+              "inert": true
+            }
+          ],
+          "title": "A closer look."
+        },
+        {
+          "width": 700,
+          "classes": "workspace",
+          "focus": "left-panel",
+          "condition": null,
+          "tab": "structure-tab",
+          "scroll": 0,
+          "inert": [
+            {
+              "class": "left-panel",
+              "inert": true
+            },
+            {
+              "class": "center-panel",
+              "inert": false
+            },
+            {
+              "class": "right-panel",
+              "inert": true
+            }
+          ],
+          "title": "A closer look."
+        },
+        {
+          "width": 768,
+          "classes": "workspace",
+          "focus": "CANVAS",
+          "condition": null,
+          "tab": "structure-tab",
+          "scroll": 0,
+          "inert": [
+            {
+              "class": "left-panel",
+              "inert": false
+            },
+            {
+              "class": "center-panel",
+              "inert": false
+            },
+            {
+              "class": "right-panel",
+              "inert": true
+            }
+          ],
+          "title": "A closer look."
+        },
+        {
+          "width": 1001,
+          "classes": "workspace",
+          "focus": "CANVAS",
+          "condition": null,
+          "tab": "structure-tab",
+          "scroll": 0,
+          "inert": [
+            {
+              "class": "left-panel",
+              "inert": false
+            },
+            {
+              "class": "center-panel",
+              "inert": false
+            },
+            {
+              "class": "right-panel",
+              "inert": false
+            }
+          ],
+          "title": "A closer look."
+        },
+        {
+          "width": 1000,
+          "classes": "workspace",
+          "focus": "CANVAS",
+          "condition": null,
+          "tab": "structure-tab",
+          "scroll": 0,
+          "inert": [
+            {
+              "class": "left-panel",
+              "inert": false
+            },
+            {
+              "class": "center-panel",
+              "inert": false
+            },
+            {
+              "class": "right-panel",
+              "inert": true
+            }
+          ],
+          "title": "A closer look."
+        },
+        {
+          "width": 1440,
+          "classes": "workspace",
+          "focus": "CANVAS",
+          "condition": null,
+          "tab": "structure-tab",
+          "scroll": 0,
+          "inert": [
+            {
+              "class": "left-panel",
+              "inert": false
+            },
+            {
+              "class": "center-panel",
+              "inert": false
+            },
+            {
+              "class": "right-panel",
+              "inert": false
+            }
+          ],
+          "title": "A closer look."
+        },
+        {
+          "width": 390,
+          "classes": "workspace",
+          "focus": "CANVAS",
+          "condition": null,
+          "tab": "structure-tab",
+          "scroll": 0,
+          "inert": [
+            {
+              "class": "left-panel",
+              "inert": true
+            },
+            {
+              "class": "center-panel",
+              "inert": false
+            },
+            {
+              "class": "right-panel",
+              "inert": true
+            }
+          ],
+          "title": "A closer look."
+        },
+        {
+          "width": 768,
+          "classes": "workspace show-right",
+          "focus": "detail",
+          "condition": "soleus_strain",
+          "tab": "clinical-tab",
+          "scroll": 0,
+          "inert": [
+            {
+              "class": "left-panel",
+              "inert": false
+            },
+            {
+              "class": "center-panel",
+              "inert": true
+            },
+            {
+              "class": "right-panel",
+              "inert": false
+            }
+          ],
+          "title": "Soleus strain"
+        },
+        {
+          "width": 1001,
+          "classes": "workspace",
+          "focus": "detail",
+          "condition": "soleus_strain",
+          "tab": "clinical-tab",
+          "scroll": 0,
+          "inert": [
+            {
+              "class": "left-panel",
+              "inert": false
+            },
+            {
+              "class": "center-panel",
+              "inert": false
+            },
+            {
+              "class": "right-panel",
+              "inert": false
+            }
+          ],
+          "title": "Soleus strain"
+        },
+        {
+          "width": 1000,
+          "classes": "workspace",
+          "focus": "right-panel",
+          "condition": "soleus_strain",
+          "tab": "clinical-tab",
+          "scroll": 0,
+          "inert": [
+            {
+              "class": "left-panel",
+              "inert": false
+            },
+            {
+              "class": "center-panel",
+              "inert": false
+            },
+            {
+              "class": "right-panel",
+              "inert": true
+            }
+          ],
+          "title": "Soleus strain"
+        },
+        {
+          "width": 1440,
+          "classes": "workspace",
+          "focus": "CANVAS",
+          "condition": "soleus_strain",
+          "tab": "clinical-tab",
+          "scroll": 0,
+          "inert": [
+            {
+              "class": "left-panel",
+              "inert": false
+            },
+            {
+              "class": "center-panel",
+              "inert": false
+            },
+            {
+              "class": "right-panel",
+              "inert": false
+            }
+          ],
+          "title": "Soleus strain"
+        },
+        {
+          "width": 320,
+          "classes": "workspace",
+          "focus": "CANVAS",
+          "condition": "soleus_strain",
+          "tab": "clinical-tab",
+          "scroll": 0,
+          "inert": [
+            {
+              "class": "left-panel",
+              "inert": true
+            },
+            {
+              "class": "center-panel",
+              "inert": false
+            },
+            {
+              "class": "right-panel",
+              "inert": true
+            }
+          ],
+          "title": "Soleus strain"
+        }
+      ]
+    },
+    {
+      "name": "no application exceptions",
+      "pass": true,
+      "observation": []
+    }
+  ],
+  "errors": []
+}

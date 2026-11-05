@@ -1,0 +1,403 @@
+{
+  "timestamp": "2026-11-05T14:12:27.474Z",
+  "browser": "153.0.8010.12",
+  "results": [
+    {
+      "width": 320,
+      "height": 740,
+      "search": {
+        "classes": "workspace",
+        "focus": "<body><div id=\"app\">\n <header class=\"topbar\">\n  <a class=\"brand\" href=\"./\" aria-label=\"CRUS atlas home\"><span class=\"brand-mark\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-lucide=\"scan\" aria-hidden=\"true\" ",
+        "clinical": null,
+        "detailTitle": "A closer look.",
+        "searchVisible": false,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      },
+      "selected": {
+        "classes": "workspace show-left",
+        "focus": "<button class=\"part-select\" data-action=\"select\" data-id=\"tibia\" aria-pressed=\"true\"><span class=\"part-dot\" style=\"--tissue-color:#d8d2c1;background:#d8d2c1\"></span><span>Tibia</span></button>",
+        "clinical": null,
+        "detailTitle": "Tibia",
+        "searchVisible": true,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      },
+      "condition": {
+        "classes": "workspace show-right",
+        "focus": "<button data-action=\"condition\" data-id=\"soleus_strain\" class=\"condition-chip\" aria-pressed=\"true\"><span style=\"--chip-color:#f68a47\"></span>Soleus strain</button>",
+        "clinical": "soleus_strain",
+        "detailTitle": "Soleus strain",
+        "searchVisible": false,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      },
+      "located": {
+        "classes": "workspace show-right",
+        "focus": "<button class=\"text-button\" data-action=\"locate\">Locate on model <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-lucide=\"focus\" aria-hidden=\"true\" class=\"lucide lucide-focus\"><circle cx=\"12\" cy=\"12\" r=\"3\"></cir",
+        "clinical": "soleus_strain",
+        "detailTitle": "Soleus strain",
+        "searchVisible": false,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      },
+      "escaped": {
+        "classes": "workspace show-right",
+        "focus": "<body><div id=\"app\">\n <header class=\"topbar\">\n  <a class=\"brand\" href=\"./\" aria-label=\"CRUS atlas home\"><span class=\"brand-mark\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-lucide=\"scan\" aria-hidden=\"true\" ",
+        "clinical": null,
+        "detailTitle": "A closer look.",
+        "searchVisible": false,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "search": {
+        "classes": "workspace",
+        "focus": "<body><div id=\"app\">\n <header class=\"topbar\">\n  <a class=\"brand\" href=\"./\" aria-label=\"CRUS atlas home\"><span class=\"brand-mark\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-lucide=\"scan\" aria-hidden=\"true\" ",
+        "clinical": null,
+        "detailTitle": "A closer look.",
+        "searchVisible": false,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      },
+      "selected": {
+        "classes": "workspace show-left",
+        "focus": "<button class=\"part-select\" data-action=\"select\" data-id=\"tibia\" aria-pressed=\"true\"><span class=\"part-dot\" style=\"--tissue-color:#d8d2c1;background:#d8d2c1\"></span><span>Tibia</span></button>",
+        "clinical": null,
+        "detailTitle": "Tibia",
+        "searchVisible": true,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      },
+      "condition": {
+        "classes": "workspace show-right",
+        "focus": "<button data-action=\"condition\" data-id=\"soleus_strain\" class=\"condition-chip\" aria-pressed=\"true\"><span style=\"--chip-color:#f68a47\"></span>Soleus strain</button>",
+        "clinical": "soleus_strain",
+        "detailTitle": "Soleus strain",
+        "searchVisible": false,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      },
+      "located": {
+        "classes": "workspace show-right",
+        "focus": "<button class=\"text-button\" data-action=\"locate\">Locate on model <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-lucide=\"focus\" aria-hidden=\"true\" class=\"lucide lucide-focus\"><circle cx=\"12\" cy=\"12\" r=\"3\"></cir",
+        "clinical": "soleus_strain",
+        "detailTitle": "Soleus strain",
+        "searchVisible": false,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      },
+      "escaped": {
+        "classes": "workspace show-right",
+        "focus": "<body><div id=\"app\">\n <header class=\"topbar\">\n  <a class=\"brand\" href=\"./\" aria-label=\"CRUS atlas home\"><span class=\"brand-mark\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-lucide=\"scan\" aria-hidden=\"true\" ",
+        "clinical": null,
+        "detailTitle": "A closer look.",
+        "searchVisible": false,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "search": {
+        "classes": "workspace",
+        "focus": "<input id=\"search\" type=\"search\" placeholder=\"Find a structure…\" aria-label=\"Search structures\" autocomplete=\"off\">",
+        "clinical": null,
+        "detailTitle": "A closer look.",
+        "searchVisible": true,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      },
+      "selected": {
+        "classes": "workspace",
+        "focus": "<button class=\"part-select\" data-action=\"select\" data-id=\"tibia\" aria-pressed=\"true\"><span class=\"part-dot\" style=\"--tissue-color:#d8d2c1;background:#d8d2c1\"></span><span>Tibia</span></button>",
+        "clinical": null,
+        "detailTitle": "Tibia",
+        "searchVisible": true,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      },
+      "condition": {
+        "classes": "workspace show-right",
+        "focus": "<button data-action=\"condition\" data-id=\"soleus_strain\" class=\"condition-chip\" aria-pressed=\"true\"><span style=\"--chip-color:#f68a47\"></span>Soleus strain</button>",
+        "clinical": "soleus_strain",
+        "detailTitle": "Soleus strain",
+        "searchVisible": true,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      },
+      "located": {
+        "classes": "workspace show-right",
+        "focus": "<button class=\"text-button\" data-action=\"locate\">Locate on model <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-lucide=\"focus\" aria-hidden=\"true\" class=\"lucide lucide-focus\"><circle cx=\"12\" cy=\"12\" r=\"3\"></cir",
+        "clinical": "soleus_strain",
+        "detailTitle": "Soleus strain",
+        "searchVisible": true,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      },
+      "escaped": {
+        "classes": "workspace show-right",
+        "focus": "<body><div id=\"app\">\n <header class=\"topbar\">\n  <a class=\"brand\" href=\"./\" aria-label=\"CRUS atlas home\"><span class=\"brand-mark\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-lucide=\"scan\" aria-hidden=\"true\" ",
+        "clinical": null,
+        "detailTitle": "A closer look.",
+        "searchVisible": true,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "search": {
+        "classes": "workspace",
+        "focus": "<input id=\"search\" type=\"search\" placeholder=\"Find a structure…\" aria-label=\"Search structures\" autocomplete=\"off\">",
+        "clinical": null,
+        "detailTitle": "A closer look.",
+        "searchVisible": true,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      },
+      "selected": {
+        "classes": "workspace",
+        "focus": "<button class=\"part-select\" data-action=\"select\" data-id=\"tibia\" aria-pressed=\"true\"><span class=\"part-dot\" style=\"--tissue-color:#d8d2c1;background:#d8d2c1\"></span><span>Tibia</span></button>",
+        "clinical": null,
+        "detailTitle": "Tibia",
+        "searchVisible": true,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      },
+      "condition": {
+        "classes": "workspace",
+        "focus": "<button data-action=\"condition\" data-id=\"soleus_strain\" class=\"condition-chip\" aria-pressed=\"true\"><span style=\"--chip-color:#f68a47\"></span>Soleus strain</button>",
+        "clinical": "soleus_strain",
+        "detailTitle": "Soleus strain",
+        "searchVisible": true,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      },
+      "located": {
+        "classes": "workspace",
+        "focus": "<button class=\"text-button\" data-action=\"locate\">Locate on model <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-lucide=\"focus\" aria-hidden=\"true\" class=\"lucide lucide-focus\"><circle cx=\"12\" cy=\"12\" r=\"3\"></cir",
+        "clinical": "soleus_strain",
+        "detailTitle": "Soleus strain",
+        "searchVisible": true,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      },
+      "escaped": {
+        "classes": "workspace",
+        "focus": "<body><div id=\"app\">\n <header class=\"topbar\">\n  <a class=\"brand\" href=\"./\" aria-label=\"CRUS atlas home\"><span class=\"brand-mark\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-lucide=\"scan\" aria-hidden=\"true\" ",
+        "clinical": null,
+        "detailTitle": "A closer look.",
+        "searchVisible": true,
+        "header": [
+          {
+            "label": "Toggle anatomy panel",
+            "expanded": null,
+            "controls": null
+          },
+          {
+            "label": "Toggle details panel",
+            "expanded": null,
+            "controls": null
+          }
+        ]
+      }
+    }
+  ],
+  "errors": []
+}

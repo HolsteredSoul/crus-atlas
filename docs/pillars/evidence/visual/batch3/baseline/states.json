@@ -1,0 +1,2959 @@
+{
+  "phase": "baseline",
+  "browser": "153.0.8010.12",
+  "records": [
+    {
+      "name": "320-pointer-02-search",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "document": {
+        "width": 320,
+        "clientWidth": 320
+      },
+      "workspace": "workspace show-left",
+      "heading": "A closer look.",
+      "notesScroll": 0,
+      "active": {
+        "tag": "INPUT",
+        "id": "search",
+        "text": "",
+        "action": null,
+        "outline": "rgb(228, 236, 234) none 3px",
+        "box": {
+          "x": 50.59375,
+          "y": 169.75,
+          "width": 165.40625,
+          "height": 17.5,
+          "top": 169.75,
+          "right": 216,
+          "bottom": 187.25,
+          "left": 50.59375
+        },
+        "hitTag": "INPUT"
+      },
+      "left": {
+        "x": 0,
+        "y": 60,
+        "width": 270,
+        "height": 680,
+        "right": 270,
+        "bottom": 740,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 269,
+        "clientWidth": 269
+      },
+      "right": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "search": {
+        "x": 19,
+        "y": 159,
+        "width": 231,
+        "height": 39,
+        "right": 250,
+        "bottom": 198,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 229,
+        "clientWidth": 229
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 320,
+        "height": 419,
+        "right": 320,
+        "bottom": 479,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "320-pointer-03-read",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "document": {
+        "width": 320,
+        "clientWidth": 320
+      },
+      "workspace": "workspace show-left",
+      "heading": "Abductor hallucis",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Abductor hallucis",
+        "action": "select",
+        "outline": "rgb(197, 237, 223) none 3px",
+        "box": {
+          "x": 41,
+          "y": 335,
+          "width": 186,
+          "height": 32.1953125,
+          "top": 335,
+          "right": 227,
+          "bottom": 367.1953125,
+          "left": 41
+        },
+        "hitTag": "SPAN"
+      },
+      "left": {
+        "x": 0,
+        "y": 60,
+        "width": 270,
+        "height": 680,
+        "right": 270,
+        "bottom": 740,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 269,
+        "clientWidth": 269
+      },
+      "right": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "search": {
+        "x": 19,
+        "y": 159,
+        "width": 231,
+        "height": 39,
+        "right": 250,
+        "bottom": 198,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 229,
+        "clientWidth": 229
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 320,
+        "height": 419,
+        "right": 320,
+        "bottom": 479,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "320-pointer-04-clinical",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "document": {
+        "width": 320,
+        "clientWidth": 320
+      },
+      "workspace": "workspace show-right",
+      "heading": "Midportion Achilles tendinopathy",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Achilles · midportion",
+        "action": "condition",
+        "outline": "rgb(225, 239, 228) none 3px",
+        "box": {
+          "x": 12,
+          "y": 668,
+          "width": 125,
+          "height": 46,
+          "top": 668,
+          "right": 137,
+          "bottom": 714,
+          "left": 12
+        },
+        "hitTag": "P"
+      },
+      "left": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "right": {
+        "x": 25.6015625,
+        "y": 60,
+        "width": 294.3984375,
+        "height": 680,
+        "right": 320,
+        "bottom": 740,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 293,
+        "clientWidth": 293
+      },
+      "search": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 320,
+        "height": 412,
+        "right": 320,
+        "bottom": 472,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "320-pointer-05-locate",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "document": {
+        "width": 320,
+        "clientWidth": 320
+      },
+      "workspace": "workspace show-right",
+      "heading": "Midportion Achilles tendinopathy",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Locate on model ",
+        "action": "locate",
+        "outline": "rgb(210, 228, 195) none 3px",
+        "box": {
+          "x": 60.6015625,
+          "y": 471.796875,
+          "width": 108.234375,
+          "height": 22.5,
+          "top": 471.796875,
+          "right": 168.8359375,
+          "bottom": 494.296875,
+          "left": 60.6015625
+        },
+        "hitTag": "BUTTON"
+      },
+      "left": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "right": {
+        "x": 25.6015625,
+        "y": 60,
+        "width": 294.3984375,
+        "height": 680,
+        "right": 320,
+        "bottom": 740,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 293,
+        "clientWidth": 293
+      },
+      "search": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 320,
+        "height": 412,
+        "right": 320,
+        "bottom": 472,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "320-keyboard-01-shortcut",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "document": {
+        "width": 320,
+        "clientWidth": 320
+      },
+      "workspace": "workspace",
+      "heading": "A closer look.",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BODY",
+        "id": "",
+        "text": "\n \n  CRUSANATOMY ATLAS\n  Human anatomy / Lower legR\n   Educational edition\n \n \n  \n   EXPLORELower leg.RIGHT\n   /\n   ANAT",
+        "action": null,
+        "outline": "rgb(231, 238, 236) none 3px",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 740,
+          "top": 0,
+          "right": 320,
+          "bottom": 740,
+          "left": 0
+        },
+        "hitTag": "CANVAS"
+      },
+      "left": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "right": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "search": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 320,
+        "height": 419,
+        "right": 320,
+        "bottom": 479,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "320-keyboard-02-search",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "document": {
+        "width": 320,
+        "clientWidth": 320
+      },
+      "workspace": "workspace show-left",
+      "heading": "A closer look.",
+      "notesScroll": 0,
+      "active": {
+        "tag": "INPUT",
+        "id": "search",
+        "text": "",
+        "action": null,
+        "outline": "rgb(228, 236, 234) none 3px",
+        "box": {
+          "x": 50.59375,
+          "y": 169.75,
+          "width": 165.40625,
+          "height": 17.5,
+          "top": 169.75,
+          "right": 216,
+          "bottom": 187.25,
+          "left": 50.59375
+        },
+        "hitTag": "INPUT"
+      },
+      "left": {
+        "x": 0,
+        "y": 60,
+        "width": 270,
+        "height": 680,
+        "right": 270,
+        "bottom": 740,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 269,
+        "clientWidth": 269
+      },
+      "right": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "search": {
+        "x": 19,
+        "y": 159,
+        "width": 231,
+        "height": 39,
+        "right": 250,
+        "bottom": 198,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 229,
+        "clientWidth": 229
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 320,
+        "height": 419,
+        "right": 320,
+        "bottom": 479,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "320-keyboard-03-read",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "document": {
+        "width": 320,
+        "clientWidth": 320
+      },
+      "workspace": "workspace show-left",
+      "heading": "Abductor hallucis",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Abductor hallucis",
+        "action": "select",
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "box": {
+          "x": 41,
+          "y": 335,
+          "width": 186,
+          "height": 32.1953125,
+          "top": 335,
+          "right": 227,
+          "bottom": 367.1953125,
+          "left": 41
+        },
+        "hitTag": "SPAN"
+      },
+      "left": {
+        "x": 0,
+        "y": 60,
+        "width": 270,
+        "height": 680,
+        "right": 270,
+        "bottom": 740,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 269,
+        "clientWidth": 269
+      },
+      "right": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "search": {
+        "x": 19,
+        "y": 159,
+        "width": 231,
+        "height": 39,
+        "right": 250,
+        "bottom": 198,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 229,
+        "clientWidth": 229
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 320,
+        "height": 419,
+        "right": 320,
+        "bottom": 479,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "320-keyboard-04-clinical",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "document": {
+        "width": 320,
+        "clientWidth": 320
+      },
+      "workspace": "workspace show-right",
+      "heading": "Midportion Achilles tendinopathy",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Achilles · midportion",
+        "action": "condition",
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "box": {
+          "x": 12,
+          "y": 668,
+          "width": 125,
+          "height": 46,
+          "top": 668,
+          "right": 137,
+          "bottom": 714,
+          "left": 12
+        },
+        "hitTag": "P"
+      },
+      "left": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "right": {
+        "x": 25.6015625,
+        "y": 60,
+        "width": 294.3984375,
+        "height": 680,
+        "right": 320,
+        "bottom": 740,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 293,
+        "clientWidth": 293
+      },
+      "search": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 320,
+        "height": 412,
+        "right": 320,
+        "bottom": 472,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "320-keyboard-05-locate",
+      "viewport": {
+        "width": 320,
+        "height": 740
+      },
+      "document": {
+        "width": 320,
+        "clientWidth": 320
+      },
+      "workspace": "workspace show-right",
+      "heading": "Midportion Achilles tendinopathy",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Locate on model ",
+        "action": "locate",
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "box": {
+          "x": 60.6015625,
+          "y": 471.796875,
+          "width": 108.234375,
+          "height": 22.5,
+          "top": 471.796875,
+          "right": 168.8359375,
+          "bottom": 494.296875,
+          "left": 60.6015625
+        },
+        "hitTag": "BUTTON"
+      },
+      "left": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "right": {
+        "x": 25.6015625,
+        "y": 60,
+        "width": 294.3984375,
+        "height": 680,
+        "right": 320,
+        "bottom": 740,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 293,
+        "clientWidth": 293
+      },
+      "search": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 320,
+        "height": 412,
+        "right": 320,
+        "bottom": 472,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "390-pointer-02-search",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "document": {
+        "width": 390,
+        "clientWidth": 390
+      },
+      "workspace": "workspace show-left",
+      "heading": "A closer look.",
+      "notesScroll": 0,
+      "active": {
+        "tag": "INPUT",
+        "id": "search",
+        "text": "",
+        "action": null,
+        "outline": "rgb(228, 236, 234) none 3px",
+        "box": {
+          "x": 50.59375,
+          "y": 169.75,
+          "width": 165.40625,
+          "height": 17.5,
+          "top": 169.75,
+          "right": 216,
+          "bottom": 187.25,
+          "left": 50.59375
+        },
+        "hitTag": "INPUT"
+      },
+      "left": {
+        "x": 0,
+        "y": 60,
+        "width": 270,
+        "height": 784,
+        "right": 270,
+        "bottom": 844,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 269,
+        "clientWidth": 269
+      },
+      "right": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "search": {
+        "x": 19,
+        "y": 159,
+        "width": 231,
+        "height": 39,
+        "right": 250,
+        "bottom": 198,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 229,
+        "clientWidth": 229
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 390,
+        "height": 523,
+        "right": 390,
+        "bottom": 583,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "390-pointer-03-read",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "document": {
+        "width": 390,
+        "clientWidth": 390
+      },
+      "workspace": "workspace show-left",
+      "heading": "Abductor hallucis",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Abductor hallucis",
+        "action": "select",
+        "outline": "rgb(197, 237, 223) none 3px",
+        "box": {
+          "x": 41,
+          "y": 335,
+          "width": 186,
+          "height": 32.1953125,
+          "top": 335,
+          "right": 227,
+          "bottom": 367.1953125,
+          "left": 41
+        },
+        "hitTag": "SPAN"
+      },
+      "left": {
+        "x": 0,
+        "y": 60,
+        "width": 270,
+        "height": 784,
+        "right": 270,
+        "bottom": 844,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 269,
+        "clientWidth": 269
+      },
+      "right": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "search": {
+        "x": 19,
+        "y": 159,
+        "width": 231,
+        "height": 39,
+        "right": 250,
+        "bottom": 198,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 229,
+        "clientWidth": 229
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 390,
+        "height": 523,
+        "right": 390,
+        "bottom": 583,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "390-pointer-04-clinical",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "document": {
+        "width": 390,
+        "clientWidth": 390
+      },
+      "workspace": "workspace show-right",
+      "heading": "Midportion Achilles tendinopathy",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Achilles · midportion",
+        "action": "condition",
+        "outline": "rgb(225, 239, 228) none 3px",
+        "box": {
+          "x": 12,
+          "y": 772,
+          "width": 125,
+          "height": 46,
+          "top": 772,
+          "right": 137,
+          "bottom": 818,
+          "left": 12
+        },
+        "hitTag": "DIV"
+      },
+      "left": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "right": {
+        "x": 70,
+        "y": 60,
+        "width": 320,
+        "height": 784,
+        "right": 390,
+        "bottom": 844,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 319,
+        "clientWidth": 319
+      },
+      "search": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 390,
+        "height": 516,
+        "right": 390,
+        "bottom": 576,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "390-pointer-05-locate",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "document": {
+        "width": 390,
+        "clientWidth": 390
+      },
+      "workspace": "workspace show-right",
+      "heading": "Midportion Achilles tendinopathy",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Locate on model ",
+        "action": "locate",
+        "outline": "rgb(210, 228, 195) none 3px",
+        "box": {
+          "x": 105,
+          "y": 471.796875,
+          "width": 108.234375,
+          "height": 22.5,
+          "top": 471.796875,
+          "right": 213.234375,
+          "bottom": 494.296875,
+          "left": 105
+        },
+        "hitTag": "BUTTON"
+      },
+      "left": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "right": {
+        "x": 70,
+        "y": 60,
+        "width": 320,
+        "height": 784,
+        "right": 390,
+        "bottom": 844,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 319,
+        "clientWidth": 319
+      },
+      "search": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 390,
+        "height": 516,
+        "right": 390,
+        "bottom": 576,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "390-keyboard-01-shortcut",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "document": {
+        "width": 390,
+        "clientWidth": 390
+      },
+      "workspace": "workspace",
+      "heading": "A closer look.",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BODY",
+        "id": "",
+        "text": "\n \n  CRUSANATOMY ATLAS\n  Human anatomy / Lower legR\n   Educational edition\n \n \n  \n   EXPLORELower leg.RIGHT\n   /\n   ANAT",
+        "action": null,
+        "outline": "rgb(231, 238, 236) none 3px",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        },
+        "hitTag": "CANVAS"
+      },
+      "left": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "right": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "search": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 390,
+        "height": 523,
+        "right": 390,
+        "bottom": 583,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "390-keyboard-02-search",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "document": {
+        "width": 390,
+        "clientWidth": 390
+      },
+      "workspace": "workspace show-left",
+      "heading": "A closer look.",
+      "notesScroll": 0,
+      "active": {
+        "tag": "INPUT",
+        "id": "search",
+        "text": "",
+        "action": null,
+        "outline": "rgb(228, 236, 234) none 3px",
+        "box": {
+          "x": 50.59375,
+          "y": 169.75,
+          "width": 165.40625,
+          "height": 17.5,
+          "top": 169.75,
+          "right": 216,
+          "bottom": 187.25,
+          "left": 50.59375
+        },
+        "hitTag": "INPUT"
+      },
+      "left": {
+        "x": 0,
+        "y": 60,
+        "width": 270,
+        "height": 784,
+        "right": 270,
+        "bottom": 844,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 269,
+        "clientWidth": 269
+      },
+      "right": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "search": {
+        "x": 19,
+        "y": 159,
+        "width": 231,
+        "height": 39,
+        "right": 250,
+        "bottom": 198,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 229,
+        "clientWidth": 229
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 390,
+        "height": 523,
+        "right": 390,
+        "bottom": 583,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "390-keyboard-03-read",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "document": {
+        "width": 390,
+        "clientWidth": 390
+      },
+      "workspace": "workspace show-left",
+      "heading": "Abductor hallucis",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Abductor hallucis",
+        "action": "select",
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "box": {
+          "x": 41,
+          "y": 335,
+          "width": 186,
+          "height": 32.1953125,
+          "top": 335,
+          "right": 227,
+          "bottom": 367.1953125,
+          "left": 41
+        },
+        "hitTag": "SPAN"
+      },
+      "left": {
+        "x": 0,
+        "y": 60,
+        "width": 270,
+        "height": 784,
+        "right": 270,
+        "bottom": 844,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 269,
+        "clientWidth": 269
+      },
+      "right": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "search": {
+        "x": 19,
+        "y": 159,
+        "width": 231,
+        "height": 39,
+        "right": 250,
+        "bottom": 198,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 229,
+        "clientWidth": 229
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 390,
+        "height": 523,
+        "right": 390,
+        "bottom": 583,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "390-keyboard-04-clinical",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "document": {
+        "width": 390,
+        "clientWidth": 390
+      },
+      "workspace": "workspace show-right",
+      "heading": "Midportion Achilles tendinopathy",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Achilles · midportion",
+        "action": "condition",
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "box": {
+          "x": 12,
+          "y": 772,
+          "width": 125,
+          "height": 46,
+          "top": 772,
+          "right": 137,
+          "bottom": 818,
+          "left": 12
+        },
+        "hitTag": "DIV"
+      },
+      "left": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "right": {
+        "x": 70,
+        "y": 60,
+        "width": 320,
+        "height": 784,
+        "right": 390,
+        "bottom": 844,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 319,
+        "clientWidth": 319
+      },
+      "search": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 390,
+        "height": 516,
+        "right": 390,
+        "bottom": 576,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "390-keyboard-05-locate",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "document": {
+        "width": 390,
+        "clientWidth": 390
+      },
+      "workspace": "workspace show-right",
+      "heading": "Midportion Achilles tendinopathy",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Locate on model ",
+        "action": "locate",
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "box": {
+          "x": 105,
+          "y": 471.796875,
+          "width": 108.234375,
+          "height": 22.5,
+          "top": 471.796875,
+          "right": 213.234375,
+          "bottom": 494.296875,
+          "left": 105
+        },
+        "hitTag": "BUTTON"
+      },
+      "left": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "right": {
+        "x": 70,
+        "y": 60,
+        "width": 320,
+        "height": 784,
+        "right": 390,
+        "bottom": 844,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 319,
+        "clientWidth": 319
+      },
+      "search": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "canvas": {
+        "x": 0,
+        "y": 60,
+        "width": 390,
+        "height": 516,
+        "right": 390,
+        "bottom": 576,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "768-pointer-02-search",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "document": {
+        "width": 768,
+        "clientWidth": 768
+      },
+      "workspace": "workspace",
+      "heading": "A closer look.",
+      "notesScroll": 0,
+      "active": {
+        "tag": "INPUT",
+        "id": "search",
+        "text": "",
+        "action": null,
+        "outline": "rgb(228, 236, 234) none 3px",
+        "box": {
+          "x": 49.328125,
+          "y": 181.75,
+          "width": 106.671875,
+          "height": 17.5,
+          "top": 181.75,
+          "right": 156,
+          "bottom": 199.25,
+          "left": 49.328125
+        },
+        "hitTag": "INPUT"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 210,
+        "height": 952,
+        "right": 210,
+        "bottom": 1024,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 209,
+        "clientWidth": 209
+      },
+      "right": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "search": {
+        "x": 19,
+        "y": 171,
+        "width": 171,
+        "height": 39,
+        "right": 190,
+        "bottom": 210,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 169,
+        "clientWidth": 169
+      },
+      "canvas": {
+        "x": 210,
+        "y": 72,
+        "width": 558,
+        "height": 665,
+        "right": 768,
+        "bottom": 737,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 558,
+        "clientWidth": 558
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "768-pointer-03-read",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "document": {
+        "width": 768,
+        "clientWidth": 768
+      },
+      "workspace": "workspace",
+      "heading": "Abductor hallucis",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Abductor hallucis",
+        "action": "select",
+        "outline": "rgb(197, 237, 223) none 3px",
+        "box": {
+          "x": 41,
+          "y": 347,
+          "width": 126,
+          "height": 50.390625,
+          "top": 347,
+          "right": 167,
+          "bottom": 397.390625,
+          "left": 41
+        },
+        "hitTag": "SPAN"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 210,
+        "height": 952,
+        "right": 210,
+        "bottom": 1024,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 209,
+        "clientWidth": 209
+      },
+      "right": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "search": {
+        "x": 19,
+        "y": 171,
+        "width": 171,
+        "height": 39,
+        "right": 190,
+        "bottom": 210,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 169,
+        "clientWidth": 169
+      },
+      "canvas": {
+        "x": 210,
+        "y": 72,
+        "width": 558,
+        "height": 665,
+        "right": 768,
+        "bottom": 737,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 558,
+        "clientWidth": 558
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "768-pointer-04-clinical",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "document": {
+        "width": 768,
+        "clientWidth": 768
+      },
+      "workspace": "workspace show-right",
+      "heading": "Midportion Achilles tendinopathy",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Achilles · midportion",
+        "action": "condition",
+        "outline": "rgb(225, 239, 228) none 3px",
+        "box": {
+          "x": 222,
+          "y": 920,
+          "width": 126.1640625,
+          "height": 26.5,
+          "top": 920,
+          "right": 348.1640625,
+          "bottom": 946.5,
+          "left": 222
+        },
+        "hitTag": "BUTTON"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 210,
+        "height": 952,
+        "right": 210,
+        "bottom": 1024,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 209,
+        "clientWidth": 209
+      },
+      "right": {
+        "x": 458,
+        "y": 72,
+        "width": 310,
+        "height": 952,
+        "right": 768,
+        "bottom": 1024,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 309,
+        "clientWidth": 309
+      },
+      "search": {
+        "x": 19,
+        "y": 171,
+        "width": 171,
+        "height": 39,
+        "right": 190,
+        "bottom": 210,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 169,
+        "clientWidth": 169
+      },
+      "canvas": {
+        "x": 210,
+        "y": 72,
+        "width": 558,
+        "height": 658,
+        "right": 768,
+        "bottom": 730,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 558,
+        "clientWidth": 558
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "768-pointer-05-locate",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "document": {
+        "width": 768,
+        "clientWidth": 768
+      },
+      "workspace": "workspace show-right",
+      "heading": "Midportion Achilles tendinopathy",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Locate on model ",
+        "action": "locate",
+        "outline": "rgb(210, 228, 195) none 3px",
+        "box": {
+          "x": 493,
+          "y": 483.796875,
+          "width": 108.234375,
+          "height": 22.5,
+          "top": 483.796875,
+          "right": 601.234375,
+          "bottom": 506.296875,
+          "left": 493
+        },
+        "hitTag": "BUTTON"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 210,
+        "height": 952,
+        "right": 210,
+        "bottom": 1024,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 209,
+        "clientWidth": 209
+      },
+      "right": {
+        "x": 458,
+        "y": 72,
+        "width": 310,
+        "height": 952,
+        "right": 768,
+        "bottom": 1024,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 309,
+        "clientWidth": 309
+      },
+      "search": {
+        "x": 19,
+        "y": 171,
+        "width": 171,
+        "height": 39,
+        "right": 190,
+        "bottom": 210,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 169,
+        "clientWidth": 169
+      },
+      "canvas": {
+        "x": 210,
+        "y": 72,
+        "width": 558,
+        "height": 658,
+        "right": 768,
+        "bottom": 730,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 558,
+        "clientWidth": 558
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "768-keyboard-01-shortcut",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "document": {
+        "width": 768,
+        "clientWidth": 768
+      },
+      "workspace": "workspace",
+      "heading": "A closer look.",
+      "notesScroll": 0,
+      "active": {
+        "tag": "INPUT",
+        "id": "search",
+        "text": "",
+        "action": null,
+        "outline": "rgb(228, 236, 234) none 3px",
+        "box": {
+          "x": 49.0234375,
+          "y": 181.75,
+          "width": 96.9765625,
+          "height": 17.5,
+          "top": 181.75,
+          "right": 146,
+          "bottom": 199.25,
+          "left": 49.0234375
+        },
+        "hitTag": "INPUT"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 210,
+        "height": 952,
+        "right": 210,
+        "bottom": 1024,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 209,
+        "clientWidth": 209
+      },
+      "right": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "search": {
+        "x": 19,
+        "y": 171,
+        "width": 161,
+        "height": 39,
+        "right": 180,
+        "bottom": 210,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 159,
+        "clientWidth": 159
+      },
+      "canvas": {
+        "x": 210,
+        "y": 72,
+        "width": 558,
+        "height": 665,
+        "right": 768,
+        "bottom": 737,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 558,
+        "clientWidth": 558
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "768-keyboard-02-search",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "document": {
+        "width": 768,
+        "clientWidth": 768
+      },
+      "workspace": "workspace",
+      "heading": "A closer look.",
+      "notesScroll": 0,
+      "active": {
+        "tag": "INPUT",
+        "id": "search",
+        "text": "",
+        "action": null,
+        "outline": "rgb(228, 236, 234) none 3px",
+        "box": {
+          "x": 49.328125,
+          "y": 181.75,
+          "width": 106.671875,
+          "height": 17.5,
+          "top": 181.75,
+          "right": 156,
+          "bottom": 199.25,
+          "left": 49.328125
+        },
+        "hitTag": "INPUT"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 210,
+        "height": 952,
+        "right": 210,
+        "bottom": 1024,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 209,
+        "clientWidth": 209
+      },
+      "right": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "search": {
+        "x": 19,
+        "y": 171,
+        "width": 171,
+        "height": 39,
+        "right": 190,
+        "bottom": 210,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 169,
+        "clientWidth": 169
+      },
+      "canvas": {
+        "x": 210,
+        "y": 72,
+        "width": 558,
+        "height": 665,
+        "right": 768,
+        "bottom": 737,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 558,
+        "clientWidth": 558
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "768-keyboard-03-read",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "document": {
+        "width": 768,
+        "clientWidth": 768
+      },
+      "workspace": "workspace",
+      "heading": "Abductor hallucis",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Abductor hallucis",
+        "action": "select",
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "box": {
+          "x": 41,
+          "y": 347,
+          "width": 126,
+          "height": 50.390625,
+          "top": 347,
+          "right": 167,
+          "bottom": 397.390625,
+          "left": 41
+        },
+        "hitTag": "SPAN"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 210,
+        "height": 952,
+        "right": 210,
+        "bottom": 1024,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 209,
+        "clientWidth": 209
+      },
+      "right": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "right": 0,
+        "bottom": 0,
+        "display": "none",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 0,
+        "clientWidth": 0
+      },
+      "search": {
+        "x": 19,
+        "y": 171,
+        "width": 171,
+        "height": 39,
+        "right": 190,
+        "bottom": 210,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 169,
+        "clientWidth": 169
+      },
+      "canvas": {
+        "x": 210,
+        "y": 72,
+        "width": 558,
+        "height": 665,
+        "right": 768,
+        "bottom": 737,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 558,
+        "clientWidth": 558
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "768-keyboard-04-clinical",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "document": {
+        "width": 768,
+        "clientWidth": 768
+      },
+      "workspace": "workspace show-right",
+      "heading": "Midportion Achilles tendinopathy",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Achilles · midportion",
+        "action": "condition",
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "box": {
+          "x": 222,
+          "y": 920,
+          "width": 126.1640625,
+          "height": 26.5,
+          "top": 920,
+          "right": 348.1640625,
+          "bottom": 946.5,
+          "left": 222
+        },
+        "hitTag": "BUTTON"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 210,
+        "height": 952,
+        "right": 210,
+        "bottom": 1024,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 209,
+        "clientWidth": 209
+      },
+      "right": {
+        "x": 458,
+        "y": 72,
+        "width": 310,
+        "height": 952,
+        "right": 768,
+        "bottom": 1024,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 309,
+        "clientWidth": 309
+      },
+      "search": {
+        "x": 19,
+        "y": 171,
+        "width": 171,
+        "height": 39,
+        "right": 190,
+        "bottom": 210,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 169,
+        "clientWidth": 169
+      },
+      "canvas": {
+        "x": 210,
+        "y": 72,
+        "width": 558,
+        "height": 658,
+        "right": 768,
+        "bottom": 730,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 558,
+        "clientWidth": 558
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "768-keyboard-05-locate",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "document": {
+        "width": 768,
+        "clientWidth": 768
+      },
+      "workspace": "workspace show-right",
+      "heading": "Midportion Achilles tendinopathy",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Locate on model ",
+        "action": "locate",
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "box": {
+          "x": 493,
+          "y": 483.796875,
+          "width": 108.234375,
+          "height": 22.5,
+          "top": 483.796875,
+          "right": 601.234375,
+          "bottom": 506.296875,
+          "left": 493
+        },
+        "hitTag": "BUTTON"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 210,
+        "height": 952,
+        "right": 210,
+        "bottom": 1024,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 209,
+        "clientWidth": 209
+      },
+      "right": {
+        "x": 458,
+        "y": 72,
+        "width": 310,
+        "height": 952,
+        "right": 768,
+        "bottom": 1024,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 309,
+        "clientWidth": 309
+      },
+      "search": {
+        "x": 19,
+        "y": 171,
+        "width": 171,
+        "height": 39,
+        "right": 190,
+        "bottom": 210,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 169,
+        "clientWidth": 169
+      },
+      "canvas": {
+        "x": 210,
+        "y": 72,
+        "width": 558,
+        "height": 658,
+        "right": 768,
+        "bottom": 730,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 558,
+        "clientWidth": 558
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "1440-pointer-02-search",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "clientWidth": 1440
+      },
+      "workspace": "workspace",
+      "heading": "A closer look.",
+      "notesScroll": 0,
+      "active": {
+        "tag": "INPUT",
+        "id": "search",
+        "text": "",
+        "action": null,
+        "outline": "rgb(228, 236, 234) none 3px",
+        "box": {
+          "x": 50.3984375,
+          "y": 188.25,
+          "width": 153.6015625,
+          "height": 17.5,
+          "top": 188.25,
+          "right": 204,
+          "bottom": 205.75,
+          "left": 50.3984375
+        },
+        "hitTag": "INPUT"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 258,
+        "height": 828,
+        "right": 258,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 257,
+        "clientWidth": 257
+      },
+      "right": {
+        "x": 1128,
+        "y": 72,
+        "width": 312,
+        "height": 828,
+        "right": 1440,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 311,
+        "clientWidth": 311
+      },
+      "search": {
+        "x": 19,
+        "y": 177.5,
+        "width": 219,
+        "height": 39,
+        "right": 238,
+        "bottom": 216.5,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 217,
+        "clientWidth": 217
+      },
+      "canvas": {
+        "x": 258,
+        "y": 72,
+        "width": 870,
+        "height": 538,
+        "right": 1128,
+        "bottom": 610,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 870,
+        "clientWidth": 870
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "1440-pointer-03-read",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "clientWidth": 1440
+      },
+      "workspace": "workspace",
+      "heading": "Abductor hallucis",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Abductor hallucis",
+        "action": "select",
+        "outline": "rgb(197, 237, 223) none 3px",
+        "box": {
+          "x": 41,
+          "y": 353.5,
+          "width": 174,
+          "height": 32.1953125,
+          "top": 353.5,
+          "right": 215,
+          "bottom": 385.6953125,
+          "left": 41
+        },
+        "hitTag": "SPAN"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 258,
+        "height": 828,
+        "right": 258,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 257,
+        "clientWidth": 257
+      },
+      "right": {
+        "x": 1128,
+        "y": 72,
+        "width": 312,
+        "height": 828,
+        "right": 1440,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 311,
+        "clientWidth": 311
+      },
+      "search": {
+        "x": 19,
+        "y": 177.5,
+        "width": 219,
+        "height": 39,
+        "right": 238,
+        "bottom": 216.5,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 217,
+        "clientWidth": 217
+      },
+      "canvas": {
+        "x": 258,
+        "y": 72,
+        "width": 870,
+        "height": 538,
+        "right": 1128,
+        "bottom": 610,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 870,
+        "clientWidth": 870
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "1440-pointer-04-clinical",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "clientWidth": 1440
+      },
+      "workspace": "workspace",
+      "heading": "Midportion Achilles tendinopathy",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Achilles · midportion",
+        "action": "condition",
+        "outline": "rgb(225, 239, 228) none 3px",
+        "box": {
+          "x": 278,
+          "y": 793,
+          "width": 126.1640625,
+          "height": 26.5,
+          "top": 793,
+          "right": 404.1640625,
+          "bottom": 819.5,
+          "left": 278
+        },
+        "hitTag": "BUTTON"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 258,
+        "height": 828,
+        "right": 258,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 257,
+        "clientWidth": 257
+      },
+      "right": {
+        "x": 1128,
+        "y": 72,
+        "width": 312,
+        "height": 828,
+        "right": 1440,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 311,
+        "clientWidth": 311
+      },
+      "search": {
+        "x": 19,
+        "y": 177.5,
+        "width": 219,
+        "height": 39,
+        "right": 238,
+        "bottom": 216.5,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 217,
+        "clientWidth": 217
+      },
+      "canvas": {
+        "x": 258,
+        "y": 72,
+        "width": 870,
+        "height": 531,
+        "right": 1128,
+        "bottom": 603,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 870,
+        "clientWidth": 870
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "1440-pointer-05-locate",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "clientWidth": 1440
+      },
+      "workspace": "workspace",
+      "heading": "Midportion Achilles tendinopathy",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Locate on model ",
+        "action": "locate",
+        "outline": "rgb(210, 228, 195) none 3px",
+        "box": {
+          "x": 1167,
+          "y": 492.171875,
+          "width": 108.234375,
+          "height": 22.5,
+          "top": 492.171875,
+          "right": 1275.234375,
+          "bottom": 514.671875,
+          "left": 1167
+        },
+        "hitTag": "BUTTON"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 258,
+        "height": 828,
+        "right": 258,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 257,
+        "clientWidth": 257
+      },
+      "right": {
+        "x": 1128,
+        "y": 72,
+        "width": 312,
+        "height": 828,
+        "right": 1440,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 311,
+        "clientWidth": 311
+      },
+      "search": {
+        "x": 19,
+        "y": 177.5,
+        "width": 219,
+        "height": 39,
+        "right": 238,
+        "bottom": 216.5,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 217,
+        "clientWidth": 217
+      },
+      "canvas": {
+        "x": 258,
+        "y": 72,
+        "width": 870,
+        "height": 531,
+        "right": 1128,
+        "bottom": 603,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 870,
+        "clientWidth": 870
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "1440-keyboard-01-shortcut",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "clientWidth": 1440
+      },
+      "workspace": "workspace",
+      "heading": "A closer look.",
+      "notesScroll": 0,
+      "active": {
+        "tag": "INPUT",
+        "id": "search",
+        "text": "",
+        "action": null,
+        "outline": "rgb(228, 236, 234) none 3px",
+        "box": {
+          "x": 50.21875,
+          "y": 188.25,
+          "width": 143.78125,
+          "height": 17.5,
+          "top": 188.25,
+          "right": 194,
+          "bottom": 205.75,
+          "left": 50.21875
+        },
+        "hitTag": "INPUT"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 258,
+        "height": 828,
+        "right": 258,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 257,
+        "clientWidth": 257
+      },
+      "right": {
+        "x": 1128,
+        "y": 72,
+        "width": 312,
+        "height": 828,
+        "right": 1440,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 311,
+        "clientWidth": 311
+      },
+      "search": {
+        "x": 19,
+        "y": 177.5,
+        "width": 209,
+        "height": 39,
+        "right": 228,
+        "bottom": 216.5,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 207,
+        "clientWidth": 207
+      },
+      "canvas": {
+        "x": 258,
+        "y": 72,
+        "width": 870,
+        "height": 538,
+        "right": 1128,
+        "bottom": 610,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 870,
+        "clientWidth": 870
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "1440-keyboard-02-search",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "clientWidth": 1440
+      },
+      "workspace": "workspace",
+      "heading": "A closer look.",
+      "notesScroll": 0,
+      "active": {
+        "tag": "INPUT",
+        "id": "search",
+        "text": "",
+        "action": null,
+        "outline": "rgb(228, 236, 234) none 3px",
+        "box": {
+          "x": 50.3984375,
+          "y": 188.25,
+          "width": 153.6015625,
+          "height": 17.5,
+          "top": 188.25,
+          "right": 204,
+          "bottom": 205.75,
+          "left": 50.3984375
+        },
+        "hitTag": "INPUT"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 258,
+        "height": 828,
+        "right": 258,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 257,
+        "clientWidth": 257
+      },
+      "right": {
+        "x": 1128,
+        "y": 72,
+        "width": 312,
+        "height": 828,
+        "right": 1440,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 311,
+        "clientWidth": 311
+      },
+      "search": {
+        "x": 19,
+        "y": 177.5,
+        "width": 219,
+        "height": 39,
+        "right": 238,
+        "bottom": 216.5,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 217,
+        "clientWidth": 217
+      },
+      "canvas": {
+        "x": 258,
+        "y": 72,
+        "width": 870,
+        "height": 538,
+        "right": 1128,
+        "bottom": 610,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 870,
+        "clientWidth": 870
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "1440-keyboard-03-read",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "clientWidth": 1440
+      },
+      "workspace": "workspace",
+      "heading": "Abductor hallucis",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Abductor hallucis",
+        "action": "select",
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "box": {
+          "x": 41,
+          "y": 353.5,
+          "width": 174,
+          "height": 32.1953125,
+          "top": 353.5,
+          "right": 215,
+          "bottom": 385.6953125,
+          "left": 41
+        },
+        "hitTag": "SPAN"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 258,
+        "height": 828,
+        "right": 258,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 257,
+        "clientWidth": 257
+      },
+      "right": {
+        "x": 1128,
+        "y": 72,
+        "width": 312,
+        "height": 828,
+        "right": 1440,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 311,
+        "clientWidth": 311
+      },
+      "search": {
+        "x": 19,
+        "y": 177.5,
+        "width": 219,
+        "height": 39,
+        "right": 238,
+        "bottom": 216.5,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 217,
+        "clientWidth": 217
+      },
+      "canvas": {
+        "x": 258,
+        "y": 72,
+        "width": 870,
+        "height": 538,
+        "right": 1128,
+        "bottom": 610,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 870,
+        "clientWidth": 870
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "1440-keyboard-04-clinical",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "clientWidth": 1440
+      },
+      "workspace": "workspace",
+      "heading": "Midportion Achilles tendinopathy",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Achilles · midportion",
+        "action": "condition",
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "box": {
+          "x": 278,
+          "y": 793,
+          "width": 126.1640625,
+          "height": 26.5,
+          "top": 793,
+          "right": 404.1640625,
+          "bottom": 819.5,
+          "left": 278
+        },
+        "hitTag": "BUTTON"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 258,
+        "height": 828,
+        "right": 258,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 257,
+        "clientWidth": 257
+      },
+      "right": {
+        "x": 1128,
+        "y": 72,
+        "width": 312,
+        "height": 828,
+        "right": 1440,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 311,
+        "clientWidth": 311
+      },
+      "search": {
+        "x": 19,
+        "y": 177.5,
+        "width": 219,
+        "height": 39,
+        "right": 238,
+        "bottom": 216.5,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 217,
+        "clientWidth": 217
+      },
+      "canvas": {
+        "x": 258,
+        "y": 72,
+        "width": 870,
+        "height": 531,
+        "right": 1128,
+        "bottom": 603,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 870,
+        "clientWidth": 870
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    },
+    {
+      "name": "1440-keyboard-05-locate",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "document": {
+        "width": 1440,
+        "clientWidth": 1440
+      },
+      "workspace": "workspace",
+      "heading": "Midportion Achilles tendinopathy",
+      "notesScroll": 0,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "text": "Locate on model ",
+        "action": "locate",
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "box": {
+          "x": 1167,
+          "y": 492.171875,
+          "width": 108.234375,
+          "height": 22.5,
+          "top": 492.171875,
+          "right": 1275.234375,
+          "bottom": 514.671875,
+          "left": 1167
+        },
+        "hitTag": "BUTTON"
+      },
+      "left": {
+        "x": 0,
+        "y": 72,
+        "width": 258,
+        "height": 828,
+        "right": 258,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 257,
+        "clientWidth": 257
+      },
+      "right": {
+        "x": 1128,
+        "y": 72,
+        "width": 312,
+        "height": 828,
+        "right": 1440,
+        "bottom": 900,
+        "display": "flex",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 311,
+        "clientWidth": 311
+      },
+      "search": {
+        "x": 19,
+        "y": 177.5,
+        "width": 219,
+        "height": 39,
+        "right": 238,
+        "bottom": 216.5,
+        "display": "flex",
+        "outline": "rgb(144, 163, 166) none 3px",
+        "scrollWidth": 217,
+        "clientWidth": 217
+      },
+      "canvas": {
+        "x": 258,
+        "y": 72,
+        "width": 870,
+        "height": 531,
+        "right": 1128,
+        "bottom": 603,
+        "display": "block",
+        "outline": "rgb(231, 238, 236) none 3px",
+        "scrollWidth": 870,
+        "clientWidth": 870
+      },
+      "returnButton": null,
+      "model": "Z-Anatomy · CC BY-SA 4.0"
+    }
+  ],
+  "errors": []
+}

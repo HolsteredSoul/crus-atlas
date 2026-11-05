@@ -35,3 +35,10 @@ preserves geometry and markers and proves that preservation before updating a
 registration fingerprint. See `docs/pillars/BATCH2-ACCEPTANCE.md`. The reviewed
 plantar-interossei candidate failed its attachment gate and remains withheld;
 the rejection and revival requirement are in `rejected-approaches.md`.
+
+Batch 3 keeps the responsive panels nonmodal and centralizes transitions in
+`src/main.ts`: only one overlay, occluded controls inert, visible focus on entry
+and breakpoint changes, Escape closes first, and Locate/return retains clinical
+context. Record scroll only from visible clinical content and restore it after
+showing the panel. The FHB pair remains evidence-only/withheld under the rejection
+ledger; no geometry or teaching metadata changed in this batch.

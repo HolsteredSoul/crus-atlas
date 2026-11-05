@@ -207,3 +207,39 @@ seven of eight citation clicks opened readable pages. See
 The batch remains local and uncommitted. Pause for user review; no further
 candidate review, content expansion, deployment or backlog work is authorized by
 this completion note alone.
+
+## Batch 3 — mobile learning flow and next-source feasibility
+
+The user authorized publication and continued workflows on 2026-11-05. Completed
+batches 1/2 were committed in `b25b445`, with status commit `313b366`, and pushed to
+`origin/master`. PM monitors the existing Pages workflow; the new work below is a
+separate bounded batch with production anatomy/content frozen.
+
+| Owner | Exclusive files | Assignment and gate |
+| --- | --- | --- |
+| Engineering | `src/main.ts`; `src/viewer.ts` only if PM confirms a necessary focus integration | E3/V02: Search opens its hidden panel; visible focus and expanded/controls semantics; predictable Escape; Locate exposes the model and returns to retained notes; keyboard/pointer and breakpoint regressions |
+| Visual | `src/style.css` | Support the agreed panel flow and visible Search focus; preserve desktop and Explode layouts; compare 320/390/768/1440 px |
+| Education | Own report/evidence only | Approve learner-facing labels and sequence, then independently verify foot/calf search/read/Locate/return with context retained |
+| Anatomy | Own report/evidence only | Read-only feasibility review of pinned medial/lateral flexor-hallucis-brevis heads, registered course/attachments and local contact evidence; no production addition or repair |
+| PM | Shared docs and acceptance evidence | Monitor chats and deployment, coordinate interface decisions, inspect changes and independently verify the integrated result |
+
+Keep the existing nonmodal panel structure unless evidence requires a more complex
+design. A hidden/occluded panel must not retain invisible keyboard stops. Narrow
+overlays must not overlap one another. Explicit Locate closes the overlay and
+focuses the visible model while retaining its card; reopening notes preserves
+context. Desktop detail panels remain available. Existing source/uncertainty labels,
+all 94 model entries, 25 markers and 20 clinical cards are unchanged.
+
+No new dependency, full dock redesign, unrelated accessibility/lifecycle repair,
+candidate cascade or anatomy export is included. Engineering owns final tests/build
+after production changes freeze. PM owns Git and publication; workers must not
+commit or push. Complete and verify this batch, then pause for review.
+
+Batch 3 passed integration: 37 Engineering browser checks, 14 independent PM
+cases, 11 project tests and the production build. Education passed six journeys,
+nine content/coverage samples and seven resize transitions; Visual passed eight
+journeys plus eight targeted final resize/focus checks. Two observed hidden-scroll
+and breakpoint-focus failures were fixed and rechecked before acceptance. FHB
+remains withheld after source review; all production anatomy/content is unchanged.
+See `docs/pillars/BATCH3-ACCEPTANCE.md`. PM is completing the authorized commit/push
+workflow and will verify the deployed result before closing this batch.

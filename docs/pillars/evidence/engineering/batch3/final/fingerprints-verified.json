@@ -1,0 +1,37 @@
+[
+  {
+    "file": "src/main.ts",
+    "sha256": "b074840dc1fa421aa3b6d7343fd01401eba3102cc6a8d69441a147a59c5aac44",
+    "unchanged": true
+  },
+  {
+    "file": "src/style.css",
+    "sha256": "a4c6f2b04fec7d324e49944dbde82efe9bb0fdb3e7795a91d77925580cf6f00d",
+    "unchanged": true
+  },
+  {
+    "file": "src/viewer.ts",
+    "sha256": "98b522218de7faf3643c59d34549f6893c3d2ff41a89a9fda0ebdf949fee5a11",
+    "unchanged": true
+  },
+  {
+    "file": "src/catalogue.ts",
+    "sha256": "60828aae7ace97d77e3e07e2665bca373159e307a32dac9d21586acd242e3557",
+    "unchanged": true
+  },
+  {
+    "file": "src/conditions.ts",
+    "sha256": "fa8df6288bbbcb343432ef120c27f794b0496b5fbe1ecd43dddb0cd539f5e399",
+    "unchanged": true
+  },
+  {
+    "file": "tests/atlas.test.ts",
+    "sha256": "a81475ee49b6b35e51824145684619381d27124b1c5772b9befdcfb237e74c1a",
+    "unchanged": true
+  },
+  {
+    "file": "public/models/right-lower-leg.glb",
+    "sha256": "a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda",
+    "unchanged": true
+  }
+]

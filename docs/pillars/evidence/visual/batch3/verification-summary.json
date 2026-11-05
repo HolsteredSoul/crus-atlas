@@ -1,0 +1,51 @@
+{
+  "baselineStates": 36,
+  "finalStates": 45,
+  "completedJourneys": 8,
+  "locateReturnCases": 6,
+  "documentOverflowCases": 0,
+  "simultaneousOverlayCases": 0,
+  "returnControlConflicts": [],
+  "hiddenControlVisibilityFailures": [],
+  "desktopReturnVisible": [],
+  "priorCssUnchanged": true,
+  "preserved": [
+    {
+      "file": "src/viewer.ts",
+      "unchanged": true
+    },
+    {
+      "file": "src/catalogue.ts",
+      "unchanged": true
+    },
+    {
+      "file": "src/tissue-palette.json",
+      "unchanged": true
+    },
+    {
+      "file": "src/conditions.ts",
+      "unchanged": true
+    },
+    {
+      "file": "src/landmarks.json",
+      "unchanged": true
+    },
+    {
+      "file": "public/models/right-lower-leg.glb",
+      "unchanged": true
+    }
+  ],
+  "browserErrors": [],
+  "cssSha256": "a4c6f2b04fec7d324e49944dbde82efe9bb0fdb3e7795a91d77925580cf6f00d",
+  "priorCssComparison": "Normalize working-copy CRLF and repository LF, then require the complete prior stylesheet as an unchanged prefix.",
+  "visibleFocusChecks": {
+    "search": true,
+    "detailKeyboard": true,
+    "canvasKeyboard": true,
+    "returnKeyboard": true
+  },
+  "desktopLayoutDifferences": [],
+  "filesChangedAfterCapture": [
+    "src/main.ts"
+  ]
+}

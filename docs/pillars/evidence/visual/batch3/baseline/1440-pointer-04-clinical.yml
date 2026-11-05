@@ -1,0 +1,113 @@
+- banner:
+  - link "CRUS atlas home":
+    - /url: ./
+    - text: CRUS ANATOMY ATLAS
+  - text: Human anatomy /
+  - strong: Lower leg
+  - text: R Educational edition
+  - button "Help and model information"
+- main:
+  - complementary "Anatomy layers":
+    - text: EXPLORE
+    - heading "Lower leg." [level=1]
+    - text: RIGHT
+    - searchbox "Search structures": abductor
+    - text: / ANATOMY LAYERS
+    - button "Restore all"
+    - button "Muscles 1" [expanded]
+    - button "Solo"
+    - button "Toggle Muscles"
+    - button "Foot" [expanded]
+    - button "Solo"
+    - button "Abductor hallucis"
+    - button "Hide Abductor hallucis"
+    - group: Tissue colours
+    - button "X-ray bones"
+    - button "Fade others"
+    - text: 69 / 94 visible mm
+  - region "Anatomy viewer":
+    - text: REGIONAL ANATOMY
+    - heading "Crus & ankle" [level=2]
+    - text: Right lower limb · posterior landmark view Z-Anatomy · CC BY-SA 4.0
+    - button "Focus selection"
+    - button "Isolate selection"
+    - button "Hide selection"
+    - button "Reset atlas"
+    - text: S M A RIGHT LEG Drag to orbit · Scroll to zoom · Right-drag to pan Interactive 3D PROXIMAL +Y Achilles tendon VIEW
+    - button "Anterior"
+    - button "Posterior" [pressed]
+    - button "Medial"
+    - button "Lateral"
+    - button "Knee plateau"
+    - button "Ankle mortise"
+    - button "Foot"
+    - button "Sole"
+    - button "Reset view"
+    - text: EXPLODE
+    - combobox "Explode mode":
+      - option "Compartment" [selected]
+      - option "Hierarchical"
+      - option "Inventory"
+    - slider "Explode amount": "0"
+    - status: 0%
+    - button "Reassemble"
+    - text: CLINICAL EXPLORER Illustrative overlays
+    - button "Clear overlay"
+    - group "Filter clinical conditions by region":
+      - button "All" [pressed]
+      - button "Foot & ankle"
+      - button "Calf & knee"
+    - button "Achilles · midportion" [pressed]
+    - button "Achilles · insertion"
+    - button "Achilles rupture"
+    - button "Tibialis posterior"
+    - button "Peroneal tendons"
+    - button "Tennis leg"
+    - button "Soleus strain"
+    - button "Anterior CECS"
+    - button "Deep posterior CECS"
+    - button "Lateral ankle sprain"
+    - button "Syndesmosis"
+    - button "Medial tibial stress"
+    - button "Tibial stress fracture"
+    - button "Fibular neck landmark"
+    - button "Plantar fasciitis"
+    - button "FHL tendon sheath"
+    - button "Navicular stress injury"
+    - button "Metatarsal stress injury"
+    - button "Calcaneal stress injury"
+    - button "Talar-dome lesion"
+  - complementary "Structure and clinical details":
+    - tablist "Detail view":
+      - tab "Structure"
+      - tab "Clinical notes" [selected]
+    - tabpanel "Clinical notes":
+      - text: Posterior ankle
+      - heading "Midportion Achilles tendinopathy" [level=2]
+      - paragraph: Repeated tendon loading can produce pain and structural change in the Achilles midportion.
+      - text: Palpation landmark
+      - paragraph: Posterior tendon, approximately 2–6 cm proximal to the calcaneal insertion; the amber region is schematic.
+      - button "Locate on model"
+      - heading "Imaging considerations" [level=3]
+      - text: US
+      - paragraph: Assesses tendon thickness, fibrillar structure and Doppler signal dynamically.
+      - text: MRI
+      - paragraph: Shows tendon structure and the extent of surrounding tissue change; findings need clinical correlation.
+      - heading "Look-alikes" [level=3]
+      - paragraph: Insertional tendinopathy, paratenon irritation and partial tear.
+      - heading "Related structures" [level=3]
+      - button "Achilles tendon"
+      - heading "References" [level=3]
+      - link "AAOS · Achilles tendinitis":
+        - /url: https://www.orthoinfo.org/diseases--conditions/achilles-tendinitis/
+      - link "ESSR · Ankle ultrasound guidelines":
+        - /url: https://www.essr.org/content-essr/uploads/2016/10/ankle.pdf
+    - text: Section plane
+    - checkbox "Enable clipping plane"
+    - slider "Clipping height in millimetres" [disabled]: "300"
+    - text: Distal
+    - status: 300 mm
+    - text: Proximal
+    - paragraph:
+      - strong: For education only.
+      - text: Not a medical device. Not for diagnosis or surgical planning. Source anatomy; clinical overlays are schematic.

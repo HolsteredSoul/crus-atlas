@@ -1,0 +1,121 @@
+- banner:
+  - link "CRUS atlas home":
+    - /url: ./
+    - text: CRUS ANATOMY ATLAS
+  - text: Human anatomy /
+  - strong: Lower leg
+  - text: R Educational edition
+  - button "Help and model information"
+- main:
+  - complementary "Anatomy layers":
+    - text: EXPLORE
+    - heading "Lower leg." [level=1]
+    - text: RIGHT
+    - searchbox "Search structures": Abductor hallucis
+    - text: / ANATOMY LAYERS
+    - button "Restore all"
+    - button "Muscles 1" [expanded]
+    - button "Solo"
+    - button "Toggle Muscles"
+    - button "Foot" [expanded]
+    - button "Solo"
+    - button "Abductor hallucis"
+    - button "Hide Abductor hallucis"
+    - group: Tissue colours
+    - button "X-ray bones"
+    - button "Fade others"
+    - text: 69 / 94 visible mm
+  - region "Anatomy viewer":
+    - text: REGIONAL ANATOMY
+    - heading "Crus & ankle" [level=2]
+    - text: Right lower limb · posterior landmark view Z-Anatomy · CC BY-SA 4.0
+    - button "Focus selection"
+    - button "Isolate selection"
+    - button "Hide selection"
+    - button "Reset atlas"
+    - text: S M A RIGHT LEG Drag to orbit · Scroll to zoom · Right-drag to pan Interactive 3D PROXIMAL +Y Extensor digitorum brevis VIEW
+    - button "Anterior"
+    - button "Posterior" [pressed]
+    - button "Medial"
+    - button "Lateral"
+    - button "Knee plateau"
+    - button "Ankle mortise"
+    - button "Foot"
+    - button "Sole"
+    - button "Reset view"
+    - text: EXPLODE
+    - combobox "Explode mode":
+      - option "Compartment" [selected]
+      - option "Hierarchical"
+      - option "Inventory"
+    - slider "Explode amount": "0"
+    - status: 0%
+    - button "Reassemble"
+    - text: CLINICAL EXPLORER Illustrative overlays
+    - button "Clear overlay"
+    - group "Filter clinical conditions by region":
+      - button "All" [pressed]
+      - button "Foot & ankle"
+      - button "Calf & knee"
+    - button "Achilles · midportion"
+    - button "Achilles · insertion"
+    - button "Achilles rupture"
+    - button "Tibialis posterior"
+    - button "Peroneal tendons"
+    - button "Tennis leg"
+    - button "Soleus strain" [pressed]
+    - button "Anterior CECS"
+    - button "Deep posterior CECS"
+    - button "Lateral ankle sprain"
+    - button "Syndesmosis"
+    - button "Medial tibial stress"
+    - button "Tibial stress fracture"
+    - button "Fibular neck landmark"
+    - button "Plantar fasciitis"
+    - button "FHL tendon sheath"
+    - button "Navicular stress injury"
+    - button "Metatarsal stress injury"
+    - button "Calcaneal stress injury"
+    - button "Talar-dome lesion"
+  - complementary "Structure and clinical details":
+    - tablist "Detail view":
+      - tab "Structure" [selected]
+      - tab "Clinical notes"
+    - tabpanel "Structure":
+      - text: Muscles / Right
+      - button "Clear selection"
+      - heading "Extensor digitorum brevis" [level=2]
+      - text: Foot
+      - paragraph: A short toe-extensor muscle on the upper side of the foot. Its main bony origin is on the upper outer heel bone. In this atlas, the short extensor going to the great toe is listed separately as extensor hallucis brevis.
+      - region "Model coverage":
+        - heading "Model coverage" [level=3]
+        - paragraph: Extensor hallucis brevis and the long toe-extensor tendon are separate selections. Fine extensor expansions are not separately selectable, and complete extensor-hood anatomy has not been established in these source surfaces.
+      - strong: source mesh
+      - text: Z-Anatomy / BodyParts3D Technical review only; independent anatomical validation pending.
+      - button "Focus F"
+      - button "Isolate I"
+      - heading "Origin / proximal attachment" [level=3]
+      - paragraph: Upper outer surface of the calcaneus (heel bone). This is the main bony attachment.
+      - heading "Insertion / distal attachment" [level=3]
+      - paragraph: "Joins the extensor expansions of toes 2–4: tendon structures on the upper side of those toes, shared with the long toe extensor."
+      - heading "Function" [level=3]
+      - paragraph: Helps straighten toes 2–4. Compare it with the separately listed extensor hallucis brevis, which straightens the great toe.
+      - region "Anatomy references":
+        - heading "Anatomy references" [level=3]
+        - 'link "Texas Tech · Foot anatomy: separate EDB and EHB entries"':
+          - /url: https://anatomy.ttuhscep.edu/musculoskeletal_system/leg_tables.html
+        - link "UAMS · Lower-limb muscles and the EDB/EHB naming convention":
+          - /url: https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/
+      - heading "Related clinical landmarks 0" [level=3]
+      - paragraph: No overlay in this edition. Browse the clinical explorer for neighbouring landmarks.
+      - text: CATALOGUE ID
+      - code: extensor_digitorum_brevis
+    - text: Section plane
+    - checkbox "Enable clipping plane"
+    - slider "Clipping height in millimetres" [disabled]: "300"
+    - text: Distal
+    - status: 300 mm
+    - text: Proximal
+    - paragraph:
+      - strong: For education only.
+      - text: Not a medical device. Not for diagnosis or surgical planning. Source anatomy; clinical overlays are schematic.

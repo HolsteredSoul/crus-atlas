@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-05",
+  "decision": "withhold unchanged FHB source pair from integration",
+  "productionFiles": {
+    "src/catalogue.ts": "60828aae7ace97d77e3e07e2665bca373159e307a32dac9d21586acd242e3557",
+    "src/conditions.ts": "fa8df6288bbbcb343432ef120c27f794b0496b5fbe1ecd43dddb0cd539f5e399",
+    "src/landmarks.json": "65e84c8f3b3a58ba7e29a8c54c63f06a6a36a75055137d4d5a850cac3fe7fc12",
+    "assets/source.json": "70da3c2e40793c512470e335867f842cebfd04b96b2d664bac1304ffd6addf7e",
+    "assets/supplements.json": "c36acafcf2601b8a419387dfcbb2171d89e26be5d0c15b3331df7d0795123a3c",
+    "assets/unresolved.json": "c7e8742682d78816ae907942196e16eec6f8e16d79de0aa821e232f4f0b76c58",
+    "public/models/right-lower-leg.glb": "a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda",
+    "public/models/manifest.json": "cf219ba7ac2783bb1557906da7f70b67e7cae0b09aa9a9774897055d5646de2b",
+    "public/models/partition-audit.json": "8c9342b5f9abaa36230a4d5a59ddeaeafef28e0c6304fc2148b8848a6430d51d",
+    "assets/generated/crus-atlas.blend": "dddf8ee8296e80fb1c85aaeb4b06de8c4f98dc82a0b87a460bfca59f2d3b43e1",
+    "assets/review/foot-clinical-registration.json": "b7d013a88ef7ca8c0c3679d9dc513835a1fdb654bb5786ac53d91cb6f7180f8f"
+  },
+  "all11ProtectedFilesUnchanged": true,
+  "plantarInterosseiStillUnresolvedAndNotSupplemented": true,
+  "screenedAcceptedMeshesPerHead": 94,
+  "sourceTargetTrianglePairsChecked": 2795,
+  "reportLocalLinksChecked": 50,
+  "figures": {
+    "fhb-course.png": [
+      1950,
+      1200
+    ],
+    "fhb-lateral-fhl_tendon.png": [
+      2100,
+      924
+    ],
+    "fhb-lateral-foot_lumbricals.png": [
+      2100,
+      924
+    ],
+    "fhb-lateral-medial_cuneiform.png": [
+      2100,
+      924
+    ],
+    "fhb-lateral-metatarsal_1.png": [
+      2100,
+      924
+    ],
+    "fhb-lateral-sesamoids.png": [
+      2100,
+      924
+    ],
+    "fhb-lateral-toe_1_proximal.png": [
+      2100,
+      924
+    ],
+    "fhb-medial-medial_cuneiform.png": [
+      2100,
+      924
+    ],
+    "fhb-medial-metatarsal_1.png": [
+      2100,
+      924
+    ],
+    "fhb-medial-sesamoids.png": [
+      2100,
+      924
+    ],
+    "fhb-medial-toe_1_proximal.png": [
+      2100,
+      924
+    ],
+    "fhb-serial-sections.png": [
+      2400,
+      825
+    ]
+  },
+  "evidenceSha256": {
+    "check-fhb.py": "140b81c6795bc09a71c5ffbe1b54fee421b9c363fad6636402bb9a2501f4dffb",
+    "fhb-audit.json": "b51aee25433c2f98cc8f91020688ea9a464bc5fd8d646889b222c8f7659f2f45",
+    "fhb-course.png": "1c02cb61abf6b1533e0851b5a0f453410aa58f8ae5386c1f1bb01f477e4ed833",
+    "fhb-lateral-fhl_tendon.png": "f793b35b2b7de9838aff308eeee66eee23341929d845c25c81d82d989460bca2",
+    "fhb-lateral-foot_lumbricals.png": "81971ec8101a339b4132c9e6a5ab9c598ae2de2e5ee8b5b83de17d507d285e9f",
+    "fhb-lateral-medial_cuneiform.png": "3b0b05c2b2aacd4999e745d44673a5741eed8c6fb377508314a2a10ee7a1870a",
+    "fhb-lateral-metatarsal_1.png": "c6b45e602c9ed7c5c19a41bbdffc684aa8d404446fdc736cd7c6a3c101309ffd",
+    "fhb-lateral-sesamoids.png": "765030f8c51cf44773434f44ee3b3e20a46b6978f9c19ab2ee0f8e3fe941dffb",
+    "fhb-lateral-toe_1_proximal.png": "ca368abfc331ee14b06221edfed5c735ddda8556fdece7397f17f514eeadfa5e",
+    "fhb-medial-medial_cuneiform.png": "228b0f6f63081ccdc659ab558f5a9ba5e8b486ca917672f236247125f0f72d0f",
+    "fhb-medial-metatarsal_1.png": "be4a4ce5b0abb9b90b883cee9073bc3423508d7a3adb8ca42940b863ab4fd280",
+    "fhb-medial-sesamoids.png": "1b9acbe193821c64a643d999f05b2740e3bf7e2f338954f7a948bbcf964bd6e0",
+    "fhb-medial-toe_1_proximal.png": "4523ad8e76dde488002f89be3f514233fd2d731af2c186f0487d15240f61e9f4",
+    "fhb-serial-sections.png": "888cd5616d912ac21c70a4bac5051ae0bb3aae8992d078fa48242eded2fb39d4",
+    "plot-fhb.py": "927d41ea84893632a178630961eaef137e8df9ffcd77be14193fab15fda07da2",
+    "review-fhb.py": "74b0005c6c8e38f4951c9407f9e9f6b1cfdfc884f48776de05dfbb959adc7954"
+  },
+  "limits": "Evidence-only verification; no production export, app tests, browser interaction or clinical validation."
+}

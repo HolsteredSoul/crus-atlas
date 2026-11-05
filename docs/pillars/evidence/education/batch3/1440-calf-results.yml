@@ -1,0 +1,115 @@
+- banner:
+  - link "CRUS atlas home":
+    - /url: ./
+    - text: CRUS ANATOMY ATLAS
+  - text: Human anatomy /
+  - strong: Lower leg
+  - text: R Educational edition
+  - button "Help and model information"
+- main:
+  - complementary "Anatomy layers":
+    - text: EXPLORE
+    - heading "Lower leg." [level=1]
+    - text: RIGHT
+    - searchbox "Search structures": soleus
+    - text: / ANATOMY LAYERS
+    - button "Restore all"
+    - button "Muscles 1" [expanded]
+    - button "Solo"
+    - button "Toggle Muscles"
+    - button "Superficial posterior" [expanded]
+    - button "Solo"
+    - button "Soleus"
+    - button "Hide Soleus"
+    - group: Tissue colours
+    - button "X-ray bones"
+    - button "Fade others"
+    - text: 70 / 94 visible mm
+  - region "Anatomy viewer":
+    - text: REGIONAL ANATOMY
+    - heading "Crus & ankle" [level=2]
+    - text: Right lower limb · sole landmark view Z-Anatomy · CC BY-SA 4.0
+    - button "Focus selection"
+    - button "Isolate selection"
+    - button "Hide selection"
+    - button "Reset atlas"
+    - text: S M A RIGHT LEG Drag to orbit · Scroll to zoom · Right-drag to pan Interactive 3D PROXIMAL +Y Plantar aponeurosis VIEW
+    - button "Anterior"
+    - button "Posterior"
+    - button "Medial"
+    - button "Lateral"
+    - button "Knee plateau"
+    - button "Ankle mortise"
+    - button "Foot"
+    - button "Sole" [pressed]
+    - button "Reset view"
+    - text: EXPLODE
+    - combobox "Explode mode":
+      - option "Compartment" [selected]
+      - option "Hierarchical"
+      - option "Inventory"
+    - slider "Explode amount": "0"
+    - status: 0%
+    - button "Reassemble"
+    - text: CLINICAL EXPLORER Illustrative overlays
+    - button "Clear overlay"
+    - group "Filter clinical conditions by region":
+      - button "All" [pressed]
+      - button "Foot & ankle"
+      - button "Calf & knee"
+    - button "Achilles · midportion"
+    - button "Achilles · insertion"
+    - button "Achilles rupture"
+    - button "Tibialis posterior"
+    - button "Peroneal tendons"
+    - button "Tennis leg"
+    - button "Soleus strain"
+    - button "Anterior CECS"
+    - button "Deep posterior CECS"
+    - button "Lateral ankle sprain"
+    - button "Syndesmosis"
+    - button "Medial tibial stress"
+    - button "Tibial stress fracture"
+    - button "Fibular neck landmark"
+    - button "Plantar fasciitis" [pressed]
+    - button "FHL tendon sheath"
+    - button "Navicular stress injury"
+    - button "Metatarsal stress injury"
+    - button "Calcaneal stress injury"
+    - button "Talar-dome lesion"
+  - complementary "Structure and clinical details":
+    - tablist "Detail view":
+      - tab "Structure"
+      - tab "Clinical notes" [selected]
+    - tabpanel "Clinical notes":
+      - text: Plantar heel
+      - heading "Plantar fasciitis / fasciopathy" [level=2]
+      - paragraph: Repeated loading can irritate and damage the proximal plantar fascia at its attachment beneath the heel.
+      - text: Palpation landmark
+      - paragraph: Plantar-medial calcaneal attachment, underneath the heel. First-step pain after rest is common but not diagnostic; this differs from the Achilles attachment behind the heel.
+      - button "Locate on model"
+      - paragraph: Amber marks an example proximal fascial region, not a measured lesion. The source sheet lacks detailed distal digital branches.
+      - heading "Imaging considerations" [level=3]
+      - text: US
+      - paragraph: When imaging is indicated, US assesses fascial thickness, fibre structure and tears; this condition is often assessed clinically.
+      - text: MRI
+      - paragraph: Shows fascia, surrounding tissue and alternative bone pathology when further assessment is needed.
+      - heading "Look-alikes" [level=3]
+      - paragraph: Calcaneal stress injury, heel fat-pad pain, nerve entrapment and insertional Achilles disease. A heel spur is not required and does not establish the cause of pain.
+      - heading "Related structures" [level=3]
+      - button "Plantar aponeurosis"
+      - button "Calcaneus"
+      - heading "References" [level=3]
+      - link "AAOS · Plantar fasciitis":
+        - /url: https://www.orthoinfo.org/diseases--conditions/plantar-fasciitis-and-bone-spurs
+      - link "ACR · Chronic foot pain":
+        - /url: https://acsearch.acr.org/docs/69424/Narrative/
+    - text: Section plane
+    - checkbox "Enable clipping plane"
+    - slider "Clipping height in millimetres" [disabled]: "300"
+    - text: Distal
+    - status: 300 mm
+    - text: Proximal
+    - paragraph:
+      - strong: For education only.
+      - text: Not a medical device. Not for diagnosis or surgical planning. Source anatomy; clinical overlays are schematic.

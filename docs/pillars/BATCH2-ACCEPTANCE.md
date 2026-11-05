@@ -114,3 +114,14 @@ rendering/styles, integrity checks, unresolved records and synchronized generate
 metadata. No dependency, clinical content, hosting or deployment change is included.
 Local browser evidence does not establish full accessibility conformance,
 representative-device performance or independent clinical/anatomical validation.
+
+## Publication
+
+The user authorized commit/push on 2026-11-05. Implementation and evidence were
+committed as `b25b445`, followed by status commit `313b366`, and pushed to
+`origin/master`. The existing [Pages workflow](https://github.com/HolsteredSoul/crus-atlas/actions/runs/42041173657)
+completed successfully. PM then opened the published atlas in fresh Chromium,
+verified the partial-source lumbrical title, coverage and three reference links,
+and fetched the live GLB: its SHA-256 matches the accepted asset exactly.
+No application page errors occurred. [Published verification](evidence/pm/published-batch2.json)
+and [viewed screenshot](evidence/pm/published-batch2.png).

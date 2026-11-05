@@ -1,0 +1,38 @@
+{
+  "phase": "baseline",
+  "baselineCommit": "313b366",
+  "fingerprints": [
+    {
+      "file": "src/main.ts",
+      "sha256": "89b13d39261c56651c7d23cb4a23ac40872a3ec05067d331db55cb89b2aa048c"
+    },
+    {
+      "file": "src/style.css",
+      "sha256": "159ed37ff8d4b1ad5fea6f984c20e445d6e61e0314825441868677685b818491"
+    },
+    {
+      "file": "src/viewer.ts",
+      "sha256": "98b522218de7faf3643c59d34549f6893c3d2ff41a89a9fda0ebdf949fee5a11"
+    },
+    {
+      "file": "src/catalogue.ts",
+      "sha256": "60828aae7ace97d77e3e07e2665bca373159e307a32dac9d21586acd242e3557"
+    },
+    {
+      "file": "src/tissue-palette.json",
+      "sha256": "5d2b2b6ff71cea1b07ca5124aab6a185df81b0e6c1459ef78bb0f0331092bf8e"
+    },
+    {
+      "file": "src/conditions.ts",
+      "sha256": "fa8df6288bbbcb343432ef120c27f794b0496b5fbe1ecd43dddb0cd539f5e399"
+    },
+    {
+      "file": "src/landmarks.json",
+      "sha256": "65e84c8f3b3a58ba7e29a8c54c63f06a6a36a75055137d4d5a850cac3fe7fc12"
+    },
+    {
+      "file": "public/models/right-lower-leg.glb",
+      "sha256": "a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda"
+    }
+  ]
+}

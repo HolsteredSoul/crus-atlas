@@ -1,0 +1,446 @@
+{
+  "browser": "153.0.8010.12",
+  "fontsReady": true,
+  "checks": 8,
+  "records": [
+    {
+      "name": "01-search-hidden-at-700",
+      "width": 700,
+      "height": 900,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "action": "left-panel",
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "box": {
+          "x": 575,
+          "y": 14,
+          "width": 31,
+          "height": 31,
+          "top": 14,
+          "right": 606,
+          "bottom": 45,
+          "left": 575
+        },
+        "inert": false
+      },
+      "workspace": "workspace",
+      "documentWidth": 700,
+      "clientWidth": 700,
+      "returnHidden": true,
+      "returnBox": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "returnDisplay": "none",
+      "viewport": {
+        "x": 0,
+        "y": 60,
+        "width": 700,
+        "height": 579,
+        "top": 60,
+        "right": 700,
+        "bottom": 639,
+        "left": 0
+      }
+    },
+    {
+      "name": "02-anatomy-toggle-hidden-at-701",
+      "width": 701,
+      "height": 900,
+      "active": {
+        "tag": "CANVAS",
+        "id": "",
+        "action": null,
+        "outline": "rgb(155, 217, 201) solid 2px",
+        "box": {
+          "x": 210,
+          "y": 72,
+          "width": 491,
+          "height": 541,
+          "top": 72,
+          "right": 701,
+          "bottom": 613,
+          "left": 210
+        },
+        "inert": false
+      },
+      "workspace": "workspace",
+      "documentWidth": 701,
+      "clientWidth": 701,
+      "returnHidden": true,
+      "returnBox": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "returnDisplay": "none",
+      "viewport": {
+        "x": 210,
+        "y": 72,
+        "width": 491,
+        "height": 541,
+        "top": 72,
+        "right": 701,
+        "bottom": 613,
+        "left": 210
+      }
+    },
+    {
+      "name": "03-narrow-notes-open-at-1000",
+      "width": 1000,
+      "height": 900,
+      "active": {
+        "tag": "DIV",
+        "id": "detail",
+        "action": null,
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "box": {
+          "x": 691,
+          "y": 130,
+          "width": 309,
+          "height": 591.5,
+          "top": 130,
+          "right": 1000,
+          "bottom": 721.5,
+          "left": 691
+        },
+        "inert": false
+      },
+      "workspace": "workspace show-right",
+      "documentWidth": 1000,
+      "clientWidth": 1000,
+      "returnHidden": true,
+      "returnBox": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "returnDisplay": "none",
+      "viewport": {
+        "x": 210,
+        "y": 72,
+        "width": 790,
+        "height": 534,
+        "top": 72,
+        "right": 1000,
+        "bottom": 606,
+        "left": 210
+      }
+    },
+    {
+      "name": "04-notes-fixed-at-1001",
+      "width": 1001,
+      "height": 900,
+      "active": {
+        "tag": "DIV",
+        "id": "detail",
+        "action": null,
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "box": {
+          "x": 728,
+          "y": 130,
+          "width": 273,
+          "height": 591.5,
+          "top": 130,
+          "right": 1001,
+          "bottom": 721.5,
+          "left": 728
+        },
+        "inert": false
+      },
+      "workspace": "workspace",
+      "documentWidth": 1001,
+      "clientWidth": 1001,
+      "returnHidden": true,
+      "returnBox": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "returnDisplay": "none",
+      "viewport": {
+        "x": 220,
+        "y": 72,
+        "width": 507,
+        "height": 510,
+        "top": 72,
+        "right": 727,
+        "bottom": 582,
+        "left": 220
+      }
+    },
+    {
+      "name": "05-notes-hidden-at-1000",
+      "width": 1000,
+      "height": 900,
+      "active": {
+        "tag": "BUTTON",
+        "id": "",
+        "action": "right-panel",
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "box": {
+          "x": 902,
+          "y": 20.5,
+          "width": 30,
+          "height": 30,
+          "top": 20.5,
+          "right": 932,
+          "bottom": 50.5,
+          "left": 902
+        },
+        "inert": false
+      },
+      "workspace": "workspace",
+      "documentWidth": 1000,
+      "clientWidth": 1000,
+      "returnHidden": false,
+      "returnBox": {
+        "x": 817.6953125,
+        "y": 486,
+        "width": 166.3046875,
+        "height": 38,
+        "top": 486,
+        "right": 984,
+        "bottom": 524,
+        "left": 817.6953125
+      },
+      "returnDisplay": "flex",
+      "viewport": {
+        "x": 210,
+        "y": 72,
+        "width": 790,
+        "height": 534,
+        "top": 72,
+        "right": 1000,
+        "bottom": 606,
+        "left": 210
+      }
+    },
+    {
+      "name": "06-details-toggle-hidden-at-1001",
+      "width": 1001,
+      "height": 900,
+      "active": {
+        "tag": "CANVAS",
+        "id": "",
+        "action": null,
+        "outline": "rgb(155, 217, 201) solid 2px",
+        "box": {
+          "x": 220,
+          "y": 72,
+          "width": 507,
+          "height": 510,
+          "top": 72,
+          "right": 727,
+          "bottom": 582,
+          "left": 220
+        },
+        "inert": false
+      },
+      "workspace": "workspace",
+      "documentWidth": 1001,
+      "clientWidth": 1001,
+      "returnHidden": true,
+      "returnBox": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "returnDisplay": "none",
+      "viewport": {
+        "x": 220,
+        "y": 72,
+        "width": 507,
+        "height": 510,
+        "top": 72,
+        "right": 727,
+        "bottom": 582,
+        "left": 220
+      }
+    },
+    {
+      "name": "320-return-layout",
+      "width": 320,
+      "height": 740,
+      "active": {
+        "tag": "CANVAS",
+        "id": "",
+        "action": null,
+        "outline": "rgb(155, 217, 201) solid 2px",
+        "box": {
+          "x": 0,
+          "y": 60,
+          "width": 320,
+          "height": 412,
+          "top": 60,
+          "right": 320,
+          "bottom": 472,
+          "left": 0
+        },
+        "inert": false
+      },
+      "workspace": "workspace",
+      "documentWidth": 320,
+      "clientWidth": 320,
+      "returnHidden": false,
+      "returnBox": {
+        "x": 137.6953125,
+        "y": 352,
+        "width": 166.3046875,
+        "height": 38,
+        "top": 352,
+        "right": 304,
+        "bottom": 390,
+        "left": 137.6953125
+      },
+      "returnDisplay": "flex",
+      "viewport": {
+        "x": 0,
+        "y": 60,
+        "width": 320,
+        "height": 412,
+        "top": 60,
+        "right": 320,
+        "bottom": 472,
+        "left": 0
+      }
+    },
+    {
+      "name": "768-return-layout",
+      "width": 768,
+      "height": 1024,
+      "active": {
+        "tag": "CANVAS",
+        "id": "",
+        "action": null,
+        "outline": "rgb(155, 217, 201) solid 2px",
+        "box": {
+          "x": 210,
+          "y": 72,
+          "width": 558,
+          "height": 658,
+          "top": 72,
+          "right": 768,
+          "bottom": 730,
+          "left": 210
+        },
+        "inert": false
+      },
+      "workspace": "workspace",
+      "documentWidth": 768,
+      "clientWidth": 768,
+      "returnHidden": false,
+      "returnBox": {
+        "x": 585.6953125,
+        "y": 610,
+        "width": 166.3046875,
+        "height": 38,
+        "top": 610,
+        "right": 752,
+        "bottom": 648,
+        "left": 585.6953125
+      },
+      "returnDisplay": "flex",
+      "viewport": {
+        "x": 210,
+        "y": 72,
+        "width": 558,
+        "height": 658,
+        "top": 72,
+        "right": 768,
+        "bottom": 730,
+        "left": 210
+      }
+    }
+  ],
+  "layoutComparisons": [
+    {
+      "width": 320,
+      "differences": [],
+      "old": {
+        "x": 137.6953125,
+        "y": 352,
+        "width": 166.3046875,
+        "height": 38,
+        "right": 304,
+        "bottom": 390,
+        "display": "flex",
+        "outline": "rgb(168, 230, 212) none 3px",
+        "scrollWidth": 164,
+        "clientWidth": 164
+      },
+      "current": {
+        "x": 137.6953125,
+        "y": 352,
+        "width": 166.3046875,
+        "height": 38,
+        "top": 352,
+        "right": 304,
+        "bottom": 390,
+        "left": 137.6953125
+      }
+    },
+    {
+      "width": 768,
+      "differences": [],
+      "old": {
+        "x": 585.6953125,
+        "y": 610,
+        "width": 166.3046875,
+        "height": 38,
+        "right": 752,
+        "bottom": 648,
+        "display": "flex",
+        "outline": "rgb(168, 230, 212) none 3px",
+        "scrollWidth": 164,
+        "clientWidth": 164
+      },
+      "current": {
+        "x": 585.6953125,
+        "y": 610,
+        "width": 166.3046875,
+        "height": 38,
+        "top": 610,
+        "right": 752,
+        "bottom": 648,
+        "left": 585.6953125
+      }
+    }
+  ],
+  "startHashes": {
+    "main": "b074840dc1fa421aa3b6d7343fd01401eba3102cc6a8d69441a147a59c5aac44",
+    "css": "a4c6f2b04fec7d324e49944dbde82efe9bb0fdb3e7795a91d77925580cf6f00d"
+  },
+  "endHashes": {
+    "main": "b074840dc1fa421aa3b6d7343fd01401eba3102cc6a8d69441a147a59c5aac44",
+    "css": "a4c6f2b04fec7d324e49944dbde82efe9bb0fdb3e7795a91d77925580cf6f00d"
+  },
+  "errors": []
+}

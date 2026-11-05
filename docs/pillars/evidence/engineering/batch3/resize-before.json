@@ -1,0 +1,282 @@
+{
+  "name": "resize across both panel breakpoints never strands hidden or inert focus",
+  "pass": true,
+  "observation": [
+    {
+      "width": 701,
+      "classes": "workspace",
+      "focus": "search",
+      "condition": null,
+      "tab": "structure-tab",
+      "scroll": 0,
+      "inert": [
+        {
+          "class": "left-panel",
+          "inert": false
+        },
+        {
+          "class": "center-panel",
+          "inert": false
+        },
+        {
+          "class": "right-panel",
+          "inert": true
+        }
+      ],
+      "title": "A closer look."
+    },
+    {
+      "width": 700,
+      "classes": "workspace",
+      "focus": "BODY",
+      "condition": null,
+      "tab": "structure-tab",
+      "scroll": 0,
+      "inert": [
+        {
+          "class": "left-panel",
+          "inert": true
+        },
+        {
+          "class": "center-panel",
+          "inert": false
+        },
+        {
+          "class": "right-panel",
+          "inert": true
+        }
+      ],
+      "title": "A closer look."
+    },
+    {
+      "width": 768,
+      "classes": "workspace",
+      "focus": "BODY",
+      "condition": null,
+      "tab": "structure-tab",
+      "scroll": 0,
+      "inert": [
+        {
+          "class": "left-panel",
+          "inert": false
+        },
+        {
+          "class": "center-panel",
+          "inert": false
+        },
+        {
+          "class": "right-panel",
+          "inert": true
+        }
+      ],
+      "title": "A closer look."
+    },
+    {
+      "width": 1001,
+      "classes": "workspace",
+      "focus": "BODY",
+      "condition": null,
+      "tab": "structure-tab",
+      "scroll": 0,
+      "inert": [
+        {
+          "class": "left-panel",
+          "inert": false
+        },
+        {
+          "class": "center-panel",
+          "inert": false
+        },
+        {
+          "class": "right-panel",
+          "inert": false
+        }
+      ],
+      "title": "A closer look."
+    },
+    {
+      "width": 1000,
+      "classes": "workspace",
+      "focus": "BODY",
+      "condition": null,
+      "tab": "structure-tab",
+      "scroll": 0,
+      "inert": [
+        {
+          "class": "left-panel",
+          "inert": false
+        },
+        {
+          "class": "center-panel",
+          "inert": false
+        },
+        {
+          "class": "right-panel",
+          "inert": true
+        }
+      ],
+      "title": "A closer look."
+    },
+    {
+      "width": 1440,
+      "classes": "workspace",
+      "focus": "BODY",
+      "condition": null,
+      "tab": "structure-tab",
+      "scroll": 0,
+      "inert": [
+        {
+          "class": "left-panel",
+          "inert": false
+        },
+        {
+          "class": "center-panel",
+          "inert": false
+        },
+        {
+          "class": "right-panel",
+          "inert": false
+        }
+      ],
+      "title": "A closer look."
+    },
+    {
+      "width": 390,
+      "classes": "workspace",
+      "focus": "BODY",
+      "condition": null,
+      "tab": "structure-tab",
+      "scroll": 0,
+      "inert": [
+        {
+          "class": "left-panel",
+          "inert": true
+        },
+        {
+          "class": "center-panel",
+          "inert": false
+        },
+        {
+          "class": "right-panel",
+          "inert": true
+        }
+      ],
+      "title": "A closer look."
+    },
+    {
+      "width": 768,
+      "classes": "workspace show-right",
+      "focus": "detail",
+      "condition": "soleus_strain",
+      "tab": "clinical-tab",
+      "scroll": 0,
+      "inert": [
+        {
+          "class": "left-panel",
+          "inert": false
+        },
+        {
+          "class": "center-panel",
+          "inert": true
+        },
+        {
+          "class": "right-panel",
+          "inert": false
+        }
+      ],
+      "title": "Soleus strain"
+    },
+    {
+      "width": 1001,
+      "classes": "workspace",
+      "focus": "detail",
+      "condition": "soleus_strain",
+      "tab": "clinical-tab",
+      "scroll": 0,
+      "inert": [
+        {
+          "class": "left-panel",
+          "inert": false
+        },
+        {
+          "class": "center-panel",
+          "inert": false
+        },
+        {
+          "class": "right-panel",
+          "inert": false
+        }
+      ],
+      "title": "Soleus strain"
+    },
+    {
+      "width": 1000,
+      "classes": "workspace",
+      "focus": "right-panel",
+      "condition": "soleus_strain",
+      "tab": "clinical-tab",
+      "scroll": 0,
+      "inert": [
+        {
+          "class": "left-panel",
+          "inert": false
+        },
+        {
+          "class": "center-panel",
+          "inert": false
+        },
+        {
+          "class": "right-panel",
+          "inert": true
+        }
+      ],
+      "title": "Soleus strain"
+    },
+    {
+      "width": 1440,
+      "classes": "workspace",
+      "focus": "BODY",
+      "condition": "soleus_strain",
+      "tab": "clinical-tab",
+      "scroll": 0,
+      "inert": [
+        {
+          "class": "left-panel",
+          "inert": false
+        },
+        {
+          "class": "center-panel",
+          "inert": false
+        },
+        {
+          "class": "right-panel",
+          "inert": false
+        }
+      ],
+      "title": "Soleus strain"
+    },
+    {
+      "width": 320,
+      "classes": "workspace",
+      "focus": "BODY",
+      "condition": "soleus_strain",
+      "tab": "clinical-tab",
+      "scroll": 0,
+      "inert": [
+        {
+          "class": "left-panel",
+          "inert": true
+        },
+        {
+          "class": "center-panel",
+          "inert": false
+        },
+        {
+          "class": "right-panel",
+          "inert": true
+        }
+      ],
+      "title": "Soleus strain"
+    }
+  ]
+}

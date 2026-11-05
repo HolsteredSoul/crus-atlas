@@ -1,0 +1,3208 @@
+{
+  "startedUtc": "2026-11-05T14:29:05.035Z",
+  "journeys": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "foot",
+      "mode": "pointer",
+      "searchOpening": {
+        "title": "A closer look.",
+        "clinical": "false",
+        "condition": null,
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "",
+        "workspace": "workspace show-left",
+        "detailInert": true,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "INPUT",
+          "id": "search",
+          "name": "Search structures",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 0,
+        "detailScrollWidth": 0,
+        "viewerError": null
+      },
+      "structure": {
+        "title": "Plantar aponeurosis",
+        "clinical": "false",
+        "condition": null,
+        "scroll": 0,
+        "scrollMax": 352,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Anatomical fascia / RightPlantar aponeurosisFootSource representa",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 319,
+        "detailScrollWidth": 319,
+        "viewerError": null
+      },
+      "notesOpening": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 0,
+        "scrollMax": 590,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Plantar heelPlantar fasciitis / fasciopathyRepeated loading can i",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 319,
+        "detailScrollWidth": 319,
+        "viewerError": null
+      },
+      "beforeLocate": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 80,
+        "scrollMax": 590,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Plantar heelPlantar fasciitis / fasciopathyRepeated loading can i",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 319,
+        "detailScrollWidth": 319,
+        "viewerError": null
+      },
+      "located": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace",
+        "detailInert": true,
+        "centerInert": false,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "CANVAS",
+          "id": "",
+          "name": "Interactive 3D right lower leg. Use the structure tree for keyboard selection.",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 0,
+        "detailScrollWidth": 0,
+        "viewerError": null
+      },
+      "returned": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 80,
+        "scrollMax": 590,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Plantar heelPlantar fasciitis / fasciopathyRepeated loading can i",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 319,
+        "detailScrollWidth": 319,
+        "viewerError": null
+      },
+      "escapeReading": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace",
+        "detailInert": true,
+        "centerInert": false,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Back to clinical notes",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 0,
+        "detailScrollWidth": 0,
+        "viewerError": null
+      },
+      "headerReturn": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 80,
+        "scrollMax": 590,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Plantar heelPlantar fasciitis / fasciopathyRepeated loading can i",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 319,
+        "detailScrollWidth": 319,
+        "viewerError": null
+      },
+      "escapeSearch": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace",
+        "detailInert": true,
+        "centerInert": false,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Open anatomy panel",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 0,
+        "detailScrollWidth": 0,
+        "viewerError": null
+      },
+      "helpEscape": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 80,
+        "scrollMax": 590,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Help and model information",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 319,
+        "detailScrollWidth": 319,
+        "viewerError": null
+      },
+      "passed": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "calf",
+      "mode": "keyboard",
+      "searchOpening": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace show-left",
+        "detailInert": true,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "INPUT",
+          "id": "search",
+          "name": "Search structures",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 0,
+        "detailScrollWidth": 0,
+        "viewerError": null
+      },
+      "selectionTabStops": [
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Restore all",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Muscles1",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Solo",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Toggle Muscles",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Superficial posterior",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Solo",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Soleus",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        }
+      ],
+      "structure": {
+        "title": "Soleus",
+        "clinical": "false",
+        "condition": "plantar_fasciopathy",
+        "scroll": 0,
+        "scrollMax": 319,
+        "query": "soleus",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Muscles / RightSoleusSuperficial posteriorLies deep to gastrocnem",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 319,
+        "detailScrollWidth": 319,
+        "viewerError": null
+      },
+      "relatedTabStops": [
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Clear selection",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Focus F",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Isolate I",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Tennis leg",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Soleus strain",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        }
+      ],
+      "notesOpening": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 0,
+        "scrollMax": 288,
+        "query": "soleus",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Deep calfSoleus strainExcess muscle loading can injure soleus fib",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 319,
+        "detailScrollWidth": 319,
+        "viewerError": null
+      },
+      "locateTabStops": [
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Locate on model",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        }
+      ],
+      "beforeLocate": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 80,
+        "scrollMax": 288,
+        "query": "soleus",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Locate on model",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 319,
+        "detailScrollWidth": 319,
+        "viewerError": null
+      },
+      "located": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "soleus",
+        "workspace": "workspace",
+        "detailInert": true,
+        "centerInert": false,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "CANVAS",
+          "id": "",
+          "name": "Interactive 3D right lower leg. Use the structure tree for keyboard selection.",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 0,
+        "detailScrollWidth": 0,
+        "viewerError": null
+      },
+      "returnTabStops": [
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Help and model information",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Back to clinical notes",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Open anatomy panel",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "name": "CRUS atlas home",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BODY",
+          "id": "",
+          "name": "CRUSANATOMY ATLAS\n  Human anatomy / Lower legR\n   Educational edi",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Talar-dome lesion",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Calcaneal stress injury",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Metatarsal stress injury",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Navicular stress injury",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "FHL tendon sheath",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Plantar fasciitis",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Fibular neck landmark",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Tibial stress fracture",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Medial tibial stress",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Syndesmosis",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Lateral ankle sprain",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Deep posterior CECS",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Anterior CECS",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Soleus strain",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Tennis leg",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Peroneal tendons",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Tibialis posterior",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Achilles rupture",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Achilles · insertion",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Achilles · midportion",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Calf & knee",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Foot & ankle",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "All",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "clear-condition",
+          "name": "Clear overlay",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Reassemble",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "INPUT",
+          "id": "explode",
+          "name": "Explode amount",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "SELECT",
+          "id": "explode-mode",
+          "name": "Explode mode",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Reset view",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Sole",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Foot",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Ankle mortise",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Knee plateau",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Lateral",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Medial",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Posterior",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Anterior",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Back to clinical notes",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        }
+      ],
+      "returned": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 80,
+        "scrollMax": 288,
+        "query": "soleus",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Deep calfSoleus strainExcess muscle loading can injure soleus fib",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 319,
+        "detailScrollWidth": 319,
+        "viewerError": null
+      },
+      "escapeReading": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "soleus",
+        "workspace": "workspace",
+        "detailInert": true,
+        "centerInert": false,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Back to clinical notes",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 0,
+        "detailScrollWidth": 0,
+        "viewerError": null
+      },
+      "headerReturn": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 80,
+        "scrollMax": 288,
+        "query": "soleus",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Deep calfSoleus strainExcess muscle loading can injure soleus fib",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 319,
+        "detailScrollWidth": 319,
+        "viewerError": null
+      },
+      "escapeSearch": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "soleus",
+        "workspace": "workspace",
+        "detailInert": true,
+        "centerInert": false,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Open anatomy panel",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 0,
+        "detailScrollWidth": 0,
+        "viewerError": null
+      },
+      "helpEscape": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 80,
+        "scrollMax": 288,
+        "query": "soleus",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Help and model information",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 319,
+        "detailScrollWidth": 319,
+        "viewerError": null
+      },
+      "passed": true
+    },
+    {
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "route": "foot",
+      "mode": "pointer",
+      "searchOpening": {
+        "title": "A closer look.",
+        "clinical": "false",
+        "condition": null,
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "",
+        "workspace": "workspace",
+        "detailInert": true,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "INPUT",
+          "id": "search",
+          "name": "Search structures",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 0,
+        "detailScrollWidth": 0,
+        "viewerError": null
+      },
+      "structure": {
+        "title": "Plantar aponeurosis",
+        "clinical": "false",
+        "condition": null,
+        "scroll": 0,
+        "scrollMax": 184,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Anatomical fascia / RightPlantar aponeurosisFootSource representa",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "viewerError": null
+      },
+      "notesOpening": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 0,
+        "scrollMax": 469,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Plantar heelPlantar fasciitis / fasciopathyRepeated loading can i",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "viewerError": null
+      },
+      "beforeLocate": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 80,
+        "scrollMax": 469,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Plantar heelPlantar fasciitis / fasciopathyRepeated loading can i",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "viewerError": null
+      },
+      "located": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace",
+        "detailInert": true,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "CANVAS",
+          "id": "",
+          "name": "Interactive 3D right lower leg. Use the structure tree for keyboard selection.",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 0,
+        "detailScrollWidth": 0,
+        "viewerError": null
+      },
+      "returned": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 80,
+        "scrollMax": 469,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Plantar heelPlantar fasciitis / fasciopathyRepeated loading can i",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "viewerError": null
+      },
+      "escapeReading": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace",
+        "detailInert": true,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Back to clinical notes",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 0,
+        "detailScrollWidth": 0,
+        "viewerError": null
+      },
+      "headerReturn": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 80,
+        "scrollMax": 469,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Plantar heelPlantar fasciitis / fasciopathyRepeated loading can i",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "viewerError": null
+      },
+      "escapeSearch": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "",
+        "workspace": "workspace",
+        "detailInert": true,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "INPUT",
+          "id": "search",
+          "name": "Search structures",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 0,
+        "detailScrollWidth": 0,
+        "viewerError": null
+      },
+      "helpEscape": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 80,
+        "scrollMax": 469,
+        "query": "",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Help and model information",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "viewerError": null
+      },
+      "passed": true
+    },
+    {
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "route": "calf",
+      "mode": "keyboard",
+      "searchOpening": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "",
+        "workspace": "workspace",
+        "detailInert": true,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "INPUT",
+          "id": "search",
+          "name": "Search structures",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 0,
+        "detailScrollWidth": 0,
+        "viewerError": null
+      },
+      "selectionTabStops": [
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Restore all",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Muscles1",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Solo",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Toggle Muscles",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Superficial posterior",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Solo",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Soleus",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        }
+      ],
+      "structure": {
+        "title": "Soleus",
+        "clinical": "false",
+        "condition": "plantar_fasciopathy",
+        "scroll": 0,
+        "scrollMax": 151,
+        "query": "soleus",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Muscles / RightSoleusSuperficial posteriorLies deep to gastrocnem",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "viewerError": null
+      },
+      "relatedTabStops": [
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Clear selection",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Focus F",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Isolate I",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Tennis leg",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Soleus strain",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        }
+      ],
+      "notesOpening": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 0,
+        "scrollMax": 143,
+        "query": "soleus",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Deep calfSoleus strainExcess muscle loading can injure soleus fib",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "viewerError": null
+      },
+      "locateTabStops": [
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Locate on model",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        }
+      ],
+      "beforeLocate": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 80,
+        "scrollMax": 143,
+        "query": "soleus",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Locate on model",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "viewerError": null
+      },
+      "located": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "soleus",
+        "workspace": "workspace",
+        "detailInert": true,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "CANVAS",
+          "id": "",
+          "name": "Interactive 3D right lower leg. Use the structure tree for keyboard selection.",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 0,
+        "detailScrollWidth": 0,
+        "viewerError": null
+      },
+      "returnTabStops": [
+        {
+          "tag": "BUTTON",
+          "id": "fade-button",
+          "name": "Fade others",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "xray-button",
+          "name": "X-ray bones",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "SUMMARY",
+          "id": "",
+          "name": "Tissue colours",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Hide Soleus",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Soleus",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Solo",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Superficial posterior",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Toggle Muscles",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Solo",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Muscles1",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Restore all",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "INPUT",
+          "id": "search",
+          "name": "Search structures",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Help and model information",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Back to clinical notes",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "A",
+          "id": "",
+          "name": "CRUS atlas home",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BODY",
+          "id": "",
+          "name": "CRUSANATOMY ATLAS\n  Human anatomy / Lower legR\n   Educational edi",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Talar-dome lesion",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Calcaneal stress injury",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Metatarsal stress injury",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Navicular stress injury",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "FHL tendon sheath",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Plantar fasciitis",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Fibular neck landmark",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Tibial stress fracture",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Medial tibial stress",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Syndesmosis",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Lateral ankle sprain",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Deep posterior CECS",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Anterior CECS",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Soleus strain",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Tennis leg",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Peroneal tendons",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Tibialis posterior",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Achilles rupture",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Achilles · insertion",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Achilles · midportion",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Calf & knee",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Foot & ankle",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "All",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "clear-condition",
+          "name": "Clear overlay",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Reassemble",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "INPUT",
+          "id": "explode",
+          "name": "Explode amount",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "SELECT",
+          "id": "explode-mode",
+          "name": "Explode mode",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Reset view",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Sole",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Foot",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Ankle mortise",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Knee plateau",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Lateral",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Medial",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Posterior",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Anterior",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Back to clinical notes",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        }
+      ],
+      "returned": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 80,
+        "scrollMax": 143,
+        "query": "soleus",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Deep calfSoleus strainExcess muscle loading can injure soleus fib",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "viewerError": null
+      },
+      "escapeReading": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "soleus",
+        "workspace": "workspace",
+        "detailInert": true,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Back to clinical notes",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 0,
+        "detailScrollWidth": 0,
+        "viewerError": null
+      },
+      "headerReturn": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 80,
+        "scrollMax": 143,
+        "query": "soleus",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Deep calfSoleus strainExcess muscle loading can injure soleus fib",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "viewerError": null
+      },
+      "escapeSearch": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "",
+        "workspace": "workspace",
+        "detailInert": true,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "INPUT",
+          "id": "search",
+          "name": "Search structures",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 0,
+        "detailScrollWidth": 0,
+        "viewerError": null
+      },
+      "helpEscape": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 80,
+        "scrollMax": 143,
+        "query": "",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Help and model information",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "viewerError": null
+      },
+      "passed": true
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "foot",
+      "mode": "pointer",
+      "searchOpening": {
+        "title": "A closer look.",
+        "clinical": "false",
+        "condition": null,
+        "scroll": 0,
+        "scrollMax": 0,
+        "query": "",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "INPUT",
+          "id": "search",
+          "name": "Search structures",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      },
+      "structure": {
+        "title": "Plantar aponeurosis",
+        "clinical": "false",
+        "condition": null,
+        "scroll": 0,
+        "scrollMax": 336,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Plantar aponeurosis",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      },
+      "notesOpening": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 0,
+        "scrollMax": 625,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "name": "CRUSANATOMY ATLAS\n  Human anatomy / Lower legR\n   Educational edi",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      },
+      "beforeLocate": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 80,
+        "scrollMax": 625,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "name": "CRUSANATOMY ATLAS\n  Human anatomy / Lower legR\n   Educational edi",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      },
+      "located": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 80,
+        "scrollMax": 625,
+        "query": "plantar aponeurosis",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Locate on model",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      },
+      "desktopNotesRemainVisible": true,
+      "escapeSearch": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 80,
+        "scrollMax": 625,
+        "query": "",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "INPUT",
+          "id": "search",
+          "name": "Search structures",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      },
+      "helpEscape": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 80,
+        "scrollMax": 625,
+        "query": "",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Help and model information",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      },
+      "passed": true
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "calf",
+      "mode": "keyboard",
+      "searchOpening": {
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "condition": "plantar_fasciopathy",
+        "scroll": 80,
+        "scrollMax": 625,
+        "query": "",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "INPUT",
+          "id": "search",
+          "name": "Search structures",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      },
+      "selectionTabStops": [
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Restore all",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Muscles1",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Solo",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Toggle Muscles",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Superficial posterior",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Solo",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Soleus",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        }
+      ],
+      "structure": {
+        "title": "Soleus",
+        "clinical": "false",
+        "condition": "plantar_fasciopathy",
+        "scroll": 0,
+        "scrollMax": 281,
+        "query": "soleus",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Soleus",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      },
+      "relatedTabStops": [
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Hide Soleus",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "SUMMARY",
+          "id": "",
+          "name": "Tissue colours",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "xray-button",
+          "name": "X-ray bones",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "fade-button",
+          "name": "Fade others",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "CANVAS",
+          "id": "",
+          "name": "Interactive 3D right lower leg. Use the structure tree for keyboard selection.",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Focus selection",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Isolate selection",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Hide selection",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Reset atlas",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Anterior",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Posterior",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Medial",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Lateral",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Knee plateau",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Ankle mortise",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Foot",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Sole",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Reset view",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "SELECT",
+          "id": "explode-mode",
+          "name": "Explode mode",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "INPUT",
+          "id": "explode",
+          "name": "Explode amount",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Reassemble",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "clear-condition",
+          "name": "Clear overlay",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "All",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Foot & ankle",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Calf & knee",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Achilles · midportion",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Achilles · insertion",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Achilles rupture",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Tibialis posterior",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Peroneal tendons",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Tennis leg",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Soleus strain",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Anterior CECS",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Deep posterior CECS",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Lateral ankle sprain",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Syndesmosis",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Medial tibial stress",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Tibial stress fracture",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Fibular neck landmark",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Plantar fasciitis",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "FHL tendon sheath",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Navicular stress injury",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Metatarsal stress injury",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Calcaneal stress injury",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Talar-dome lesion",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "structure-tab",
+          "name": "Structure",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "clinical-tab",
+          "name": "Clinical notes",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Clear selection",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Focus F",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Isolate I",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Tennis leg",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Soleus strain",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        }
+      ],
+      "notesOpening": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 0,
+        "scrollMax": 297,
+        "query": "soleus",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BODY",
+          "id": "",
+          "name": "CRUSANATOMY ATLAS\n  Human anatomy / Lower legR\n   Educational edi",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      },
+      "locateTabStops": [
+        {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Locate on model",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        }
+      ],
+      "beforeLocate": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 80,
+        "scrollMax": 297,
+        "query": "soleus",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Locate on model",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      },
+      "located": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 80,
+        "scrollMax": 297,
+        "query": "soleus",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Locate on model",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      },
+      "desktopNotesRemainVisible": true,
+      "escapeSearch": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 80,
+        "scrollMax": 297,
+        "query": "",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "INPUT",
+          "id": "search",
+          "name": "Search structures",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      },
+      "helpEscape": {
+        "title": "Soleus strain",
+        "clinical": "true",
+        "condition": "soleus_strain",
+        "scroll": 80,
+        "scrollMax": 297,
+        "query": "",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Help and model information",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      },
+      "passed": true
+    }
+  ],
+  "teaching": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "id": "extensor_digitorum_brevis",
+      "exactTextAndCoverage": true,
+      "referenceCount": 2,
+      "state": {
+        "title": "Extensor digitorum brevis",
+        "clinical": "false",
+        "condition": "soleus_strain",
+        "scroll": 866,
+        "scrollMax": 866,
+        "query": "Extensor digitorum brevis",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Muscles / RightExtensor digitorum brevisFootA short toe-extensor ",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 319,
+        "detailScrollWidth": 319,
+        "viewerError": null
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "id": "abductor_hallucis",
+      "exactTextAndCoverage": true,
+      "referenceCount": 3,
+      "state": {
+        "title": "Abductor hallucis",
+        "clinical": "false",
+        "condition": "soleus_strain",
+        "scroll": 896,
+        "scrollMax": 898,
+        "query": "Abductor hallucis",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Muscles / RightAbductor hallucisFootThis muscle runs along the in",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 319,
+        "detailScrollWidth": 319,
+        "viewerError": null
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "id": "foot_lumbricals",
+      "exactTextAndCoverage": true,
+      "referenceCount": 3,
+      "state": {
+        "title": "Lumbricals of foot · partial source",
+        "clinical": "false",
+        "condition": "soleus_strain",
+        "scroll": 967,
+        "scrollMax": 988,
+        "query": "lumbrical",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": true,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Muscles / RightLumbricals of foot · partial sourceFootThis partia",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 390,
+        "viewportWidth": 390,
+        "detailWidth": 319,
+        "detailScrollWidth": 319,
+        "viewerError": null
+      }
+    },
+    {
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "id": "extensor_digitorum_brevis",
+      "exactTextAndCoverage": true,
+      "referenceCount": 2,
+      "state": {
+        "title": "Extensor digitorum brevis",
+        "clinical": "false",
+        "condition": "soleus_strain",
+        "scroll": 721,
+        "scrollMax": 721,
+        "query": "Extensor digitorum brevis",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Muscles / RightExtensor digitorum brevisFootA short toe-extensor ",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "viewerError": null
+      }
+    },
+    {
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "id": "abductor_hallucis",
+      "exactTextAndCoverage": true,
+      "referenceCount": 3,
+      "state": {
+        "title": "Abductor hallucis",
+        "clinical": "false",
+        "condition": "soleus_strain",
+        "scroll": 800,
+        "scrollMax": 800,
+        "query": "Abductor hallucis",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Muscles / RightAbductor hallucisFootThis muscle runs along the in",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "viewerError": null
+      }
+    },
+    {
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "id": "foot_lumbricals",
+      "exactTextAndCoverage": true,
+      "referenceCount": 3,
+      "state": {
+        "title": "Lumbricals of foot · partial source",
+        "clinical": "false",
+        "condition": "soleus_strain",
+        "scroll": 867,
+        "scrollMax": 867,
+        "query": "lumbrical",
+        "workspace": "workspace show-right",
+        "detailInert": false,
+        "centerInert": true,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Muscles / RightLumbricals of foot · partial sourceFootThis partia",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 768,
+        "viewportWidth": 768,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "viewerError": null
+      }
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "id": "extensor_digitorum_brevis",
+      "exactTextAndCoverage": true,
+      "referenceCount": 2,
+      "state": {
+        "title": "Extensor digitorum brevis",
+        "clinical": "false",
+        "condition": "soleus_strain",
+        "scroll": 884,
+        "scrollMax": 884,
+        "query": "Extensor digitorum brevis",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Extensor digitorum brevis",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      }
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "id": "abductor_hallucis",
+      "exactTextAndCoverage": true,
+      "referenceCount": 3,
+      "state": {
+        "title": "Abductor hallucis",
+        "clinical": "false",
+        "condition": "soleus_strain",
+        "scroll": 930,
+        "scrollMax": 930,
+        "query": "Abductor hallucis",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Abductor hallucis",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      }
+    },
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "id": "foot_lumbricals",
+      "exactTextAndCoverage": true,
+      "referenceCount": 3,
+      "state": {
+        "title": "Lumbricals of foot · partial source",
+        "clinical": "false",
+        "condition": "soleus_strain",
+        "scroll": 1000,
+        "scrollMax": 1000,
+        "query": "lumbrical",
+        "workspace": "workspace",
+        "detailInert": false,
+        "centerInert": false,
+        "anatomyInert": false,
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Lumbricals of foot · partial source",
+          "inert": false,
+          "visible": true,
+          "hit": true
+        },
+        "documentWidth": 1440,
+        "viewportWidth": 1440,
+        "detailWidth": 311,
+        "detailScrollWidth": 311,
+        "viewerError": null
+      }
+    }
+  ],
+  "errors": [],
+  "failures": [],
+  "hashesBefore": {
+    "src/main.ts": "b074840dc1fa421aa3b6d7343fd01401eba3102cc6a8d69441a147a59c5aac44",
+    "src/style.css": "a4c6f2b04fec7d324e49944dbde82efe9bb0fdb3e7795a91d77925580cf6f00d",
+    "src/catalogue.ts": "60828aae7ace97d77e3e07e2665bca373159e307a32dac9d21586acd242e3557",
+    "src/conditions.ts": "fa8df6288bbbcb343432ef120c27f794b0496b5fbe1ecd43dddb0cd539f5e399",
+    "public/models/right-lower-leg.glb": "a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda"
+  },
+  "browser": "153.0.8010.12",
+  "hashesAfter": {
+    "src/main.ts": "b074840dc1fa421aa3b6d7343fd01401eba3102cc6a8d69441a147a59c5aac44",
+    "src/style.css": "a4c6f2b04fec7d324e49944dbde82efe9bb0fdb3e7795a91d77925580cf6f00d",
+    "src/catalogue.ts": "60828aae7ace97d77e3e07e2665bca373159e307a32dac9d21586acd242e3557",
+    "src/conditions.ts": "fa8df6288bbbcb343432ef120c27f794b0496b5fbe1ecd43dddb0cd539f5e399",
+    "public/models/right-lower-leg.glb": "a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda"
+  },
+  "sourceStable": true,
+  "finishedUtc": "2026-11-05T14:30:27.100Z"
+}

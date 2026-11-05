@@ -1,0 +1,81 @@
+- banner:
+  - link "CRUS atlas home":
+    - /url: ./
+    - text: CRUS
+  - text: Human anatomy /
+  - strong: Lower leg
+  - text: R
+  - button "Back to clinical notes"
+  - button "Help and model information"
+- main:
+  - complementary "Anatomy layers":
+    - text: EXPLORE
+    - heading "Lower leg." [level=1]
+    - text: RIGHT
+    - searchbox "Search structures": abductor_hallucis
+    - text: / ANATOMY LAYERS
+    - button "Restore all"
+    - button "Muscles 1" [expanded]
+    - button "Solo"
+    - button "Toggle Muscles"
+    - button "Foot" [expanded]
+    - button "Solo"
+    - button "Abductor hallucis"
+    - button "Hide Abductor hallucis"
+    - group: Tissue colours
+    - button "X-ray bones"
+    - button "Fade others"
+    - text: 69 / 94 visible mm
+  - region "Anatomy viewer":
+    - text: REGIONAL ANATOMY
+    - heading "Crus & ankle" [level=2]
+    - text: Right lower limb · lateral landmark view Z-Anatomy · CC BY-SA 4.0
+    - button "Focus selection"
+    - button "Isolate selection"
+    - button "Hide selection"
+    - button "Reset atlas"
+    - button "Back to clinical notes"
+    - text: S M A RIGHT LEG Drag to orbit · Scroll to zoom · Right-drag to pan Interactive 3D PROXIMAL +Y Anterior talofibular ligament VIEW
+    - button "Anterior"
+    - button "Posterior"
+    - button "Medial"
+    - button "Lateral" [pressed]
+    - button "Knee plateau"
+    - button "Ankle mortise"
+    - button "Foot"
+    - button "Sole"
+    - button "Reset view"
+    - text: EXPLODE
+    - combobox "Explode mode":
+      - option "Compartment" [selected]
+      - option "Hierarchical"
+      - option "Inventory"
+    - slider "Explode amount": "0"
+    - status: 0%
+    - button "Reassemble"
+    - text: CLINICAL EXPLORER
+    - button "Clear overlay"
+    - group "Filter clinical conditions by region":
+      - button "All" [pressed]
+      - button "Foot & ankle"
+      - button "Calf & knee"
+    - button "Achilles · midportion"
+    - button "Achilles · insertion"
+    - button "Achilles rupture"
+    - button "Tibialis posterior"
+    - button "Peroneal tendons"
+    - button "Tennis leg"
+    - button "Soleus strain"
+    - button "Anterior CECS"
+    - button "Deep posterior CECS"
+    - button "Lateral ankle sprain" [pressed]
+    - button "Syndesmosis"
+    - button "Medial tibial stress"
+    - button "Tibial stress fracture"
+    - button "Fibular neck landmark"
+    - button "Plantar fasciitis"
+    - button "FHL tendon sheath"
+    - button "Navicular stress injury"
+    - button "Metatarsal stress injury"
+    - button "Calcaneal stress injury"
+    - button "Talar-dome lesion"

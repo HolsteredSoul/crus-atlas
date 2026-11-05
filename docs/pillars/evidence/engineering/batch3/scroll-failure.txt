@@ -1,0 +1,10 @@
+Pre-fix reproduction, 2026-11-05, Chromium 153.0.8010.12, 320 x 740.
+Command: node docs/pillars/evidence/engineering/batch3/scroll-review.cjs
+Fonts awaited. Open Soleus strain, scroll to references (439 px), header close/reopen,
+Search Tibia, read structure at scroll 0, Escape, Back to clinical notes.
+Observed tool output, exit code 1:
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+0 !== 439
+actual: 0
+expected: 439
+The earlier full harness did not move the interim structure's scroll and masked this issue.

@@ -1,0 +1,297 @@
+{
+  "startedUtc": "2026-11-05T14:34:41.746Z",
+  "transitions": [
+    {
+      "name": "header-to-desktop",
+      "before": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Close details",
+          "inert": false,
+          "visible": true
+        },
+        "condition": "plantar_fasciopathy",
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "scroll": 0,
+        "workspace": "workspace show-right"
+      },
+      "after": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "focus": {
+          "tag": "CANVAS",
+          "id": "",
+          "name": "Interactive 3D right lower leg. Use the structure tree for keyboard selection.",
+          "inert": false,
+          "visible": true
+        },
+        "condition": "plantar_fasciopathy",
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "scroll": 0,
+        "workspace": "workspace"
+      }
+    },
+    {
+      "name": "search-to-phone",
+      "before": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "focus": {
+          "tag": "INPUT",
+          "id": "search",
+          "name": "Search structures",
+          "inert": false,
+          "visible": true
+        },
+        "condition": "plantar_fasciopathy",
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "scroll": 0,
+        "workspace": "workspace"
+      },
+      "after": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Open anatomy panel",
+          "inert": false,
+          "visible": true
+        },
+        "condition": "plantar_fasciopathy",
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "scroll": 0,
+        "workspace": "workspace"
+      }
+    },
+    {
+      "name": "search-to-tablet",
+      "before": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "focus": {
+          "tag": "INPUT",
+          "id": "search",
+          "name": "Search structures",
+          "inert": false,
+          "visible": true
+        },
+        "condition": "plantar_fasciopathy",
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "scroll": 0,
+        "workspace": "workspace show-left"
+      },
+      "after": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "focus": {
+          "tag": "INPUT",
+          "id": "search",
+          "name": "Search structures",
+          "inert": false,
+          "visible": true
+        },
+        "condition": "plantar_fasciopathy",
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "scroll": 0,
+        "workspace": "workspace"
+      }
+    },
+    {
+      "name": "search-to-desktop",
+      "before": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "focus": {
+          "tag": "INPUT",
+          "id": "search",
+          "name": "Search structures",
+          "inert": false,
+          "visible": true
+        },
+        "condition": "plantar_fasciopathy",
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "scroll": 0,
+        "workspace": "workspace"
+      },
+      "after": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "focus": {
+          "tag": "INPUT",
+          "id": "search",
+          "name": "Search structures",
+          "inert": false,
+          "visible": true
+        },
+        "condition": "plantar_fasciopathy",
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "scroll": 0,
+        "workspace": "workspace"
+      }
+    },
+    {
+      "name": "detail-to-tablet",
+      "before": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Locate on model",
+          "inert": false,
+          "visible": true
+        },
+        "condition": "plantar_fasciopathy",
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "scroll": 0,
+        "workspace": "workspace"
+      },
+      "after": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "focus": {
+          "tag": "BUTTON",
+          "id": "",
+          "name": "Back to clinical notes",
+          "inert": false,
+          "visible": true
+        },
+        "condition": "plantar_fasciopathy",
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "scroll": 0,
+        "workspace": "workspace"
+      }
+    },
+    {
+      "name": "reading-to-phone",
+      "before": {
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Plantar heelPlantar fasciitis / fasciopathyRepeated loading can irrita",
+          "inert": false,
+          "visible": true
+        },
+        "condition": "plantar_fasciopathy",
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "scroll": 0,
+        "workspace": "workspace show-right"
+      },
+      "after": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Plantar heelPlantar fasciitis / fasciopathyRepeated loading can irrita",
+          "inert": false,
+          "visible": true
+        },
+        "condition": "plantar_fasciopathy",
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "scroll": 0,
+        "workspace": "workspace show-right"
+      }
+    },
+    {
+      "name": "reading-to-desktop",
+      "before": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Plantar heelPlantar fasciitis / fasciopathyRepeated loading can irrita",
+          "inert": false,
+          "visible": true
+        },
+        "condition": "plantar_fasciopathy",
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "scroll": 0,
+        "workspace": "workspace show-right"
+      },
+      "after": {
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        },
+        "focus": {
+          "tag": "DIV",
+          "id": "detail",
+          "name": "Plantar heelPlantar fasciitis / fasciopathyRepeated loading can irrita",
+          "inert": false,
+          "visible": true
+        },
+        "condition": "plantar_fasciopathy",
+        "title": "Plantar fasciitis / fasciopathy",
+        "clinical": "true",
+        "scroll": 0,
+        "workspace": "workspace"
+      }
+    }
+  ],
+  "errors": [],
+  "hashesBefore": {
+    "src/main.ts": "b074840dc1fa421aa3b6d7343fd01401eba3102cc6a8d69441a147a59c5aac44",
+    "src/style.css": "a4c6f2b04fec7d324e49944dbde82efe9bb0fdb3e7795a91d77925580cf6f00d",
+    "src/catalogue.ts": "60828aae7ace97d77e3e07e2665bca373159e307a32dac9d21586acd242e3557",
+    "src/conditions.ts": "fa8df6288bbbcb343432ef120c27f794b0496b5fbe1ecd43dddb0cd539f5e399",
+    "public/models/right-lower-leg.glb": "a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda"
+  },
+  "matchesSixJourneyNineTeachingRun": true,
+  "browser": "153.0.8010.12",
+  "hashesAfter": {
+    "src/main.ts": "b074840dc1fa421aa3b6d7343fd01401eba3102cc6a8d69441a147a59c5aac44",
+    "src/style.css": "a4c6f2b04fec7d324e49944dbde82efe9bb0fdb3e7795a91d77925580cf6f00d",
+    "src/catalogue.ts": "60828aae7ace97d77e3e07e2665bca373159e307a32dac9d21586acd242e3557",
+    "src/conditions.ts": "fa8df6288bbbcb343432ef120c27f794b0496b5fbe1ecd43dddb0cd539f5e399",
+    "public/models/right-lower-leg.glb": "a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda"
+  },
+  "sourceStable": true,
+  "finishedUtc": "2026-11-05T14:35:27.765Z"
+}

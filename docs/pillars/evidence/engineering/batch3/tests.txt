@@ -1,0 +1,23 @@
+
+> crus-atlas@1.0.0 test
+> tsx --test tests/*.test.ts
+
+✔ shipped GLB is complete Draco anatomy, with separate IDs and source tissue colours (15.1014ms)
+✔ metadata validator rejects missing, duplicate, unknown and wrong-side anatomy (9.1442ms)
+✔ metadata validator rejects incorrect provenance (5.2305ms)
+✔ catalogue IDs and explicit teaching references are valid (1.4802ms)
+✔ shipped GLB teaching and coverage metadata match the catalogue (1.2705ms)
+✔ clinical references and registered markers refer to included source anatomy (0.8501ms)
+✔ inventory avoids overlap using actual source mesh bounds (2.7496ms)
+✔ hierarchical explosion fixes bones and reduces tendon displacement (1.0162ms)
+✔ new tendon partitions conserve all source faces and visible fascia can be picked (3.6024ms)
+✔ fascia sheets and schematic guides have independent, complete layer membership (0.6613ms)
+✔ foot teaching regions remain registered to the reviewed source model (3.0069ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 996.5168

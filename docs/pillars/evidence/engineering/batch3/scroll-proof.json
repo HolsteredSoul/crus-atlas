@@ -1,0 +1,32 @@
+{
+  "browser": "153.0.8010.12",
+  "results": [
+    {
+      "width": 320,
+      "height": 740,
+      "scroll": 421,
+      "hiddenScroll": 0,
+      "headerScroll": 421,
+      "detourScroll": 421,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scroll": 224,
+      "hiddenScroll": 0,
+      "headerScroll": 224,
+      "detourScroll": 224,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "scroll": 143,
+      "hiddenScroll": 0,
+      "headerScroll": 143,
+      "detourScroll": 143,
+      "pass": true
+    }
+  ]
+}

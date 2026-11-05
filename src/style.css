@@ -26,3 +26,6 @@
 .illustration-note,.coverage-note{padding:10px 12px;border-left:2px solid #759caa;background:#213038;line-height:1.6}
 .coverage-note{margin:16px 0}.coverage-note h3{font-size:13px;color:#cfded9;margin:0 0 6px}.coverage-note p{margin:0;color:#b1c0c1}
 .anatomy-references h3{font-size:13px;color:#cfded9}.anatomy-references .sources a{font-size:12px;line-height:1.55;overflow-wrap:anywhere}
+.search-box:focus-within{border-color:var(--mint);outline:2px solid var(--mint);outline-offset:2px}
+#detail:focus-visible{outline:2px solid var(--mint);outline-offset:-3px}
+.return-to-notes{position:absolute;right:16px;bottom:82px;max-width:calc(100% - 32px);min-height:38px;padding:9px 12px;border:1px solid var(--mint);background:var(--panel);color:var(--mint);font-size:12px;text-align:left;z-index:1}.return-to-notes svg{width:16px;height:16px}

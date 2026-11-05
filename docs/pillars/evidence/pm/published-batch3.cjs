@@ -1,0 +1,45 @@
+const { chromium } = require('C:/Users/pierr/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+const crypto = require('node:crypto');
+(async () => {
+  assert.ok(process.argv[2], 'Pass the deployed implementation commit');
+  const browser = await chromium.launch({ headless: true, executablePath: 'C:/Users/pierr/AppData/Local/ms-playwright/chromium-1243/chrome-win64/chrome.exe' });
+  const errors = [];
+  try {
+    const context = await browser.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' });
+    const page = await context.newPage();
+    page.on('pageerror', error => errors.push(String(error)));
+    const url = 'https://holsteredsoul.github.io/crus-atlas/';
+    await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await page.locator('#model-badge').filter({ hasText: 'CC BY-SA' }).waitFor({ timeout: 60000 });
+    await page.locator('#viewport canvas').focus();
+    await page.keyboard.press('/');
+    assert.equal(await page.locator('#search').evaluate(el => document.activeElement === el), true);
+    await page.locator('#search').fill('soleus');
+    await page.locator('#tree [data-action="select"][data-id="soleus"]').click();
+    assert.equal(await page.locator('#details-panel').isVisible(), true);
+    await page.locator('#detail [data-action="condition"][data-id="soleus_strain"]').click();
+    const title = await page.locator('#detail h2').innerText();
+    await page.locator('#detail [data-action="locate"]').click();
+    assert.equal(await page.locator('#details-panel').isVisible(), false);
+    assert.equal(await page.locator('#viewport canvas').evaluate(el => document.activeElement === el), true);
+    assert.equal(await page.locator('.return-to-notes').isVisible(), true);
+    await page.locator('#toast').waitFor({ state: 'hidden', timeout: 10000 });
+    await page.screenshot({ path: path.join(__dirname, 'published-batch3-locate.png') });
+    await page.locator('.return-to-notes').click();
+    assert.equal(await page.locator('#detail h2').innerText(), title);
+    assert.equal(await page.locator('#clinical-tab').getAttribute('aria-selected'), 'true');
+    await page.keyboard.press('Escape');
+    assert.equal(await page.locator('.return-to-notes').isVisible(), true);
+    const response = await context.request.get(url + 'models/right-lower-leg.glb');
+    assert.equal(response.status(), 200);
+    const hash = crypto.createHash('sha256').update(await response.body()).digest('hex');
+    assert.equal(hash, 'a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda');
+    assert.deepEqual(errors, []);
+    const result = { checkedAtUtc: new Date().toISOString(), url, implementationCommit: process.argv[2], browser: browser.version(), modelSha256: hash, mobileSearchReadLocateReturnAndEscape: true, errors };
+    await fs.writeFile(path.join(__dirname, 'published-batch3.json'), JSON.stringify(result, null, 2));
+    console.log(JSON.stringify(result));
+  } finally { await browser.close(); }
+})().catch(error => { console.error(error); process.exitCode = 1; });

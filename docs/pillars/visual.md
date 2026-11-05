@@ -1,6 +1,6 @@
 # CRUS visual design and usability — kickoff audit
 
-**Date:** 5 November 2026, Australia/Perth. **Status:** audit, first V01 batch and Batch 2 inspector styling complete; final loaded-model verification passed. **Owner:** visual pillar. **Baseline:** HEAD `4b91cf28d5c9d1b5eaf46d01f05952373ef7ac9f`; latest committed application change `09e7161`. Shared planning/status changes belong to the manager. CSS edits are uncommitted.
+**Date:** 5 November 2026, Australia/Perth. **Status:** Batches 1/2 complete and published; Batch 3 visual work complete, including eight targeted resize/focus checks on final Engineering revision `b074840d`. CSS remains frozen. Whole-batch acceptance belongs to Engineering/PM. **Owner:** visual pillar. **Kickoff baseline:** `4b91cf2` / application `09e7161`. **Batch 3 baseline:** status `313b366` / application `b25b445`. Shared planning/status changes belong to the manager. Batch 3 CSS edits are uncommitted.
 
 The strongest next step is to give the existing anatomy more usable space and make narrow-screen controls readable. The app already has a coherent dark surface system, restrained mint selection treatment, readable detail prose and useful source/schematic disclosures. A wholesale rebrand or new rendering stack is unnecessary. The first change is a small CSS repair to the narrow Explode toolbar; the manager reviewed the browser sketch and authorized only that slice. Its implementation results follow the original audit and ticket specification below.
 
@@ -181,3 +181,76 @@ The [fingerprint record](evidence/visual/batch2-final/fingerprints.json) pins 11
 | `public/models/right-lower-leg.glb` | `a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda` |
 
 This is final presentation verification, not an independent geometry/anatomy validation or a new tests/build result. Engineering and PM own those integrated acceptance checks. No extra styling or production-file changes were made after freeze. Batch 2 visual work is complete and paused for PM/user review.
+
+## Batch 3 — mobile Search, Locate and retained notes
+
+**CSS freeze accepted by PM.** Visual owns CSS only; Engineering owns panel markup/state and focus transfer. Production changes are exactly three appended CSS rules, using the existing colour tokens:
+
+- `.search-box:focus-within`: mint border plus 2 px outline with 2 px offset. The baseline input's own outline remains suppressed, so this gives the Search flow an obvious visible container focus state.
+- `#detail:focus-visible`: 2 px mint outline inset 3 px, making Engineering's deliberate focus transfer to the reading panel visible without clipping outside its scroll area.
+- `.return-to-notes`: compact absolute viewport control, 16 px from the right and 82 px from the bottom, at least 38 px high, 12 px text and 16 px icon. It uses existing panel/mint tokens. No `display` rule overrides `[hidden]`; its existing 2 px button focus outline is reused.
+
+PM and Education approved the wording **Back to clinical notes** and Engineering supplied the actual direct child of `#viewport`, with `data-action="return-notes"` and `aria-controls="details-panel"`. The control occupies the lower-right area, clear of the title, toolbar and hint. Visibility, inert state, selection-to-reading transfer, canvas focus, return target, note scroll and breakpoint behavior remain Engineering's code. Visual did not edit markup, content, models, controls or the general dock/panel layout.
+
+### Before/after evidence and results
+
+[flow.cjs](evidence/visual/batch3/flow.cjs) ran a private loopback server on **5174** and fresh Chromium **153.0.8010.12** contexts at **320 × 740, 390 × 844, 768 × 1024 and 1440 × 900**, DPR 1. Each width has a pointer flow and a keyboard-activated flow. It searched AH, selected/read the structure, opened the existing midportion Achilles card, invoked Locate, and on narrow layouts returned to the retained notes. Keyboard activation uses actual Enter after focusing a current control; this is not a claim that every tab stop or screen-reader path was independently audited. `/` itself was exercised from the closed baseline state, and focus was inspected in the Search, detail, canvas and return-button states.
+
+The baseline serves committed `313b366` main/CSS snapshots from ignored `output/pillars/visual/batch3-baseline/` through a local Vite read hook; it is unaffected by concurrent Engineering edits. It recorded **36 states**, showing the hidden Search shortcut failure on 320/390 and the drawer remaining open after Locate at 320/390/768. The styled integrated run recorded **45 states across eight journeys**, including **six successful narrow Locate/return cases**. Its exact interaction revision is pinned below.
+
+| Check actually performed | Result |
+| --- | --- |
+| Search visible focus | Existing mint outline visible in all eight Search states; `/` opens and focuses Search on phones |
+| Reading focus | Visible inset outline after keyboard selection/clinical activation/return at 320/390/768 |
+| Locate exposes model | Six narrow cases close the overlay and focus the real canvas; keyboard canvas outline visible |
+| Return retains active reading | All six direct Locate/return cases preserve heading, complete note text and the scroll position measured before Locate |
+| Return button placement | No bounding-box intersection with viewport title region, toolbar or interaction hint in any visible-control capture |
+| Hidden / desktop state | Hidden buttons compute to `display:none`; return control never appears at 1440; only one overlay drawer at a time |
+| Horizontal overflow | Zero document overflow cases across all 45 styled states |
+| Desktop layout | All matching 1440 px canvas/left/right panel geometry equals the baseline; focus styling changes no dimensions |
+| Prior accepted CSS | Complete prior stylesheet remains unchanged after normalizing Git LF / working-copy CRLF; only the three rules above are appended |
+| Geometry/content/palette | `viewer.ts`, catalogue, tissue palette, clinical conditions, landmarks and GLB hashes equal baseline |
+| Browser/whitespace | No page errors, error-console messages or failed requests; `git diff --check` passed |
+
+Representative screenshots at all four widths were opened and visually inspected. Compare [baseline Search](evidence/visual/batch3/baseline/320-keyboard-02-search.png) with [focused Search](evidence/visual/batch3/final/320-keyboard-02-search.png); [baseline Locate obstruction](evidence/visual/batch3/baseline/320-pointer-05-locate.png) with [320 px exposed model](evidence/visual/batch3/final/320-keyboard-05-locate.png) and [return-control focus](evidence/visual/batch3/final/320-keyboard-06-return-focus.png). Also inspect [320 px reading focus](evidence/visual/batch3/final/320-keyboard-03-read.png), [390 px returned notes](evidence/visual/batch3/final/390-pointer-07-return.png), [768 px exposed model](evidence/visual/batch3/final/768-keyboard-05-locate.png), [768 px returned notes](evidence/visual/batch3/final/768-keyboard-07-return.png), and [1440 px unchanged inspector layout](evidence/visual/batch3/final/1440-keyboard-05-locate.png).
+
+[Verification summary](evidence/visual/batch3/verification-summary.json), [baseline state measurements](evidence/visual/batch3/baseline/states.json), [styled state measurements](evidence/visual/batch3/final/states.json), and [tested file fingerprints](evidence/visual/batch3/final/fingerprints.json) retain exact evidence. The final-directory name denotes the frozen **visual CSS** run; it does not supersede Engineering's later interaction fixes.
+
+| Tested file | SHA-256 |
+| --- | --- |
+| `src/style.css` — accepted freeze | `a4c6f2b04fec7d324e49944dbde82efe9bb0fdb3e7795a91d77925580cf6f00d` |
+| `src/main.ts` — interaction revision in these captures | `e2de920b80e538dbd0ce48db160169e0dc6f62a14fbebfe820f07afafa1827e7` |
+| `public/models/right-lower-leg.glb` — preserved | `a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda` |
+| `src/tissue-palette.json` — preserved | `5d2b2b6ff71cea1b07ca5124aab6a185df81b0e6c1459ef78bb0f0331092bf8e` |
+
+**Capture scope:** the post-capture hash check found that Engineering subsequently changed `main.ts` to fix a stronger cross-card/nonzero-scroll reproduction and resize focus loss. Those extended paths were not proven by the earlier direct Locate/return capture. The targeted final follow-up below covers the resize/focus changes and unchanged return-control layout. Engineering/PM's final matrix covers the broader interaction and scroll paths. The CSS hash remains unchanged; this visual slice did not rerun their tests/build or modify their code.
+
+Harness notes: the first baseline attempt stalled before any capture and was interrupted; its precise cause was not established. The completed retry used bounded font readiness and progress output; all eight journeys reported fonts ready. A raw stylesheet-prefix check initially compared repository LF with Windows CRLF and failed; the corrected newline-normalized check confirms all prior rules are unchanged. These instrumentation findings are not presented as app regressions. Owned browser/server processes closed after successful runs; all caches remain under ignored `output/pillars/visual/`. No dependency, commit, push, publication or wider refinement was performed. Paused after the bounded visual slice for PM integration.
+
+### Final targeted resize/focus follow-up
+
+After Engineering's final freeze, ran [resize-final.cjs](evidence/visual/batch3/resize-final.cjs) against the actual current production sources in Chromium **153.0.8010.12**. This was the requested targeted follow-up, not a repeat of the eight-journey matrix above. The real model and fonts loaded; all **eight checks passed**, with zero page errors, error-console messages, failed requests or document horizontal overflow. Every checked focus target was visible, outside inert content, and had a solid 2 px focus outline. All eight screenshots were opened and visually inspected.
+
+| Final check | Observed result |
+| --- | --- |
+| Search becomes hidden at 700 px | Focus moves to the visible anatomy opener |
+| Anatomy opener becomes hidden at 701 px | Focus moves to the canvas |
+| Keyboard clinical-card activation at 1000 px | Open notes receive visible reading focus |
+| Open notes become a fixed panel at 1001 px | Reading focus stays on the visible detail panel |
+| Fixed notes become hidden at 1000 px | Focus moves to the visible details opener |
+| Details opener becomes hidden at 1001 px | Focus moves to the canvas |
+| Locate/return-control layout at 320 × 740 | Canvas focus visible; control position and dimensions exactly match the earlier CSS capture |
+| Return-control layout at 768 × 1024 | Canvas focus visible; control position and dimensions exactly match the earlier CSS capture |
+
+The [results and start/end fingerprints](evidence/visual/batch3/resize-final/results.json) show that both source files stayed unchanged throughout the run:
+
+| File | Final SHA-256 |
+| --- | --- |
+| `src/main.ts` | `b074840dc1fa421aa3b6d7343fd01401eba3102cc6a8d69441a147a59c5aac44` |
+| `src/style.css` | `a4c6f2b04fec7d324e49944dbde82efe9bb0fdb3e7795a91d77925580cf6f00d` |
+
+Evidence: [700 px anatomy-opener focus](evidence/visual/batch3/resize-final/01-search-hidden-at-700.png), [701 px canvas focus](evidence/visual/batch3/resize-final/02-anatomy-toggle-hidden-at-701.png), [1000 px reading focus](evidence/visual/batch3/resize-final/03-narrow-notes-open-at-1000.png), [1001 px retained reading focus](evidence/visual/batch3/resize-final/04-notes-fixed-at-1001.png), [1000 px details-opener focus](evidence/visual/batch3/resize-final/05-notes-hidden-at-1000.png), [1001 px recovered canvas focus](evidence/visual/batch3/resize-final/06-details-toggle-hidden-at-1001.png), [320 px unchanged return control](evidence/visual/batch3/resize-final/320-return-layout.png), and [768 px unchanged return control](evidence/visual/batch3/resize-final/768-return-layout.png).
+
+No additional CSS or interaction changes were needed. The earlier full visual matrix remains evidence for the frozen styling at its recorded interaction revision; this final record adds the requested checks on the final Engineering revision. Broader scroll-restoration tests and build remain Engineering/PM's checks. Visual work is complete and paused for integration.
+
+**Final outcome — PM accepted:** PM reviewed the [eight passing targeted checks and matching source hashes](evidence/visual/batch3/resize-final/results.json) (`main.ts` `b074840d…`, CSS `a4c6f2b0…`) and accepted the visual gate. No further captures, checks or refinement are required. Visual work is finished; PM owns commit and publication.
