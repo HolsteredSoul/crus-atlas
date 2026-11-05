@@ -1,0 +1,10 @@
+page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "http://127.0.0.1:5177/", waiting until "load"
+
+    at C:\DEV\Leg\docs\pillars\evidence\engineering\batch2\smoke.cjs:37:14 {
+  log: [
+    '  - navigating to "http://127.0.0.1:5177/", waiting until "load"'
+  ],
+  name: 'TimeoutError'
+}

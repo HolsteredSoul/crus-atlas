@@ -1,0 +1,94 @@
+- banner:
+  - link "CRUS atlas home":
+    - /url: ./
+    - text: CRUS ANATOMY ATLAS
+  - text: Human anatomy /
+  - strong: Lower leg
+  - text: R Educational edition
+  - button "Help and model information"
+- main:
+  - complementary "Anatomy layers":
+    - text: EXPLORE
+    - heading "Lower leg." [level=1]
+    - text: RIGHT
+    - searchbox "Search structures": hallux
+    - text: / ANATOMY LAYERS
+    - button "Restore all"
+    - button "Bones 1" [expanded]
+    - button "Solo"
+    - button "Toggle Bones"
+    - button "Hallux sesamoids"
+    - button "Hide Hallux sesamoids"
+    - group: Tissue colours
+    - button "X-ray bones"
+    - button "Fade others"
+    - text: 69 / 94 visible mm
+  - region "Anatomy viewer":
+    - text: REGIONAL ANATOMY
+    - heading "Crus & ankle" [level=2]
+    - text: Right lower limb · anterolateral view Z-Anatomy · CC BY-SA 4.0
+    - button "Focus selection"
+    - button "Isolate selection"
+    - button "Hide selection"
+    - button "Reset atlas"
+    - text: S M A RIGHT LEG Drag to orbit · Scroll to zoom · Right-drag to pan Interactive 3D PROXIMAL +Y VIEW
+    - button "Anterior"
+    - button "Posterior"
+    - button "Medial"
+    - button "Lateral"
+    - button "Knee plateau"
+    - button "Ankle mortise"
+    - button "Foot"
+    - button "Sole"
+    - button "Reset view"
+    - text: EXPLODE
+    - combobox "Explode mode":
+      - option "Compartment" [selected]
+      - option "Hierarchical"
+      - option "Inventory"
+    - slider "Explode amount": "0"
+    - status: 0%
+    - button "Reassemble"
+    - text: CLINICAL EXPLORER Illustrative overlays
+    - group "Filter clinical conditions by region":
+      - button "All" [pressed]
+      - button "Foot & ankle"
+      - button "Calf & knee"
+    - button "Achilles · midportion"
+    - button "Achilles · insertion"
+    - button "Achilles rupture"
+    - button "Tibialis posterior"
+    - button "Peroneal tendons"
+    - button "Tennis leg"
+    - button "Soleus strain"
+    - button "Anterior CECS"
+    - button "Deep posterior CECS"
+    - button "Lateral ankle sprain"
+    - button "Syndesmosis"
+    - button "Medial tibial stress"
+    - button "Tibial stress fracture"
+    - button "Fibular neck landmark"
+    - button "Plantar fasciitis"
+    - button "FHL tendon sheath"
+    - button "Navicular stress injury"
+    - button "Metatarsal stress injury"
+    - button "Calcaneal stress injury"
+    - button "Talar-dome lesion"
+  - complementary "Structure and clinical details":
+    - tablist "Detail view":
+      - tab "Structure" [selected]
+      - tab "Clinical notes"
+    - tabpanel "Structure":
+      - text: STRUCTURE INSPECTOR
+      - heading "A closer look." [level=2]
+      - paragraph: Select a structure on the model or in the anatomy tree to explore its attachments and function.
+      - button "Explore the tibia"
+    - text: Section plane
+    - checkbox "Enable clipping plane"
+    - slider "Clipping height in millimetres" [disabled]: "300"
+    - text: Distal
+    - status: 300 mm
+    - text: Proximal
+    - paragraph:
+      - strong: For education only.
+      - text: Not a medical device. Not for diagnosis or surgical planning. Source anatomy; clinical overlays are schematic.

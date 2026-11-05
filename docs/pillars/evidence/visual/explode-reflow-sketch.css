@@ -1,0 +1,17 @@
+/* Non-production design sketch. Injected only into the audit browser.
+   Proposal V01: retain existing markup, events, labels, and all modes. */
+@media (max-width: 700px) {
+  .explode-controls {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr) max-content;
+    grid-template-rows: 32px 24px;
+    gap: 6px 10px;
+    padding-block: 7px;
+    min-height: 0;
+  }
+  .explode-controls > .dock-label { grid-column: 1; grid-row: 1; }
+  .explode-controls > select { grid-column: 2; grid-row: 1; width: 100%; min-width: 0; }
+  .explode-controls > .text-button { grid-column: 3; grid-row: 1; min-height: 32px; }
+  .explode-controls > input { grid-column: 1 / 3; grid-row: 2; width: 100%; margin-inline: 0; }
+  .explode-controls > output { grid-column: 3; grid-row: 2; text-align: right; }
+}

@@ -1,0 +1,88 @@
+{
+  "timestamp": "2026-11-05T13:06:17.144Z",
+  "phase": "before",
+  "browser": "153.0.8010.12",
+  "hashes": {
+    "src/main.ts": "0e6140cae87e852da42aec874c42ab71b024c0bcf51352068042768d141fb62a",
+    "src/viewer.ts": "159f1e9394c84920d1a184ecdcfc9920ce9dd3246c67fe5e9faa2bf457ad8525",
+    "src/style.css": "2cf7184750c41759b2874b4095b100a7e3adae7941aea88de5b1325c569de278"
+  },
+  "results": [
+    {
+      "name": "search typing retains focus",
+      "pass": true
+    },
+    {
+      "name": "Enter and Space select, then Tab reaches same row eye",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected focus to remain on control\n\nfalse !== true\n",
+      "active": "<body><div id=\"app\">\n <header class=\"topbar\">\n  <a class=\"brand\" href=\"./\" aria-label=\"CRUS atlas home\"><span class=\"brand-mark\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linej"
+    },
+    {
+      "name": "visibility button keeps focus across name changes",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected focus to remain on control\n\nfalse !== true\n",
+      "active": "<body><div id=\"app\">\n <header class=\"topbar\">\n  <a class=\"brand\" href=\"./\" aria-label=\"CRUS atlas home\"><span class=\"brand-mark\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linej"
+    },
+    {
+      "name": "system disclosure collapses and expands repeatedly",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected focus to remain on control\n\nfalse !== true\n",
+      "active": "<body><div id=\"app\">\n <header class=\"topbar\">\n  <a class=\"brand\" href=\"./\" aria-label=\"CRUS atlas home\"><span class=\"brand-mark\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linej"
+    },
+    {
+      "name": "compartment disclosure retains focus",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected focus to remain on control\n\nfalse !== true\n",
+      "active": "<body><div id=\"app\">\n <header class=\"topbar\">\n  <a class=\"brand\" href=\"./\" aria-label=\"CRUS atlas home\"><span class=\"brand-mark\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linej"
+    },
+    {
+      "name": "system visibility keeps focus and count synchronized",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected focus to remain on control\n\nfalse !== true\n",
+      "active": "<body><div id=\"app\">\n <header class=\"topbar\">\n  <a class=\"brand\" href=\"./\" aria-label=\"CRUS atlas home\"><span class=\"brand-mark\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linej"
+    },
+    {
+      "name": "Clear search falls back to Search input",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected focus to remain on control\n\nfalse !== true\n",
+      "active": "<body><div id=\"app\">\n <header class=\"topbar\">\n  <a class=\"brand\" href=\"./\" aria-label=\"CRUS atlas home\"><span class=\"brand-mark\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linej"
+    },
+    {
+      "name": "toolbar isolate hide focus reset synchronizes visibility without moving focus",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ '0 / 94 visible'\n- '1 / 94 visible'\n",
+      "active": "<button class=\"icon-button\" data-action=\"focus\" title=\"Focus selection (F)\" aria-label=\"Focus selection\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-lucide="
+    },
+    {
+      "name": "keyboard I H F R synchronizes visibility and keeps selected tree focus",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected focus to remain on control\n\nfalse !== true\n",
+      "active": "<body><div id=\"app\">\n <header class=\"topbar\">\n  <a class=\"brand\" href=\"./\" aria-label=\"CRUS atlas home\"><span class=\"brand-mark\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linej"
+    },
+    {
+      "name": "Focus admits a new selection to existing isolation and preserves its context",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n-   'abductor_hallucis',\n    'cuboid'\n  ]\n",
+      "active": "<button class=\"icon-button\" data-action=\"focus\" title=\"Focus selection (F)\" aria-label=\"Focus selection\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-lucide="
+    },
+    {
+      "name": "canvas selection and double-click do not steal focus into tree",
+      "pass": true,
+      "observation": {
+        "count": "1 / 94 visible",
+        "actual": 1,
+        "hidden": false,
+        "row": false,
+        "eye": "Hide Tibia"
+      }
+    },
+    {
+      "name": "390px anatomy panel selection and repeated hide preserve focus",
+      "pass": false,
+      "error": "AssertionError [ERR_ASSERTION]: Expected focus to remain on control\n\nfalse !== true\n",
+      "active": "<body><div id=\"app\">\n <header class=\"topbar\">\n  <a class=\"brand\" href=\"./\" aria-label=\"CRUS atlas home\"><span class=\"brand-mark\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linej"
+    }
+  ],
+  "errors": []
+}

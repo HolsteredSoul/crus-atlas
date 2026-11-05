@@ -1,0 +1,17 @@
+[
+  {
+    "mode": "compartment",
+    "stepped": "1%",
+    "reassembled": "0%"
+  },
+  {
+    "mode": "hierarchical",
+    "stepped": "1%",
+    "reassembled": "0%"
+  },
+  {
+    "mode": "inventory",
+    "stepped": "1%",
+    "reassembled": "0%"
+  }
+]

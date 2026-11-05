@@ -1,0 +1,107 @@
+{
+  "timestamp": "2026-11-05T13:08:52.754Z",
+  "phase": "after",
+  "browser": "153.0.8010.12",
+  "hashes": {
+    "src/main.ts": "69ed4eba94ed16073486da3b3506da799023a32c13b55a5f940b4376bae9647f",
+    "src/viewer.ts": "98b522218de7faf3643c59d34549f6893c3d2ff41a89a9fda0ebdf949fee5a11",
+    "src/style.css": "2cf7184750c41759b2874b4095b100a7e3adae7941aea88de5b1325c569de278"
+  },
+  "results": [
+    {
+      "name": "search typing retains focus",
+      "pass": true
+    },
+    {
+      "name": "Enter and Space select, then Tab reaches same row eye",
+      "pass": true
+    },
+    {
+      "name": "visibility button keeps focus across name changes",
+      "pass": true,
+      "observation": {
+        "count": "69 / 94 visible",
+        "actual": 69,
+        "hidden": false,
+        "row": false,
+        "eye": "Hide Tibia"
+      }
+    },
+    {
+      "name": "system disclosure collapses and expands repeatedly",
+      "pass": true
+    },
+    {
+      "name": "compartment disclosure retains focus",
+      "pass": true
+    },
+    {
+      "name": "system visibility keeps focus and count synchronized",
+      "pass": true,
+      "observation": {
+        "count": "69 / 94 visible",
+        "actual": 69,
+        "hidden": false,
+        "row": false,
+        "eye": "Hide Tibia"
+      }
+    },
+    {
+      "name": "Clear search falls back to Search input",
+      "pass": true
+    },
+    {
+      "name": "toolbar isolate hide focus reset synchronizes visibility without moving focus",
+      "pass": true,
+      "observation": {
+        "count": "1 / 94 visible",
+        "actual": 1,
+        "hidden": false,
+        "row": false,
+        "eye": "Hide Tibia"
+      }
+    },
+    {
+      "name": "keyboard I H F R synchronizes visibility and keeps selected tree focus",
+      "pass": true,
+      "observation": {
+        "count": "69 / 94 visible",
+        "actual": 69,
+        "hidden": false,
+        "row": false,
+        "eye": "Hide Tibia"
+      }
+    },
+    {
+      "name": "Focus admits a new selection to existing isolation and preserves its context",
+      "pass": true,
+      "observation": {
+        "isolated": [
+          "abductor_hallucis",
+          "cuboid"
+        ],
+        "visible": [
+          "abductor_hallucis",
+          "cuboid"
+        ],
+        "count": "2 / 94 visible"
+      }
+    },
+    {
+      "name": "canvas selection and double-click do not steal focus into tree",
+      "pass": true,
+      "observation": {
+        "count": "1 / 94 visible",
+        "actual": 1,
+        "hidden": false,
+        "row": false,
+        "eye": "Hide Tibia"
+      }
+    },
+    {
+      "name": "390px anatomy panel selection and repeated hide preserve focus",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,24 @@
+fresh context load
+performance idle selected Tibia, 3 seconds
+performance four preset transitions with selected Tibia
+reduced motion changed while open, 50ms
+reduced motion changed while open, settled
+reduced motion at initialization, 50ms
+reduced motion explosion 50ms
+mobile anatomy panel opened
+mobile keyboard selects Tibia
+mobile details opened
+mobile clinical opens drawer, focus remains behind it
+mobile Tab from obscured clinical chip
+mobile locate leaves drawer covering model
+mobile Escape clears condition but does not dismiss panel
+mobile slash cannot focus hidden search
+global H works while Help button focused
+reset clipping control and internal plane disagree
+context loss after toast expires
+context-loss reload recovery
+GLB fetch failure
+catalogue usable after GLB failure
+GLB reload recovery
+WebGL constructor failure
+catalogue usable with no WebGL

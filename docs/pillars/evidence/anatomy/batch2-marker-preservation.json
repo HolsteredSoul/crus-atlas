@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-05",
+  "markerInstances": 25,
+  "allLandmarkBytesUnchanged": true,
+  "conditionBytesUnchanged": true,
+  "manifestBytesUnchanged": true,
+  "partitionAuditBytesUnchanged": true,
+  "onlyRegistrationFieldChanged": "glbSha256",
+  "oldGlbSha256": "8572097f72f70b541ffd1dbf475d288efded3874abe42681950e19c9765e9e49",
+  "newGlbSha256": "a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda",
+  "sixFootRegistrations": {
+    "plantar_fasciopathy": {
+      "position": [
+        9.073,
+        11.831,
+        -29.139
+      ],
+      "sourceFace": 28,
+      "targetDistanceMm": 4.3904,
+      "method": "surface",
+      "unchanged": true
+    },
+    "fhl_tenosynovitis": {
+      "position": [
+        10.262,
+        67.97,
+        -25.061
+      ],
+      "sourceFace": 383,
+      "targetDistanceMm": 1.0932,
+      "method": "surface",
+      "unchanged": true
+    },
+    "navicular_stress": {
+      "position": [
+        -0.155,
+        74.716,
+        29.088
+      ],
+      "sourceFace": 443,
+      "targetDistanceMm": 0.3352,
+      "method": "surface",
+      "unchanged": true
+    },
+    "metatarsal_stress": {
+      "position": [
+        -15.933,
+        47.599,
+        84.458
+      ],
+      "sourceFace": 553,
+      "targetDistanceMm": 3.0019,
+      "method": "surface",
+      "unchanged": true
+    },
+    "calcaneal_stress": {
+      "position": [
+        -5.0,
+        32.0,
+        -32.0
+      ],
+      "sourceFace": 77,
+      "targetDistanceMm": 9.561,
+      "method": "internal",
+      "unchanged": true
+    },
+    "talar_osteochondral": {
+      "position": [
+        10.011,
+        83.893,
+        -6.471
+      ],
+      "sourceFace": 1282,
+      "targetDistanceMm": 1.227,
+      "method": "surface",
+      "unchanged": true
+    }
+  }
+}

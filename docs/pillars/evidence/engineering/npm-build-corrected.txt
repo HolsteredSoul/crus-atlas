@@ -1,0 +1,20 @@
+
+> crus-atlas@1.0.0 build
+> tsc --noEmit && vite build --outDir=docs/pillars/evidence/engineering/build
+
+vite v7.3.6 building client environment for production...
+transforming...
+✓ 1580 modules transformed.
+rendering chunks...
+computing gzip size...
+docs/pillars/evidence/engineering/build/index.html                   0.78 kB │ gzip:   0.45 kB
+docs/pillars/evidence/engineering/build/assets/index-Q6QIGfM_.css   25.38 kB │ gzip:   6.43 kB
+docs/pillars/evidence/engineering/build/assets/motion-xgxdCp6f.js   70.04 kB │ gzip:  27.53 kB
+docs/pillars/evidence/engineering/build/assets/index-B_LMWKC8.js   189.58 kB │ gzip:  53.50 kB
+docs/pillars/evidence/engineering/build/assets/three-DNhZ5_vK.js   534.51 kB │ gzip: 135.73 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 18.46s

@@ -1,0 +1,1425 @@
+{
+  "environment": {
+    "date": "2026-11-05",
+    "os": "Windows 11 Home",
+    "release": "10.0.26300",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "logicalCpus": 20,
+    "memoryGiB": 15.730949401855469,
+    "node": "v24.13.1",
+    "browser": "153.0.8010.12",
+    "headless": true,
+    "server": "http://127.0.0.1:5177/",
+    "notes": "Local development server; concurrent other project chats and desktop apps; no throttling."
+  },
+  "records": [
+    {
+      "name": "fresh context load",
+      "focus": {
+        "tag": "BODY",
+        "id": "",
+        "name": null,
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Z-Anatomy model loaded"
+      },
+      "detail": "A closer look.",
+      "viewer": null,
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ],
+      "timing": {
+        "readyObservedMs": 3970.899999976158,
+        "navigation": [
+          {
+            "name": "http://127.0.0.1:5177/",
+            "entryType": "navigation",
+            "startTime": 0,
+            "duration": 2794.800000011921,
+            "navigationId": 7607,
+            "initiatorType": "navigation",
+            "deliveryType": "",
+            "nextHopProtocol": "http/1.1",
+            "renderBlockingStatus": "non-blocking",
+            "contentType": "text/html",
+            "contentEncoding": "",
+            "workerStart": 0,
+            "workerRouterEvaluationStart": 0,
+            "workerCacheLookupStart": 0,
+            "workerMatchedSourceType": "",
+            "workerFinalSourceType": "",
+            "redirectStart": 0,
+            "redirectEnd": 0,
+            "fetchStart": 1.5,
+            "domainLookupStart": 1.5,
+            "domainLookupEnd": 1.5,
+            "connectStart": 1.5,
+            "secureConnectionStart": 0,
+            "connectEnd": 1.5,
+            "requestStart": 3.699999988079071,
+            "responseStart": 14.5,
+            "firstInterimResponseStart": 0,
+            "finalResponseHeadersStart": 14.5,
+            "responseEnd": 15.899999976158142,
+            "transferSize": 878,
+            "encodedBodySize": 578,
+            "decodedBodySize": 578,
+            "responseStatus": 200,
+            "serverTiming": [],
+            "unloadEventStart": 0,
+            "unloadEventEnd": 0,
+            "domInteractive": 33.5,
+            "domContentLoadedEventStart": 1309.300000011921,
+            "domContentLoadedEventEnd": 1309.5,
+            "domComplete": 2794.699999988079,
+            "loadEventStart": 2794.800000011921,
+            "loadEventEnd": 2794.800000011921,
+            "type": "navigate",
+            "redirectCount": 0,
+            "activationStart": 0,
+            "criticalCHRestart": 0,
+            "notRestoredReasons": null,
+            "confidence": {
+              "randomizedTriggerRate": 0.4994798,
+              "value": "low"
+            }
+          }
+        ],
+        "longTasks": [
+          {
+            "start": 255,
+            "duration": 1129
+          },
+          {
+            "start": 2793.599999964237,
+            "duration": 93
+          },
+          {
+            "start": 3251.800000011921,
+            "duration": 297
+          },
+          {
+            "start": 3549.199999988079,
+            "duration": 252
+          },
+          {
+            "start": 3872.599999964237,
+            "duration": 59
+          }
+        ],
+        "model": [
+          {
+            "name": "http://127.0.0.1:5177/models/right-lower-leg.glb",
+            "entryType": "resource",
+            "startTime": 1294,
+            "duration": 14.899999976158142,
+            "navigationId": 7607,
+            "initiatorType": "fetch",
+            "deliveryType": "",
+            "nextHopProtocol": "http/1.1",
+            "renderBlockingStatus": "non-blocking",
+            "contentType": "",
+            "contentEncoding": "",
+            "workerStart": 0,
+            "workerRouterEvaluationStart": 0,
+            "workerCacheLookupStart": 0,
+            "workerMatchedSourceType": "",
+            "workerFinalSourceType": "",
+            "redirectStart": 0,
+            "redirectEnd": 0,
+            "fetchStart": 1294,
+            "domainLookupStart": 1294,
+            "domainLookupEnd": 1294,
+            "connectStart": 1294,
+            "secureConnectionStart": 0,
+            "connectEnd": 1294,
+            "requestStart": 1295.3999999761581,
+            "responseStart": 1300.3999999761581,
+            "firstInterimResponseStart": 0,
+            "finalResponseHeadersStart": 1300.3999999761581,
+            "responseEnd": 1308.8999999761581,
+            "transferSize": 698276,
+            "encodedBodySize": 697976,
+            "decodedBodySize": 697976,
+            "responseStatus": 200,
+            "serverTiming": []
+          }
+        ]
+      }
+    },
+    {
+      "name": "performance idle selected Tibia, 3 seconds",
+      "gpu": {
+        "vendor": "WebKit",
+        "renderer": "WebKit WebGL",
+        "unmaskedVendor": "Google Inc. (Intel)",
+        "unmaskedRenderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A6) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "hardwareConcurrency": 20,
+        "deviceMemory": 16,
+        "canvas": [
+          870,
+          638
+        ]
+      },
+      "elapsedMs": 3013.899999976158,
+      "rafIntervals": 250,
+      "rafMedianMs": 10,
+      "rafP95Ms": 20.599999999998545,
+      "rafOver33ms": 3,
+      "composerCalls": 251,
+      "composerMedianCpuMs": 2.600000023841858,
+      "composerP95CpuMs": 3.5,
+      "longTasks": []
+    },
+    {
+      "name": "performance four preset transitions with selected Tibia",
+      "gpu": {
+        "vendor": "WebKit",
+        "renderer": "WebKit WebGL",
+        "unmaskedVendor": "Google Inc. (Intel)",
+        "unmaskedRenderer": "ANGLE (Intel, Intel(R) Iris(R) Xe Graphics (0x000046A6) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "hardwareConcurrency": 20,
+        "deviceMemory": 16,
+        "canvas": [
+          870,
+          638
+        ]
+      },
+      "elapsedMs": 4611.699999988079,
+      "rafIntervals": 410,
+      "rafMedianMs": 10,
+      "rafP95Ms": 20.099999999998545,
+      "rafOver33ms": 1,
+      "composerCalls": 411,
+      "composerMedianCpuMs": 2.5,
+      "composerP95CpuMs": 3.299999952316284,
+      "longTasks": []
+    },
+    {
+      "name": "reduced motion changed while open, 50ms",
+      "focus": {
+        "tag": "BUTTON",
+        "id": "",
+        "action": "preset",
+        "name": null,
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": true,
+        "text": "Z-Anatomy model loaded"
+      },
+      "detail": "Tibia",
+      "viewer": {
+        "reduced": false,
+        "camera": [
+          1044.457267,
+          350.465037,
+          0.856604
+        ],
+        "target": [
+          -0.100777,
+          283.841065,
+          0.403108
+        ],
+        "clipEnabled": false,
+        "clipHeight": 600,
+        "stats": {
+          "parts": 94,
+          "visible": 69,
+          "triangles": 1,
+          "lastFrame": 13889.699999988079
+        }
+      },
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    },
+    {
+      "name": "reduced motion changed while open, settled",
+      "focus": {
+        "tag": "BUTTON",
+        "id": "",
+        "action": "preset",
+        "name": null,
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": true,
+        "text": "Z-Anatomy model loaded"
+      },
+      "detail": "Tibia",
+      "viewer": {
+        "reduced": false,
+        "camera": [
+          -50,
+          -545,
+          170
+        ],
+        "target": [
+          -19.999999999999996,
+          55,
+          79.99999999999999
+        ],
+        "clipEnabled": false,
+        "clipHeight": 600,
+        "stats": {
+          "parts": 94,
+          "visible": 69,
+          "triangles": 1,
+          "lastFrame": 14768.300000011921
+        }
+      },
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    },
+    {
+      "name": "reduced motion at initialization, 50ms",
+      "focus": {
+        "tag": "BUTTON",
+        "id": "",
+        "action": "preset",
+        "name": null,
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Z-Anatomy model loaded"
+      },
+      "detail": "Tibia",
+      "viewer": {
+        "reduced": true,
+        "camera": [
+          -50,
+          -545,
+          170
+        ],
+        "target": [
+          -19.999999999999996,
+          55,
+          79.99999999999999
+        ],
+        "clipEnabled": false,
+        "clipHeight": 600,
+        "stats": {
+          "parts": 94,
+          "visible": 69,
+          "triangles": 1,
+          "lastFrame": 1444.3999999761581
+        }
+      },
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    },
+    {
+      "name": "reduced motion explosion 50ms",
+      "focus": {
+        "tag": "INPUT",
+        "id": "explode",
+        "name": "Explode amount",
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Z-Anatomy model loaded"
+      },
+      "detail": "Tibia",
+      "viewer": {
+        "reduced": true,
+        "camera": [
+          -50,
+          -545,
+          170
+        ],
+        "target": [
+          -19.999999999999996,
+          55,
+          79.99999999999999
+        ],
+        "clipEnabled": false,
+        "clipHeight": 600,
+        "stats": {
+          "parts": 94,
+          "visible": 69,
+          "triangles": 1,
+          "lastFrame": 1805.5
+        }
+      },
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ],
+      "maxRemaining": [
+        [
+          9.776362,
+          27.902454,
+          47.298591
+        ],
+        [
+          -8.705339,
+          135.219145,
+          -158.383157
+        ]
+      ]
+    },
+    {
+      "name": "mobile anatomy panel opened",
+      "focus": {
+        "tag": "BUTTON",
+        "id": "",
+        "action": "left-panel",
+        "name": "Toggle anatomy panel",
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace show-left",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Z-Anatomy model loaded"
+      },
+      "detail": "A closer look.",
+      "viewer": {
+        "reduced": true,
+        "camera": [
+          -540,
+          430,
+          1080
+        ],
+        "target": [
+          0,
+          285,
+          0
+        ],
+        "clipEnabled": false,
+        "clipHeight": 300,
+        "stats": {
+          "parts": 94,
+          "visible": 69,
+          "triangles": 1,
+          "lastFrame": 2212.699999988079
+        }
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    },
+    {
+      "name": "mobile keyboard selects Tibia",
+      "focus": {
+        "tag": "BODY",
+        "id": "",
+        "name": null,
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace show-left",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Z-Anatomy model loaded"
+      },
+      "detail": "Tibia",
+      "viewer": {
+        "reduced": true,
+        "camera": [
+          -540,
+          430,
+          1080
+        ],
+        "target": [
+          0,
+          285,
+          0
+        ],
+        "clipEnabled": false,
+        "clipHeight": 300,
+        "stats": {
+          "parts": 94,
+          "visible": 69,
+          "triangles": 1,
+          "lastFrame": 2295.800000011921
+        }
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    },
+    {
+      "name": "mobile details opened",
+      "focus": {
+        "tag": "BUTTON",
+        "id": "",
+        "action": "right-panel",
+        "name": "Toggle details panel",
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace show-right",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Z-Anatomy model loaded"
+      },
+      "detail": "Tibia",
+      "viewer": {
+        "reduced": true,
+        "camera": [
+          -540,
+          430,
+          1080
+        ],
+        "target": [
+          0,
+          285,
+          0
+        ],
+        "clipEnabled": false,
+        "clipHeight": 300,
+        "stats": {
+          "parts": 94,
+          "visible": 69,
+          "triangles": 1,
+          "lastFrame": 2592.800000011921
+        }
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    },
+    {
+      "name": "mobile clinical opens drawer, focus remains behind it",
+      "focus": {
+        "tag": "BUTTON",
+        "id": "",
+        "action": "condition",
+        "name": null,
+        "visibleAtCenter": false,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace show-right",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Z-Anatomy model loaded"
+      },
+      "detail": "Plantar fasciitis / fasciopathy",
+      "viewer": {
+        "reduced": true,
+        "camera": [
+          -4.123406000000061,
+          -252.09711699999997,
+          10.45021800000018
+        ],
+        "target": [
+          9.073000000000004,
+          11.831000000000003,
+          -29.139000000000006
+        ],
+        "clipEnabled": false,
+        "clipHeight": 300,
+        "stats": {
+          "parts": 94,
+          "visible": 70,
+          "triangles": 1,
+          "lastFrame": 3031.199999988079
+        }
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    },
+    {
+      "name": "mobile Tab from obscured clinical chip",
+      "focus": {
+        "tag": "BUTTON",
+        "id": "",
+        "action": "condition",
+        "name": null,
+        "visibleAtCenter": false,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace show-right",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Z-Anatomy model loaded"
+      },
+      "detail": "Plantar fasciitis / fasciopathy",
+      "viewer": {
+        "reduced": true,
+        "camera": [
+          -4.123406000000061,
+          -252.09711699999997,
+          10.45021800000018
+        ],
+        "target": [
+          9.073000000000004,
+          11.831000000000003,
+          -29.139000000000006
+        ],
+        "clipEnabled": false,
+        "clipHeight": 300,
+        "stats": {
+          "parts": 94,
+          "visible": 70,
+          "triangles": 1,
+          "lastFrame": 3269.399999976158
+        }
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    },
+    {
+      "name": "mobile locate leaves drawer covering model",
+      "focus": {
+        "tag": "BUTTON",
+        "id": "",
+        "action": "locate",
+        "name": null,
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace show-right",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Z-Anatomy model loaded"
+      },
+      "detail": "Plantar fasciitis / fasciopathy",
+      "viewer": {
+        "reduced": true,
+        "camera": [
+          -3.9575620000000526,
+          -248.78024699999997,
+          9.952687000000171
+        ],
+        "target": [
+          9.073000000000004,
+          11.831000000000003,
+          -29.139000000000006
+        ],
+        "clipEnabled": false,
+        "clipHeight": 300,
+        "stats": {
+          "parts": 94,
+          "visible": 70,
+          "triangles": 1,
+          "lastFrame": 3387
+        }
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    },
+    {
+      "name": "mobile Escape clears condition but does not dismiss panel",
+      "focus": {
+        "tag": "BODY",
+        "id": "",
+        "name": null,
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace show-right",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Z-Anatomy model loaded"
+      },
+      "detail": "A closer look.",
+      "viewer": {
+        "reduced": true,
+        "camera": [
+          -3.9575620000000526,
+          -248.78024699999997,
+          9.952687000000171
+        ],
+        "target": [
+          9.073000000000004,
+          11.831000000000003,
+          -29.139000000000006
+        ],
+        "clipEnabled": false,
+        "clipHeight": 300,
+        "stats": {
+          "parts": 94,
+          "visible": 69,
+          "triangles": 1,
+          "lastFrame": 3454.600000023842
+        }
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    },
+    {
+      "name": "mobile slash cannot focus hidden search",
+      "focus": {
+        "tag": "BUTTON",
+        "id": "",
+        "action": "right-panel",
+        "name": "Toggle details panel",
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Z-Anatomy model loaded"
+      },
+      "detail": "A closer look.",
+      "viewer": {
+        "reduced": true,
+        "camera": [
+          -3.9575620000000526,
+          -248.78024699999997,
+          9.952687000000171
+        ],
+        "target": [
+          9.073000000000004,
+          11.831000000000003,
+          -29.139000000000006
+        ],
+        "clipEnabled": false,
+        "clipHeight": 300,
+        "stats": {
+          "parts": 94,
+          "visible": 69,
+          "triangles": 1,
+          "lastFrame": 3541.699999988079
+        }
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    },
+    {
+      "name": "global H works while Help button focused",
+      "focus": {
+        "tag": "BUTTON",
+        "id": "",
+        "action": "help",
+        "name": "Help and model information",
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Tibia hidden"
+      },
+      "detail": "Tibia",
+      "viewer": {
+        "reduced": true,
+        "camera": [
+          -540,
+          430,
+          1080
+        ],
+        "target": [
+          0,
+          285,
+          0
+        ],
+        "clipEnabled": false,
+        "clipHeight": 600,
+        "stats": {
+          "parts": 94,
+          "visible": 68,
+          "triangles": 1,
+          "lastFrame": 1025.6000000238419
+        }
+      },
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ],
+      "hiddenTibia": true
+    },
+    {
+      "name": "reset clipping control and internal plane disagree",
+      "focus": {
+        "tag": "BUTTON",
+        "id": "",
+        "action": "reset",
+        "name": "Reset atlas",
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Tibia hidden"
+      },
+      "detail": "A closer look.",
+      "viewer": {
+        "reduced": true,
+        "camera": [
+          -540,
+          430,
+          1080
+        ],
+        "target": [
+          0,
+          285,
+          0
+        ],
+        "clipEnabled": false,
+        "clipHeight": 300,
+        "stats": {
+          "parts": 94,
+          "visible": 69,
+          "triangles": 1,
+          "lastFrame": 1481.699999988079
+        }
+      },
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ],
+      "domValue": "590",
+      "output": "590 mm"
+    },
+    {
+      "name": "context loss after toast expires",
+      "focus": {
+        "tag": "BUTTON",
+        "id": "",
+        "action": "reset",
+        "name": "Reset atlas",
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": true,
+        "text": "Graphics context lost. Reload the page to restore the atlas."
+      },
+      "detail": "A closer look.",
+      "viewer": {
+        "reduced": true,
+        "camera": [
+          -540,
+          430,
+          1080
+        ],
+        "target": [
+          0,
+          285,
+          0
+        ],
+        "clipEnabled": false,
+        "clipHeight": 300,
+        "stats": {
+          "parts": 94,
+          "visible": 69,
+          "triangles": 1,
+          "lastFrame": 7055.399999976158
+        }
+      },
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ],
+      "extensionSupported": true
+    },
+    {
+      "name": "context-loss reload recovery",
+      "focus": {
+        "tag": "BODY",
+        "id": "",
+        "name": null,
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Z-Anatomy model loaded"
+      },
+      "detail": "A closer look.",
+      "viewer": null,
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    },
+    {
+      "name": "viewer disposal pass instrumentation",
+      "passes": [
+        "RenderPass",
+        "_OutlinePass",
+        "OutputPass"
+      ],
+      "called": [],
+      "canvasRemaining": 0,
+      "dead": true
+    },
+    {
+      "name": "GLB fetch failure",
+      "focus": {
+        "tag": "BODY",
+        "id": "",
+        "name": null,
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace",
+      "badge": "Model unavailable",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": false,
+        "text": "Model unavailable: Failed to fetch"
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Model unavailable: Failed to fetch"
+      },
+      "detail": "Tibia",
+      "viewer": null,
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    },
+    {
+      "name": "catalogue usable after GLB failure",
+      "focus": {
+        "tag": "BODY",
+        "id": "",
+        "name": null,
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace",
+      "badge": "Model unavailable",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": false,
+        "text": "Model unavailable: Failed to fetch"
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Model unavailable: Failed to fetch"
+      },
+      "detail": "Tibia",
+      "viewer": null,
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    },
+    {
+      "name": "GLB reload recovery",
+      "focus": {
+        "tag": "BODY",
+        "id": "",
+        "name": null,
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace",
+      "badge": "Z-Anatomy · CC BY-SA 4.0",
+      "status": "Interactive 3D",
+      "error": {
+        "hidden": true,
+        "text": ""
+      },
+      "toast": {
+        "hidden": false,
+        "text": "Z-Anatomy model loaded"
+      },
+      "detail": "A closer look.",
+      "viewer": null,
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    },
+    {
+      "name": "WebGL constructor failure",
+      "focus": {
+        "tag": "BODY",
+        "id": "",
+        "name": null,
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace",
+      "badge": " Loading anatomy…",
+      "status": "Catalogue mode",
+      "error": {
+        "hidden": false,
+        "text": "3D graphics unavailableEnable WebGL or hardware acceleration, then reload. The anatomy catalogue and clinical notes remain available."
+      },
+      "toast": {
+        "hidden": true,
+        "text": ""
+      },
+      "detail": "Tibia",
+      "viewer": null,
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    },
+    {
+      "name": "catalogue usable with no WebGL",
+      "focus": {
+        "tag": "BODY",
+        "id": "",
+        "name": null,
+        "visibleAtCenter": true,
+        "hasDocumentFocus": true
+      },
+      "workspace": "workspace",
+      "badge": " Loading anatomy…",
+      "status": "Catalogue mode",
+      "error": {
+        "hidden": false,
+        "text": "3D graphics unavailableEnable WebGL or hardware acceleration, then reload. The anatomy catalogue and clinical notes remain available."
+      },
+      "toast": {
+        "hidden": true,
+        "text": ""
+      },
+      "detail": "Tibia",
+      "viewer": null,
+      "viewport": {
+        "width": 1440,
+        "height": 1000,
+        "dpr": 1
+      },
+      "toggles": [
+        {
+          "action": "left-panel",
+          "expanded": null,
+          "controls": null
+        },
+        {
+          "action": "right-panel",
+          "expanded": null,
+          "controls": null
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "label": "deliberately aborted GLB",
+      "kind": "requestfailed",
+      "url": "http://127.0.0.1:5177/models/right-lower-leg.glb",
+      "message": "net::ERR_FAILED"
+    },
+    {
+      "label": "deliberately aborted GLB",
+      "kind": "console",
+      "message": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "label": "deliberately unavailable WebGL",
+      "kind": "console",
+      "message": "THREE.WebGLRenderer: Error creating WebGL context."
+    },
+    {
+      "label": "deliberately unavailable WebGL",
+      "kind": "console",
+      "message": "Error: Error creating WebGL context.\n    at new WebGLRenderer (http://127.0.0.1:5177/node_modules/.vite/deps/chunk-IT3TP6RZ.js?v=b5a734e6:40047:19)\n    at new AtlasViewer (http://127.0.0.1:5177/src/viewer.ts:16:21)\n    at http://127.0.0.1:5177/src/main.ts:367:12"
+    }
+  ]
+}

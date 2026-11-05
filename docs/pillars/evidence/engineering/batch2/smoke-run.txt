@@ -1,0 +1,13 @@
+PASS ready model matches registry membership
+PASS teaching and coverage: extensor_digitorum_brevis
+PASS teaching and coverage: abductor_hallucis
+PASS teaching and coverage: foot_lumbricals
+PASS missing optional teaching fields create no empty headings or wiki citation
+PASS new text and URL attributes are escaped; unsupported protocols are omitted
+PASS existing interpreted and disputed source notices retained
+PASS repeat keyboard selection, eye toggle and disclosure preserves focus
+PASS hidden selected focus and cross-selection isolation remain repaired
+PASS Sole and all explode modes remain usable
+PASS 390px teaching panel and source links remain reachable
+PASS source link opens separately without activating clinical mode
+PASS no unexpected application exceptions

@@ -1,0 +1,294 @@
+{
+  "date": "2026-11-05",
+  "catalogueCount": 94,
+  "clinicalCount": 20,
+  "duplicateDescriptions": [
+    {
+      "description": "Plantarflexes the ankle and flexes the knee.",
+      "ids": [
+        "gastrocnemius_medial",
+        "gastrocnemius_lateral"
+      ]
+    },
+    {
+      "description": "Source-derived right foot geometry from Z-Anatomy.",
+      "ids": [
+        "cuboid",
+        "intermediate_cuneiform",
+        "lateral_cuneiform",
+        "metatarsal_2",
+        "metatarsal_3",
+        "metatarsal_4",
+        "sesamoids"
+      ]
+    },
+    {
+      "description": "Source-derived phalanx; toe 1 is the hallux.",
+      "ids": [
+        "toe_1_proximal",
+        "toe_1_distal",
+        "toe_2_proximal",
+        "toe_2_middle",
+        "toe_2_distal",
+        "toe_3_proximal",
+        "toe_3_middle",
+        "toe_3_distal",
+        "toe_4_proximal",
+        "toe_4_middle",
+        "toe_4_distal",
+        "toe_5_proximal",
+        "toe_5_middle",
+        "toe_5_distal"
+      ]
+    },
+    {
+      "description": "Intrinsic foot muscle shown using the source anatomy mesh.",
+      "ids": [
+        "extensor_digitorum_brevis",
+        "extensor_hallucis_brevis",
+        "abductor_hallucis",
+        "flexor_digitorum_brevis",
+        "foot_interossei",
+        "foot_lumbricals"
+      ]
+    }
+  ],
+  "genericIntrinsicEntries": [
+    "extensor_digitorum_brevis",
+    "extensor_hallucis_brevis",
+    "abductor_hallucis",
+    "flexor_digitorum_brevis",
+    "foot_interossei",
+    "foot_lumbricals"
+  ],
+  "descriptionEqualsAction": [
+    "patella",
+    "talus",
+    "calcaneus",
+    "navicular",
+    "medial_cuneiform",
+    "metatarsal_1",
+    "metatarsal_5",
+    "knee_joint",
+    "tibfib_proximal",
+    "tibfib_distal",
+    "talocrural",
+    "subtalar",
+    "tibial_cartilage",
+    "extensor_hallucis_longus",
+    "extensor_digitorum_longus",
+    "fibularis_longus",
+    "fibularis_brevis",
+    "gastrocnemius_medial",
+    "gastrocnemius_lateral",
+    "popliteus",
+    "tibialis_posterior",
+    "flexor_digitorum_longus",
+    "flexor_hallucis_longus",
+    "tp_tendon",
+    "fl_tendon",
+    "fb_tendon",
+    "ta_tendon",
+    "cfl",
+    "ptfl",
+    "anterior_compartment",
+    "lateral_compartment",
+    "superficial_posterior_compartment",
+    "deep_posterior_compartment",
+    "retrocalcaneal_bursa"
+  ],
+  "searchResults": {
+    "abductor": [
+      "abductor_hallucis"
+    ],
+    "hallux": [
+      "sesamoids"
+    ],
+    "big toe": [],
+    "peroneal": [],
+    "plantar fascia": [],
+    "plantar aponeurosis": [
+      "plantar_aponeurosis"
+    ],
+    "ATFL": [
+      "atfl"
+    ],
+    "EDB": [],
+    "FDB": []
+  },
+  "sampleEntries": [
+    {
+      "id": "cuboid",
+      "displayName": "Cuboid",
+      "type": "bone",
+      "compartment": "foot",
+      "laterality": "right",
+      "group": "Foot",
+      "parentGroup": "Bones",
+      "attachments": {
+        "origin": "Not applicable — bone",
+        "insertion": "Articulates with adjacent foot bones"
+      },
+      "action": "Contributes to foot support and motion.",
+      "description": "Source-derived right foot geometry from Z-Anatomy.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Cuboid",
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Z-Anatomy / BodyParts3D",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Technical review only; independent anatomical validation pending."
+      }
+    },
+    {
+      "id": "extensor_digitorum_brevis",
+      "displayName": "Extensor digitorum brevis",
+      "type": "muscle",
+      "compartment": "foot",
+      "laterality": "right",
+      "group": "Foot",
+      "parentGroup": "Muscles",
+      "attachments": {
+        "origin": "Intrinsic foot origin; see source anatomy",
+        "insertion": "Digital tendons and phalanges"
+      },
+      "action": "Contributes to coordinated toe motion and foot support.",
+      "description": "Intrinsic foot muscle shown using the source anatomy mesh.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Extensor_digitorum_brevis",
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Z-Anatomy / BodyParts3D",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Technical review only; independent anatomical validation pending."
+      }
+    },
+    {
+      "id": "abductor_hallucis",
+      "displayName": "Abductor hallucis",
+      "type": "muscle",
+      "compartment": "foot",
+      "laterality": "right",
+      "group": "Foot",
+      "parentGroup": "Muscles",
+      "attachments": {
+        "origin": "Intrinsic foot origin; see source anatomy",
+        "insertion": "Digital tendons and phalanges"
+      },
+      "action": "Contributes to coordinated toe motion and foot support.",
+      "description": "Intrinsic foot muscle shown using the source anatomy mesh.",
+      "wikiUrl": "https://en.wikipedia.org/wiki/Abductor_hallucis",
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Z-Anatomy / BodyParts3D",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Technical review only; independent anatomical validation pending."
+      }
+    }
+  ],
+  "sampleGlbNodes": [
+    {
+      "name": "abductor_hallucis",
+      "mesh": 0,
+      "extras": {
+        "id": "abductor_hallucis",
+        "displayName": "Abductor hallucis",
+        "type": "muscle",
+        "compartment": "foot",
+        "laterality": "right",
+        "group": "Foot",
+        "parentGroup": "Muscles",
+        "attachments": {
+          "origin": "Intrinsic foot origin; see source anatomy",
+          "insertion": "Digital tendons and phalanges"
+        },
+        "action": "Contributes to coordinated toe motion and foot support.",
+        "description": "Intrinsic foot muscle shown using the source anatomy mesh.",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Abductor_hallucis",
+        "provenance": {
+          "kind": "source_mesh",
+          "source": "Z-Anatomy / BodyParts3D",
+          "references": [
+            "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+          ],
+          "review": "Technical review only; independent anatomical validation pending."
+        },
+        "source": "Z-Anatomy / BodyParts3D",
+        "sourceObjects": [
+          "Abductor hallucis.r"
+        ],
+        "representation": "source_mesh"
+      }
+    },
+    {
+      "name": "cuboid",
+      "mesh": 9,
+      "extras": {
+        "id": "cuboid",
+        "displayName": "Cuboid",
+        "type": "bone",
+        "compartment": "foot",
+        "laterality": "right",
+        "group": "Foot",
+        "parentGroup": "Bones",
+        "attachments": {
+          "origin": "Not applicable — bone",
+          "insertion": "Articulates with adjacent foot bones"
+        },
+        "action": "Contributes to foot support and motion.",
+        "description": "Source-derived right foot geometry from Z-Anatomy.",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Cuboid",
+        "provenance": {
+          "kind": "source_mesh",
+          "source": "Z-Anatomy / BodyParts3D",
+          "references": [
+            "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+          ],
+          "review": "Technical review only; independent anatomical validation pending."
+        },
+        "source": "Z-Anatomy / BodyParts3D",
+        "sourceObjects": [
+          "Cuboid bone.r"
+        ],
+        "representation": "source_mesh"
+      }
+    },
+    {
+      "name": "extensor_digitorum_brevis",
+      "mesh": 17,
+      "extras": {
+        "id": "extensor_digitorum_brevis",
+        "displayName": "Extensor digitorum brevis",
+        "type": "muscle",
+        "compartment": "foot",
+        "laterality": "right",
+        "group": "Foot",
+        "parentGroup": "Muscles",
+        "attachments": {
+          "origin": "Intrinsic foot origin; see source anatomy",
+          "insertion": "Digital tendons and phalanges"
+        },
+        "action": "Contributes to coordinated toe motion and foot support.",
+        "description": "Intrinsic foot muscle shown using the source anatomy mesh.",
+        "wikiUrl": "https://en.wikipedia.org/wiki/Extensor_digitorum_brevis",
+        "provenance": {
+          "kind": "source_mesh",
+          "source": "Z-Anatomy / BodyParts3D",
+          "references": [
+            "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+          ],
+          "review": "Technical review only; independent anatomical validation pending."
+        },
+        "source": "Z-Anatomy / BodyParts3D",
+        "sourceObjects": [
+          "Extensor digitorum brevis.r"
+        ],
+        "representation": "source_mesh"
+      }
+    }
+  ]
+}

@@ -38,6 +38,43 @@ test('metadata validator rejects incorrect provenance',()=>{
  assert.throws(()=>validateModel(root),/Invalid provenance/);disposeModel(root);
 });
 
+test('catalogue IDs and explicit teaching references are valid',()=>{
+ const registeredIds=[...requiredParts,...supplements.map(p=>p.id)];
+ assert.equal(new Set(registeredIds).size,registeredIds.length,'Duplicate ID in required/supplement registries');
+ assert.equal(byId.size,catalogue.length,'Duplicate catalogue ID');
+ assert.deepEqual(new Set(Object.keys(manifest.parts)),new Set(registeredIds),'Manifest registry membership');
+ for(const entry of supplements){
+  const part=byId.get(entry.id);assert.ok(part,`${entry.id}: missing supplement`);
+  if('teachingReferences' in entry)assert.deepEqual(part.teachingReferences,entry.teachingReferences,`${entry.id}: dropped supplement references`);
+  if('coverage' in entry)assert.equal(part.coverage,entry.coverage,`${entry.id}: dropped supplement coverage`);
+ }
+ for(const part of catalogue){
+  assert.match(part.id,/^[a-z][a-z0-9_]*$/,part.id);
+  if(part.coverage!==undefined)assert.ok(part.coverage.trim(),`${part.id}: empty coverage`);
+  if(part.teachingReferences===undefined)continue;
+  assert.ok(part.teachingReferences.length,`${part.id}: empty teaching references`);
+  const urls=new Set<string>();
+  for(const reference of part.teachingReferences){
+   assert.ok(reference.title.trim(),`${part.id}: untitled teaching reference`);
+   assert.ok(reference.url.startsWith('https://'),`${part.id}: teaching reference must be explicit HTTPS`);
+   const url=new URL(reference.url);
+   assert.equal(url.protocol,'https:',part.id);assert.ok(url.hostname,part.id);
+   assert.equal(url.username,'',`${part.id}: credentials in teaching URL`);assert.equal(url.password,'',`${part.id}: credentials in teaching URL`);
+   assert.ok(!urls.has(url.href),`${part.id}: duplicate teaching reference`);urls.add(url.href);
+  }
+ }
+});
+
+test('shipped GLB teaching and coverage metadata match the catalogue',()=>{
+ const exported=new Map(nodes.map((node:any)=>[node.extras.id,node.extras]));
+ assert.deepEqual(new Set(exported.keys()),new Set(catalogue.map(p=>p.id)),'Exported teaching membership');
+ for(const part of catalogue){
+  const metadata=exported.get(part.id) as Record<string,unknown>;
+  for(const key of ['displayName','latinName','description','attachments','action','teachingReferences','coverage'] as const)
+   assert.deepEqual(metadata[key],part[key],`${part.id}: stale or missing exported ${key}`);
+ }
+});
+
 test('clinical references and registered markers refer to included source anatomy',()=>{
  assert.equal(new Set(conditions.map(c=>c.id)).size,conditions.length);
  for(const id of ['plantar_fasciopathy','fhl_tenosynovitis','navicular_stress','metatarsal_stress','calcaneal_stress','talar_osteochondral'])assert.ok(conditions.some(c=>c.id===id),id);

@@ -1,0 +1,14 @@
+{
+  "phase": "final",
+  "browser": "153.0.8010.12",
+  "cases": 12,
+  "modelStatuses": [
+    "Z-Anatomy · CC BY-SA 4.0"
+  ],
+  "referenceItemsMeasured": 32,
+  "focusChecks": 12,
+  "horizontalOverflowCases": 0,
+  "browserErrors": [],
+  "filesChangedDuringRun": [],
+  "glbMeshCount": 94
+}

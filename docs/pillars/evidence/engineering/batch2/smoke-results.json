@@ -1,0 +1,423 @@
+{
+  "timestamp": "2026-11-05T13:48:14.347Z",
+  "browser": "153.0.8010.12",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "server": "http://127.0.0.1:5177/",
+  "fingerprints": {
+    "src/main.ts": "87dfb0c73517ffc5de5453f6cefac4d3442a06ec604220c869e9981f77dccabd",
+    "src/catalogue.ts": "60828aae7ace97d77e3e07e2665bca373159e307a32dac9d21586acd242e3557",
+    "src/viewer.ts": "98b522218de7faf3643c59d34549f6893c3d2ff41a89a9fda0ebdf949fee5a11",
+    "src/style.css": "144a986c2d9883a4652001b83e1ebe827684715c0118fb99243df8dfca942fac",
+    "tests/atlas.test.ts": "a81475ee49b6b35e51824145684619381d27124b1c5772b9befdcfb237e74c1a",
+    "assets/supplements.json": "c36acafcf2601b8a419387dfcbb2171d89e26be5d0c15b3331df7d0795123a3c",
+    "public/models/right-lower-leg.glb": "a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda",
+    "public/models/manifest.json": "cf219ba7ac2783bb1557906da7f70b67e7cae0b09aa9a9774897055d5646de2b",
+    "assets/review/foot-clinical-registration.json": "b7d013a88ef7ca8c0c3679d9dc513835a1fdb654bb5786ac53d91cb6f7180f8f"
+  },
+  "results": [
+    {
+      "name": "font readiness observation",
+      "pass": true,
+      "observation": {
+        "ready": true,
+        "faces": [
+          {
+            "family": "DM Sans",
+            "status": "unloaded"
+          },
+          {
+            "family": "DM Sans",
+            "status": "loaded"
+          },
+          {
+            "family": "DM Sans",
+            "status": "unloaded"
+          },
+          {
+            "family": "DM Sans",
+            "status": "unloaded"
+          },
+          {
+            "family": "DM Sans",
+            "status": "unloaded"
+          },
+          {
+            "family": "DM Sans",
+            "status": "loaded"
+          },
+          {
+            "family": "DM Sans",
+            "status": "unloaded"
+          },
+          {
+            "family": "DM Sans",
+            "status": "loaded"
+          },
+          {
+            "family": "DM Sans",
+            "status": "unloaded"
+          },
+          {
+            "family": "DM Sans",
+            "status": "loaded"
+          },
+          {
+            "family": "DM Sans",
+            "status": "unloaded"
+          },
+          {
+            "family": "DM Sans",
+            "status": "unloaded"
+          },
+          {
+            "family": "DM Sans",
+            "status": "unloaded"
+          },
+          {
+            "family": "DM Sans",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "loaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "unloaded"
+          },
+          {
+            "family": "Manrope",
+            "status": "loaded"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ready model matches registry membership",
+      "pass": true,
+      "observation": {
+        "count": 94,
+        "added": [],
+        "text": "69 / 94 visible",
+        "visible": 69,
+        "total": 94
+      }
+    },
+    {
+      "name": "teaching and coverage: extensor_digitorum_brevis",
+      "pass": true,
+      "observation": {
+        "id": "extensor_digitorum_brevis",
+        "coverage": "Extensor hallucis brevis and the long toe-extensor tendon are separate selections. Fine extensor expansions are not separately selectable, and complete extensor-hood anatomy has not been established in these source surfaces.",
+        "references": [
+          {
+            "title": "Texas Tech · Foot anatomy: separate EDB and EHB entries",
+            "url": "https://anatomy.ttuhscep.edu/musculoskeletal_system/leg_tables.html",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "title": "UAMS · Lower-limb muscles and the EDB/EHB naming convention",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "teaching and coverage: abductor_hallucis",
+      "pass": true,
+      "observation": {
+        "id": "abductor_hallucis",
+        "coverage": "The flexor retinaculum is named as a typical attachment but has no separate mesh in this atlas. The muscle’s source surfaces do not independently validate precise attachment boundaries.",
+        "references": [
+          {
+            "title": "UAMS · Abductor hallucis location and action",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "title": "Loyola LUMEN · Abductor hallucis attachments and function",
+            "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/abhf.htm",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "title": "NCBI Bookshelf · Foot muscles",
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK539705/",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "teaching and coverage: foot_lumbricals",
+      "pass": true,
+      "observation": {
+        "id": "foot_lumbricals",
+        "coverage": "The source object “Lumbrical muscles of foot.r” contains one connected component and does not demonstrate the full four-lumbrical arrangement. Individual muscle identity and fine digital attachments remain unverified; one connected component does not identify a particular lumbrical.",
+        "references": [
+          {
+            "title": "Oukouchi et al. · Lumbrical and interosseous insertions in 25 feet",
+            "url": "https://www.jstage.jst.go.jp/article/ofaj1936/69/2-3/69_77/_article/-char/en",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "title": "UAMS · Lumbrical attachments and toe-joint actions",
+            "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          },
+          {
+            "title": "Chandrupatla et al. · Normal four-lumbrical arrangement in anatomical background",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10231165/",
+            "target": "_blank",
+            "rel": "noopener noreferrer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "missing optional teaching fields create no empty headings or wiki citation",
+      "pass": true,
+      "observation": {
+        "id": "tibia",
+        "references": []
+      }
+    },
+    {
+      "name": "new text and URL attributes are escaped; unsupported protocols are omitted",
+      "pass": true,
+      "observation": {
+        "literalText": true,
+        "validHttpsOnly": true
+      }
+    },
+    {
+      "name": "existing interpreted and disputed source notices retained",
+      "pass": true,
+      "observation": [
+        {
+          "id": "deep_anterior_tibiotalar",
+          "title": "Deep anterior tibiotalar band · interpreted",
+          "hidden": false
+        },
+        {
+          "id": "superior_fibular_retinaculum",
+          "title": "Ankle retinaculum · source label disputed",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "name": "repeat keyboard selection, eye toggle and disclosure preserves focus",
+      "pass": true
+    },
+    {
+      "name": "hidden selected focus and cross-selection isolation remain repaired",
+      "pass": true,
+      "observation": {
+        "isolated": [
+          "abductor_hallucis",
+          "cuboid"
+        ]
+      }
+    },
+    {
+      "name": "Sole and all explode modes remain usable",
+      "pass": true
+    },
+    {
+      "name": "390px teaching panel and source links remain reachable",
+      "pass": true,
+      "observation": {
+        "scrollWidth": 319,
+        "clientWidth": 319,
+        "viewport": 390,
+        "documentWidth": 390
+      }
+    },
+    {
+      "name": "source link opens separately without activating clinical mode",
+      "pass": true,
+      "observation": {
+        "requested": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+        "navigation": {
+          "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+          "title": "Muscles of the Lower Limb | UAMS Department of Neuroscience"
+        }
+      }
+    },
+    {
+      "name": "no unexpected application exceptions",
+      "pass": true,
+      "observation": {
+        "requestFailures": []
+      }
+    }
+  ],
+  "errors": []
+}

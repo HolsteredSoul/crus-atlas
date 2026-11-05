@@ -40,7 +40,7 @@ Deploy the contents of `dist/` to a static host. No backend, API key, account or
 
 - Left: search, expand systems/compartments, select individual parts, toggle eyes, solo a system or compartment, X-ray bones, fade others and restore the default layer state.
 - Centre: drag to orbit, right-drag to pan, wheel/pinch to zoom. Double-click a part to focus it. OrbitControls uses damping and allows inspection underneath the foot while keeping a small limit at each pole to avoid inversion.
-- Right: structure name, attachments, action, related conditions and clinical references. Section plane keeps anatomy below the chosen nominal Y coordinate; it does not create filled anatomical slice surfaces.
+- Right: structure name, attachments, action and related conditions. Reviewed teaching entries also show anatomy references and a **Model coverage** note, separate from source provenance and clinical references. Section plane keeps anatomy below the chosen nominal Y coordinate; it does not create filled anatomical slice surfaces.
 - Bottom: anterior, posterior, medial, lateral, knee plateau, ankle mortise, foot and Sole (plantar) views; explode slider; clinical condition chips with All, Foot & ankle and Calf & knee filters.
 - Keyboard: **F** focus, **H** hide, **I** isolate, **R** reset, **Esc** clear selection/overlay, **/** search. Shortcuts are disabled while typing or while help is open. The structure tree provides keyboard selection without requiring canvas picking.
 - Small screens: header layer and information buttons open the corresponding panels. Help explains axes, shortcuts, source limitations and the colour key.
@@ -56,6 +56,14 @@ The tissue legend and tree swatches use `src/tissue-palette.json`: off-white bon
 The rejected procedural model has been removed. The bundled Draco GLB uses actual right-side meshes from [Z-Anatomy](https://github.com/Z-Anatomy/Models-of-human-anatomy), by Gauthier Kervyn, with upstream BodyParts3D work by Kousaku Okubo and the Database Center for Life Science. The adapted model is distributed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Preserve the source's requested credits: **Z-Anatomy — The libre 3D atlas of anatomy — CC-BY-SA 4.0** and **BodyParts3D — The Database Center for Life Science — CC-BY-SA 2.1 Japan**. See `public/models/ATTRIBUTION.txt`.
 
 There are 31 bone entries, 20 muscle entries, ten tendons, six ligament entries, five joint regions, cartilage, six anatomical fascia/aponeurosis entries, four illustrative compartment envelopes, eight sheaths, a nerve, bursa and one disputed retinaculum source entry. The foot includes all seven tarsals, five metatarsals, 14 phalanges and hallux sesamoids, plus six selected intrinsic muscle entries. This is not complete foot musculature or neurovascular anatomy.
+
+Abductor hallucis and extensor digitorum brevis have expanded, referenced teaching
+notes. **Lumbricals of foot · partial source** explicitly distinguishes the typical
+four-muscle arrangement from the single source course actually represented; its
+individual identity and fine attachments remain unverified. The proposed plantar
+interossei addition was withheld after its terminal source surfaces were found
+inside toe bones. See the [coordinated improvement review](docs/IMPROVEMENT-PLAN.md)
+and [anatomy evidence](docs/pillars/anatomy.md).
 
 Modifications: select right-leg/foot meshes, evaluate source modifiers, crop/cap the femur at 590 mm, separate source-marked tendon surfaces, merge logical parts, clean degenerate geometry, preserve tissue-region boundaries with educational vertex colours, transform coordinates, add metadata and Draco-compress. EDL, EHL, FHL, FDL and plantaris now retain their muscle IDs with separate tendon IDs. `partition-audit.json` accounts for every evaluated source face exactly once in each pair, including the deltoid/anterior-band partition. Its exact source component membership and checksum are pinned in `assets/review/dattl-source-partition.json`. The four original compartment hulls are frozen in `assets/compartment-baseline.json`; anatomical fascia/septa are distinct layers. Joint entries use source menisci, capsule, ligaments or articular surfaces as region illustrations.
 
@@ -144,7 +152,7 @@ npm test
 npm run build
 ```
 
-Seven Node tests check real GLB Draco/colour/metadata, explicit membership, source bounds, rejected identity/provenance, clinical references and marker bounds, inventory separation, hierarchical weights, partition face conservation and pickable fascia/sheath opacity. TypeScript and production build pass. Actual browser checks and their limits are recorded in the itemised review. This is not a complete accessibility or clinical validation audit. Representative-device frame-rate measurement remains unperformed. The build emits the standard warning for the approximately 533 kB minified Three.js chunk (135 kB gzip).
+The Node suite checks real GLB Draco/colour/metadata, explicit membership, source bounds, rejected identity/provenance, clinical references and marker bounds, inventory separation, hierarchical weights, partition face conservation and pickable fascia/sheath opacity. It also checks explicit teaching-reference integrity and agreement between catalogue and exported teaching/coverage metadata. Actual test, build and browser results and their limits are recorded in the itemised and pillar reviews. This is not a complete accessibility or clinical validation audit. Representative-device frame-rate measurement remains unperformed. The build emits the standard warning for the approximately 533 kB minified Three.js chunk (135 kB gzip).
 
 ## Rebuild the source asset
 

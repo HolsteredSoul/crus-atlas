@@ -1,0 +1,34 @@
+{
+  "observedAfterBrowserRunUtc": "2026-11-05T13:00:28.2857752Z",
+  "note": "Captured after live journey in a shared checkout; src/style.css had another session's uncommitted changes. No pristine-HEAD visual claim.",
+  "files": [
+    {
+      "path": "src/catalogue.ts",
+      "sha256": "BDC2202559DF4165BF14F46B85CA855BA8AA81B1B195CC149AB79C215F484612"
+    },
+    {
+      "path": "src/conditions.ts",
+      "sha256": "FA8DF6288BBBCB343432EF120C27F794B0496B5FBE1ECD43DDDB0CD539F5E399"
+    },
+    {
+      "path": "src/main.ts",
+      "sha256": "0E6140CAE87E852DA42AEC874C42AB71B024C0BCF51352068042768D141FB62A"
+    },
+    {
+      "path": "src/viewer.ts",
+      "sha256": "159F1E9394C84920D1A184ECDCFC9920CE9DD3246C67FE5E9FAA2BF457AD8525"
+    },
+    {
+      "path": "src/model.ts",
+      "sha256": "A8B4961E26FA13EBD0773A4DCBD639BA827BDF0927ED176C9605E51C087015D6"
+    },
+    {
+      "path": "src/style.css",
+      "sha256": "2CF7184750C41759B2874B4095B100A7E3ADAE7941AEA88DE5B1325C569DE278"
+    },
+    {
+      "path": "public/models/right-lower-leg.glb",
+      "sha256": "8572097F72F70B541FFD1DBF475D288EFDED3874ABE42681950E19C9765E9E49"
+    }
+  ]
+}

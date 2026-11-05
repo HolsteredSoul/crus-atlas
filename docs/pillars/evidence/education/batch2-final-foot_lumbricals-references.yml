@@ -1,0 +1,122 @@
+- banner:
+  - link "CRUS atlas home":
+    - /url: ./
+    - text: CRUS ANATOMY ATLAS
+  - text: Human anatomy /
+  - strong: Lower leg
+  - text: R Educational edition
+  - button "Help and model information"
+- main:
+  - complementary "Anatomy layers":
+    - text: EXPLORE
+    - heading "Lower leg." [level=1]
+    - text: RIGHT
+    - searchbox "Search structures": lumbrical
+    - text: / ANATOMY LAYERS
+    - button "Restore all"
+    - button "Muscles 1" [expanded]
+    - button "Solo"
+    - button "Toggle Muscles"
+    - button "Foot" [expanded]
+    - button "Solo"
+    - button "Lumbricals of foot · partial source" [pressed]
+    - button "Hide Lumbricals of foot · partial source"
+    - group: Tissue colours
+    - button "X-ray bones"
+    - button "Fade others"
+    - text: 69 / 94 visible mm
+  - region "Anatomy viewer":
+    - text: REGIONAL ANATOMY
+    - heading "Crus & ankle" [level=2]
+    - text: Right lower limb · sole view Z-Anatomy · CC BY-SA 4.0
+    - button "Focus selection"
+    - button "Isolate selection"
+    - button "Hide selection"
+    - button "Reset atlas"
+    - text: S M A RIGHT LEG Drag to orbit · Scroll to zoom · Right-drag to pan Interactive 3D PROXIMAL +Y Lumbricals of foot · partial source VIEW
+    - button "Anterior"
+    - button "Posterior"
+    - button "Medial"
+    - button "Lateral"
+    - button "Knee plateau"
+    - button "Ankle mortise"
+    - button "Foot"
+    - button "Sole" [pressed]
+    - button "Reset view"
+    - text: EXPLODE
+    - combobox "Explode mode":
+      - option "Compartment" [selected]
+      - option "Hierarchical"
+      - option "Inventory"
+    - slider "Explode amount": "0"
+    - status: 0%
+    - button "Reassemble"
+    - text: CLINICAL EXPLORER Illustrative overlays
+    - group "Filter clinical conditions by region":
+      - button "All" [pressed]
+      - button "Foot & ankle"
+      - button "Calf & knee"
+    - button "Achilles · midportion"
+    - button "Achilles · insertion"
+    - button "Achilles rupture"
+    - button "Tibialis posterior"
+    - button "Peroneal tendons"
+    - button "Tennis leg"
+    - button "Soleus strain"
+    - button "Anterior CECS"
+    - button "Deep posterior CECS"
+    - button "Lateral ankle sprain"
+    - button "Syndesmosis"
+    - button "Medial tibial stress"
+    - button "Tibial stress fracture"
+    - button "Fibular neck landmark"
+    - button "Plantar fasciitis"
+    - button "FHL tendon sheath"
+    - button "Navicular stress injury"
+    - button "Metatarsal stress injury"
+    - button "Calcaneal stress injury"
+    - button "Talar-dome lesion"
+  - complementary "Structure and clinical details":
+    - tablist "Detail view":
+      - tab "Structure" [selected]
+      - tab "Clinical notes"
+    - tabpanel "Structure":
+      - text: Muscles / Right
+      - button "Clear selection"
+      - heading "Lumbricals of foot · partial source" [level=2]
+      - text: Foot
+      - paragraph: This partial source entry shows one narrow course on the inner side of the second metatarsal/toe region. Typical anatomy has four lumbricals linking the long toe-flexor tendons with the toe extensor expansions.
+      - region "Model coverage":
+        - heading "Model coverage" [level=3]
+        - paragraph: The source object “Lumbrical muscles of foot.r” contains one connected component and does not demonstrate the full four-lumbrical arrangement. Individual muscle identity and fine digital attachments remain unverified; one connected component does not identify a particular lumbrical.
+      - strong: source mesh
+      - text: Z-Anatomy / BodyParts3D Technical review only; independent anatomical validation pending.
+      - button "Focus F"
+      - button "Isolate I"
+      - heading "Origin / proximal attachment" [level=3]
+      - paragraph: "Typical anatomy: tendons of flexor digitorum longus in the sole."
+      - heading "Insertion / distal attachment" [level=3]
+      - paragraph: "Typical anatomy: medial sides of the extensor expansions of toes 2–5, the tendon sheets on top of the toes. Fine attachments of this source course remain unverified."
+      - heading "Function" [level=3]
+      - paragraph: As an anatomical group, lumbricals bend toes 2–5 at their base (metatarsophalangeal) joints and help straighten the interphalangeal joints within the toes.
+      - region "Anatomy references":
+        - heading "Anatomy references" [level=3]
+        - link "Oukouchi et al. · Lumbrical and interosseous insertions in 25 feet":
+          - /url: https://www.jstage.jst.go.jp/article/ofaj1936/69/2-3/69_77/_article/-char/en
+        - link "UAMS · Lumbrical attachments and toe-joint actions":
+          - /url: https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/
+        - link "Chandrupatla et al. · Normal four-lumbrical arrangement in anatomical background":
+          - /url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10231165/
+      - heading "Related clinical landmarks 0" [level=3]
+      - paragraph: No overlay in this edition. Browse the clinical explorer for neighbouring landmarks.
+      - text: CATALOGUE ID
+      - code: foot_lumbricals
+    - text: Section plane
+    - checkbox "Enable clipping plane"
+    - slider "Clipping height in millimetres" [disabled]: "300"
+    - text: Distal
+    - status: 300 mm
+    - text: Proximal
+    - paragraph:
+      - strong: For education only.
+      - text: Not a medical device. Not for diagnosis or surgical planning. Source anatomy; clinical overlays are schematic.

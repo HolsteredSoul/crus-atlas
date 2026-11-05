@@ -1,0 +1,62 @@
+{
+  "capturedAtUtc": "2026-11-05T13:45:19.190Z",
+  "context": "Final visual batch-2 verification after PM asset-ready signal",
+  "glbMeshCount": 94,
+  "fingerprints": [
+    {
+      "file": "src/style.css",
+      "bytes": 26088,
+      "sha256": "144a986c2d9883a4652001b83e1ebe827684715c0118fb99243df8dfca942fac"
+    },
+    {
+      "file": "src/main.ts",
+      "bytes": 28134,
+      "sha256": "87dfb0c73517ffc5de5453f6cefac4d3442a06ec604220c869e9981f77dccabd"
+    },
+    {
+      "file": "src/catalogue.ts",
+      "bytes": 21337,
+      "sha256": "60828aae7ace97d77e3e07e2665bca373159e307a32dac9d21586acd242e3557"
+    },
+    {
+      "file": "src/viewer.ts",
+      "bytes": 17278,
+      "sha256": "98b522218de7faf3643c59d34549f6893c3d2ff41a89a9fda0ebdf949fee5a11"
+    },
+    {
+      "file": "src/tissue-palette.json",
+      "bytes": 320,
+      "sha256": "5d2b2b6ff71cea1b07ca5124aab6a185df81b0e6c1459ef78bb0f0331092bf8e"
+    },
+    {
+      "file": "src/conditions.ts",
+      "bytes": 22235,
+      "sha256": "fa8df6288bbbcb343432ef120c27f794b0496b5fbe1ecd43dddb0cd539f5e399"
+    },
+    {
+      "file": "src/landmarks.json",
+      "bytes": 6014,
+      "sha256": "65e84c8f3b3a58ba7e29a8c54c63f06a6a36a75055137d4d5a850cac3fe7fc12"
+    },
+    {
+      "file": "public/models/right-lower-leg.glb",
+      "bytes": 701304,
+      "sha256": "a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda"
+    },
+    {
+      "file": "public/models/manifest.json",
+      "bytes": 67563,
+      "sha256": "cf219ba7ac2783bb1557906da7f70b67e7cae0b09aa9a9774897055d5646de2b"
+    },
+    {
+      "file": "assets/generated/crus-atlas.blend",
+      "bytes": 3080268,
+      "sha256": "dddf8ee8296e80fb1c85aaeb4b06de8c4f98dc82a0b87a460bfca59f2d3b43e1"
+    },
+    {
+      "file": "assets/review/foot-clinical-registration.json",
+      "bytes": 2555,
+      "sha256": "b7d013a88ef7ca8c0c3679d9dc513835a1fdb654bb5786ac53d91cb6f7180f8f"
+    }
+  ]
+}

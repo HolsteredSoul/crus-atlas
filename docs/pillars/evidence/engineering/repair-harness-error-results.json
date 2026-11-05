@@ -1,0 +1,75 @@
+{
+  "timestamp": "2026-11-05T13:07:21.992Z",
+  "phase": "after",
+  "browser": "153.0.8010.12",
+  "hashes": {
+    "src/main.ts": "69ed4eba94ed16073486da3b3506da799023a32c13b55a5f940b4376bae9647f",
+    "src/viewer.ts": "98b522218de7faf3643c59d34549f6893c3d2ff41a89a9fda0ebdf949fee5a11",
+    "src/style.css": "2cf7184750c41759b2874b4095b100a7e3adae7941aea88de5b1325c569de278"
+  },
+  "results": [
+    {
+      "name": "search typing retains focus",
+      "pass": true
+    },
+    {
+      "name": "Enter and Space select, then Tab reaches same row eye",
+      "pass": true
+    },
+    {
+      "name": "visibility button keeps focus across name changes",
+      "pass": false,
+      "error": "Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'stats')\n    at eval (eval at evaluate (:311:30), <anonymous>:1:95)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+      "active": "<button class=\"eye-button\" data-action=\"visibility\" data-id=\"tibia\" aria-label=\"Show Tibia\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-lucide=\"eye-off\" ari"
+    },
+    {
+      "name": "system disclosure collapses and expands repeatedly",
+      "pass": true
+    },
+    {
+      "name": "compartment disclosure retains focus",
+      "pass": true
+    },
+    {
+      "name": "system visibility keeps focus and count synchronized",
+      "pass": false,
+      "error": "Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'stats')\n    at eval (eval at evaluate (:311:30), <anonymous>:1:95)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+      "active": "<button class=\"eye-button\" data-action=\"system-visibility\" data-id=\"bone\" aria-label=\"Toggle Bones\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-lucide=\"eye-"
+    },
+    {
+      "name": "Clear search falls back to Search input",
+      "pass": true
+    },
+    {
+      "name": "toolbar isolate hide focus reset synchronizes visibility without moving focus",
+      "pass": false,
+      "error": "Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'stats')\n    at eval (eval at evaluate (:311:30), <anonymous>:1:95)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+      "active": "<button class=\"icon-button\" data-action=\"isolate\" title=\"Isolate selection (I)\" aria-label=\"Isolate selection\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-l"
+    },
+    {
+      "name": "keyboard I H F R synchronizes visibility and keeps selected tree focus",
+      "pass": false,
+      "error": "Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'stats')\n    at eval (eval at evaluate (:311:30), <anonymous>:1:95)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+      "active": "<button class=\"part-select\" data-action=\"select\" data-id=\"tibia\" aria-pressed=\"true\"><span class=\"part-dot\" style=\"--tissue-color:#d8d2c1;background:#d8d2c1\"></span><span>Tibia</span></button>"
+    },
+    {
+      "name": "Focus admits a new selection to existing isolation and preserves its context",
+      "pass": false,
+      "error": "Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'isolated')\n    at eval (eval at evaluate (:311:30), <anonymous>:1:45)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+      "active": "<button class=\"icon-button\" data-action=\"focus\" title=\"Focus selection (F)\" aria-label=\"Focus selection\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" data-lucide="
+    },
+    {
+      "name": "canvas selection and double-click do not steal focus into tree",
+      "pass": false,
+      "error": "Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'pieces')\n    at eval (eval at evaluate (:311:30), <anonymous>:1:49)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+      "active": "<canvas data-engine=\"three.js r180\" width=\"870\" height=\"638\" aria-label=\"Interactive 3D right lower leg. Use the structure tree for keyboard selection.\" tabindex=\"0\" style=\"display: block; touch-action: none; width: 870px; height: 638px;\"></canvas>"
+    },
+    {
+      "name": "390px anatomy panel selection and repeated hide preserve focus",
+      "pass": false,
+      "error": "Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'stats')\n    at eval (eval at evaluate (:311:30), <anonymous>:1:95)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+      "active": "<button class=\"part-select\" data-action=\"select\" data-id=\"tibia\" aria-pressed=\"true\"><span class=\"part-dot\" style=\"--tissue-color:#d8d2c1;background:#d8d2c1\"></span><span>Tibia</span></button>"
+    }
+  ],
+  "errors": []
+}

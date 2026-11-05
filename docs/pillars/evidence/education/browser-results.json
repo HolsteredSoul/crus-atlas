@@ -1,0 +1,650 @@
+{
+  "browser": "153.0.8010.12",
+  "records": [
+    {
+      "name": "02-start",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "A closer look.",
+      "detail": "STRUCTURE INSPECTORA closer look.Select a structure on the model or in the anatomy tree to explore its attachments and function.Explore the tibia ",
+      "links": [],
+      "results": [
+        {
+          "id": "tibia",
+          "name": "Tibia",
+          "selected": "false"
+        },
+        {
+          "id": "fibula",
+          "name": "Fibula",
+          "selected": "false"
+        },
+        {
+          "id": "femur_distal",
+          "name": "Distal femur",
+          "selected": "false"
+        },
+        {
+          "id": "patella",
+          "name": "Patella",
+          "selected": "false"
+        },
+        {
+          "id": "talus",
+          "name": "Talus",
+          "selected": "false"
+        },
+        {
+          "id": "calcaneus",
+          "name": "Calcaneus",
+          "selected": "false"
+        },
+        {
+          "id": "navicular",
+          "name": "Navicular",
+          "selected": "false"
+        },
+        {
+          "id": "medial_cuneiform",
+          "name": "Medial cuneiform",
+          "selected": "false"
+        },
+        {
+          "id": "metatarsal_1",
+          "name": "First metatarsal",
+          "selected": "false"
+        },
+        {
+          "id": "metatarsal_5",
+          "name": "Fifth metatarsal",
+          "selected": "false"
+        },
+        {
+          "id": "cuboid",
+          "name": "Cuboid",
+          "selected": "false"
+        },
+        {
+          "id": "intermediate_cuneiform",
+          "name": "Intermediate cuneiform",
+          "selected": "false"
+        },
+        {
+          "id": "lateral_cuneiform",
+          "name": "Lateral cuneiform",
+          "selected": "false"
+        },
+        {
+          "id": "metatarsal_2",
+          "name": "Second metatarsal",
+          "selected": "false"
+        },
+        {
+          "id": "metatarsal_3",
+          "name": "Third metatarsal",
+          "selected": "false"
+        },
+        {
+          "id": "metatarsal_4",
+          "name": "Fourth metatarsal",
+          "selected": "false"
+        },
+        {
+          "id": "sesamoids",
+          "name": "Hallux sesamoids",
+          "selected": "false"
+        },
+        {
+          "id": "toe_1_proximal",
+          "name": "Proximal phalanx · toe 1",
+          "selected": "false"
+        },
+        {
+          "id": "toe_1_distal",
+          "name": "Distal phalanx · toe 1",
+          "selected": "false"
+        },
+        {
+          "id": "toe_2_proximal",
+          "name": "Proximal phalanx · toe 2",
+          "selected": "false"
+        },
+        {
+          "id": "toe_2_middle",
+          "name": "Middle phalanx · toe 2",
+          "selected": "false"
+        },
+        {
+          "id": "toe_2_distal",
+          "name": "Distal phalanx · toe 2",
+          "selected": "false"
+        },
+        {
+          "id": "toe_3_proximal",
+          "name": "Proximal phalanx · toe 3",
+          "selected": "false"
+        },
+        {
+          "id": "toe_3_middle",
+          "name": "Middle phalanx · toe 3",
+          "selected": "false"
+        },
+        {
+          "id": "toe_3_distal",
+          "name": "Distal phalanx · toe 3",
+          "selected": "false"
+        },
+        {
+          "id": "toe_4_proximal",
+          "name": "Proximal phalanx · toe 4",
+          "selected": "false"
+        },
+        {
+          "id": "toe_4_middle",
+          "name": "Middle phalanx · toe 4",
+          "selected": "false"
+        },
+        {
+          "id": "toe_4_distal",
+          "name": "Distal phalanx · toe 4",
+          "selected": "false"
+        },
+        {
+          "id": "toe_5_proximal",
+          "name": "Proximal phalanx · toe 5",
+          "selected": "false"
+        },
+        {
+          "id": "toe_5_middle",
+          "name": "Middle phalanx · toe 5",
+          "selected": "false"
+        },
+        {
+          "id": "toe_5_distal",
+          "name": "Distal phalanx · toe 5",
+          "selected": "false"
+        },
+        {
+          "id": "tibialis_anterior",
+          "name": "Tibialis anterior",
+          "selected": "false"
+        },
+        {
+          "id": "extensor_hallucis_longus",
+          "name": "Extensor hallucis longus",
+          "selected": "false"
+        },
+        {
+          "id": "extensor_digitorum_longus",
+          "name": "Extensor digitorum longus",
+          "selected": "false"
+        },
+        {
+          "id": "fibularis_tertius",
+          "name": "Fibularis tertius",
+          "selected": "false"
+        },
+        {
+          "id": "extensor_digitorum_brevis",
+          "name": "Extensor digitorum brevis",
+          "selected": "false"
+        },
+        {
+          "id": "extensor_hallucis_brevis",
+          "name": "Extensor hallucis brevis",
+          "selected": "false"
+        },
+        {
+          "id": "abductor_hallucis",
+          "name": "Abductor hallucis",
+          "selected": "false"
+        },
+        {
+          "id": "flexor_digitorum_brevis",
+          "name": "Flexor digitorum brevis",
+          "selected": "false"
+        },
+        {
+          "id": "foot_interossei",
+          "name": "Dorsal interossei of foot",
+          "selected": "false"
+        },
+        {
+          "id": "foot_lumbricals",
+          "name": "Lumbricals of foot",
+          "selected": "false"
+        }
+      ],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "search-big-toe",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "A closer look.",
+      "detail": "STRUCTURE INSPECTORA closer look.Select a structure on the model or in the anatomy tree to explore its attachments and function.Explore the tibia ",
+      "links": [],
+      "results": [],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "search-peroneal",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "A closer look.",
+      "detail": "STRUCTURE INSPECTORA closer look.Select a structure on the model or in the anatomy tree to explore its attachments and function.Explore the tibia ",
+      "links": [],
+      "results": [],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "search-plantar-fascia",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "A closer look.",
+      "detail": "STRUCTURE INSPECTORA closer look.Select a structure on the model or in the anatomy tree to explore its attachments and function.Explore the tibia ",
+      "links": [],
+      "results": [],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "search-EDB",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "A closer look.",
+      "detail": "STRUCTURE INSPECTORA closer look.Select a structure on the model or in the anatomy tree to explore its attachments and function.Explore the tibia ",
+      "links": [],
+      "results": [],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "search-FDB",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "A closer look.",
+      "detail": "STRUCTURE INSPECTORA closer look.Select a structure on the model or in the anatomy tree to explore its attachments and function.Explore the tibia ",
+      "links": [],
+      "results": [],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "search-hallux",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "A closer look.",
+      "detail": "STRUCTURE INSPECTORA closer look.Select a structure on the model or in the anatomy tree to explore its attachments and function.Explore the tibia ",
+      "links": [],
+      "results": [
+        {
+          "id": "sesamoids",
+          "name": "Hallux sesamoids",
+          "selected": "false"
+        }
+      ],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "search-abductor",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "A closer look.",
+      "detail": "STRUCTURE INSPECTORA closer look.Select a structure on the model or in the anatomy tree to explore its attachments and function.Explore the tibia ",
+      "links": [],
+      "results": [
+        {
+          "id": "abductor_hallucis",
+          "name": "Abductor hallucis",
+          "selected": "false"
+        }
+      ],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "03-abductor-selected",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "Abductor hallucis",
+      "detail": "Muscles / RightAbductor hallucisFootIntrinsic foot muscle shown using the source anatomy mesh.source meshZ-Anatomy / BodyParts3DTechnical review only; independent anatomical validation pending. Focus F Isolate IOrigin / proximal attachmentIntrinsic foot origin; see source anatomyInsertion / distal attachmentDigital tendons and phalangesFunctionContributes to coordinated toe motion and foot support.Related clinical landmarks 0No overlay in this edition. Browse the clinical explorer for neighbouring landmarks.CATALOGUE ID abductor_hallucis",
+      "links": [],
+      "results": [
+        {
+          "id": "abductor_hallucis",
+          "name": "Abductor hallucis",
+          "selected": "true"
+        }
+      ],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "04-abductor-sole-focused",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "Abductor hallucis",
+      "detail": "Muscles / RightAbductor hallucisFootIntrinsic foot muscle shown using the source anatomy mesh.source meshZ-Anatomy / BodyParts3DTechnical review only; independent anatomical validation pending. Focus F Isolate IOrigin / proximal attachmentIntrinsic foot origin; see source anatomyInsertion / distal attachmentDigital tendons and phalangesFunctionContributes to coordinated toe motion and foot support.Related clinical landmarks 0No overlay in this edition. Browse the clinical explorer for neighbouring landmarks.CATALOGUE ID abductor_hallucis",
+      "links": [],
+      "results": [
+        {
+          "id": "abductor_hallucis",
+          "name": "Abductor hallucis",
+          "selected": "true"
+        }
+      ],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "cuboid-search",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "Abductor hallucis",
+      "detail": "Muscles / RightAbductor hallucisFootIntrinsic foot muscle shown using the source anatomy mesh.source meshZ-Anatomy / BodyParts3DTechnical review only; independent anatomical validation pending. Focus F Isolate IOrigin / proximal attachmentIntrinsic foot origin; see source anatomyInsertion / distal attachmentDigital tendons and phalangesFunctionContributes to coordinated toe motion and foot support.Related clinical landmarks 0No overlay in this edition. Browse the clinical explorer for neighbouring landmarks.CATALOGUE ID abductor_hallucis",
+      "links": [],
+      "results": [
+        {
+          "id": "cuboid",
+          "name": "Cuboid",
+          "selected": "false"
+        }
+      ],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "05-cuboid",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "Cuboid",
+      "detail": "Bones / RightCuboidFootSource-derived right foot geometry from Z-Anatomy.source meshZ-Anatomy / BodyParts3DTechnical review only; independent anatomical validation pending. Focus F Isolate IOrigin / proximal attachmentNot applicable — boneInsertion / distal attachmentArticulates with adjacent foot bonesFunctionContributes to foot support and motion.Related clinical landmarks 0No overlay in this edition. Browse the clinical explorer for neighbouring landmarks.CATALOGUE ID cuboid",
+      "links": [],
+      "results": [
+        {
+          "id": "cuboid",
+          "name": "Cuboid",
+          "selected": "true"
+        }
+      ],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "edb-search",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "Cuboid",
+      "detail": "Bones / RightCuboidFootSource-derived right foot geometry from Z-Anatomy.source meshZ-Anatomy / BodyParts3DTechnical review only; independent anatomical validation pending. Focus F Isolate IOrigin / proximal attachmentNot applicable — boneInsertion / distal attachmentArticulates with adjacent foot bonesFunctionContributes to foot support and motion.Related clinical landmarks 0No overlay in this edition. Browse the clinical explorer for neighbouring landmarks.CATALOGUE ID cuboid",
+      "links": [],
+      "results": [
+        {
+          "id": "extensor_digitorum_brevis",
+          "name": "Extensor digitorum brevis",
+          "selected": "false"
+        }
+      ],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "06-edb",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "Extensor digitorum brevis",
+      "detail": "Muscles / RightExtensor digitorum brevisFootIntrinsic foot muscle shown using the source anatomy mesh.source meshZ-Anatomy / BodyParts3DTechnical review only; independent anatomical validation pending. Focus F Isolate IOrigin / proximal attachmentIntrinsic foot origin; see source anatomyInsertion / distal attachmentDigital tendons and phalangesFunctionContributes to coordinated toe motion and foot support.Related clinical landmarks 0No overlay in this edition. Browse the clinical explorer for neighbouring landmarks.CATALOGUE ID extensor_digitorum_brevis",
+      "links": [],
+      "results": [
+        {
+          "id": "extensor_digitorum_brevis",
+          "name": "Extensor digitorum brevis",
+          "selected": "true"
+        }
+      ],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "fascia-search",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "Extensor digitorum brevis",
+      "detail": "Muscles / RightExtensor digitorum brevisFootIntrinsic foot muscle shown using the source anatomy mesh.source meshZ-Anatomy / BodyParts3DTechnical review only; independent anatomical validation pending. Focus F Isolate IOrigin / proximal attachmentIntrinsic foot origin; see source anatomyInsertion / distal attachmentDigital tendons and phalangesFunctionContributes to coordinated toe motion and foot support.Related clinical landmarks 0No overlay in this edition. Browse the clinical explorer for neighbouring landmarks.CATALOGUE ID extensor_digitorum_brevis",
+      "links": [],
+      "results": [
+        {
+          "id": "plantar_aponeurosis",
+          "name": "Plantar aponeurosis",
+          "selected": "false"
+        }
+      ],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "07-fascia",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "Plantar aponeurosis",
+      "detail": "Anatomical fascia / RightPlantar aponeurosisFootSource representation of the broad central plantar aponeurosis over the intrinsic muscles. Distal digital branching, dermal attachments and plantar-plate connections are not separately resolved.source meshZ-Anatomy / BodyParts3DSource geometry; technical and reference review only, not independent anatomical validation. Focus F Isolate IOrigin / proximal attachmentPlantar calcaneal tuberosityInsertion / distal attachmentPlantar forefoot; distal digital attachments are not resolved in this source meshFunctionSupports the longitudinal arch and transmits tension across the plantar foot.Related clinical landmarks 1Plantar fasciitisCATALOGUE ID plantar_aponeurosis",
+      "links": [],
+      "results": [
+        {
+          "id": "plantar_aponeurosis",
+          "name": "Plantar aponeurosis",
+          "selected": "true"
+        }
+      ],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "08-clinical",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "Plantar fasciitis / fasciopathy",
+      "detail": "Plantar heelPlantar fasciitis / fasciopathyRepeated loading can irritate and damage the proximal plantar fascia at its attachment beneath the heel. Palpation landmarkPlantar-medial calcaneal attachment, underneath the heel. First-step pain after rest is common but not diagnostic; this differs from the Achilles attachment behind the heel.Locate on model Amber marks an example proximal fascial region, not a measured lesion. The source sheet lacks detailed distal digital branches.Imaging considerationsUSWhen imaging is indicated, US assesses fascial thickness, fibre structure and tears; this condition is often assessed clinically.MRIShows fascia, surrounding tissue and alternative bone pathology when further assessment is needed.Look-alikesCalcaneal stress injury, heel fat-pad pain, nerve entrapment and insertional Achilles disease. A heel spur is not required and does not establish the cause of pain.Related structuresPlantar aponeurosis Calcaneus ReferencesAAOS · Plantar fasciitis ACR · Chronic foot pain ",
+      "links": [
+        {
+          "text": "AAOS · Plantar fasciitis ",
+          "href": "https://www.orthoinfo.org/diseases--conditions/plantar-fasciitis-and-bone-spurs"
+        },
+        {
+          "text": "ACR · Chronic foot pain ",
+          "href": "https://acsearch.acr.org/docs/69424/Narrative/"
+        }
+      ],
+      "results": [
+        {
+          "id": "plantar_aponeurosis",
+          "name": "Plantar aponeurosis",
+          "selected": "true"
+        }
+      ],
+      "visibleCount": "70 / 94 visible",
+      "overlayClearVisible": true,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "clinical-source-open",
+      "url": "https://www.orthoinfo.org/diseases--conditions/plantar-fasciitis-and-bone-spurs",
+      "title": "Plantar Fasciitis and Bone Spurs - OrthoInfo - AAOS"
+    },
+    {
+      "name": "09-back-to-structure",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "Plantar aponeurosis",
+      "detail": "Anatomical fascia / RightPlantar aponeurosisFootSource representation of the broad central plantar aponeurosis over the intrinsic muscles. Distal digital branching, dermal attachments and plantar-plate connections are not separately resolved.source meshZ-Anatomy / BodyParts3DSource geometry; technical and reference review only, not independent anatomical validation. Focus F Isolate IOrigin / proximal attachmentPlantar calcaneal tuberosityInsertion / distal attachmentPlantar forefoot; distal digital attachments are not resolved in this source meshFunctionSupports the longitudinal arch and transmits tension across the plantar foot.Related clinical landmarks 1Plantar fasciitisCATALOGUE ID plantar_aponeurosis",
+      "links": [],
+      "results": [
+        {
+          "id": "plantar_aponeurosis",
+          "name": "Plantar aponeurosis",
+          "selected": "true"
+        }
+      ],
+      "visibleCount": "70 / 94 visible",
+      "overlayClearVisible": true,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "pre-isolate",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "Cuboid",
+      "detail": "Bones / RightCuboidFootSource-derived right foot geometry from Z-Anatomy.source meshZ-Anatomy / BodyParts3DTechnical review only; independent anatomical validation pending. Focus F Isolate IOrigin / proximal attachmentNot applicable — boneInsertion / distal attachmentArticulates with adjacent foot bonesFunctionContributes to foot support and motion.Related clinical landmarks 0No overlay in this edition. Browse the clinical explorer for neighbouring landmarks.CATALOGUE ID cuboid",
+      "links": [],
+      "results": [
+        {
+          "id": "cuboid",
+          "name": "Cuboid",
+          "selected": "true"
+        }
+      ],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "10-focus-after-isolation",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "title": "Abductor hallucis",
+      "detail": "Muscles / RightAbductor hallucisFootIntrinsic foot muscle shown using the source anatomy mesh.source meshZ-Anatomy / BodyParts3DTechnical review only; independent anatomical validation pending. Focus F Isolate IOrigin / proximal attachmentIntrinsic foot origin; see source anatomyInsertion / distal attachmentDigital tendons and phalangesFunctionContributes to coordinated toe motion and foot support.Related clinical landmarks 0No overlay in this edition. Browse the clinical explorer for neighbouring landmarks.CATALOGUE ID abductor_hallucis",
+      "links": [],
+      "results": [
+        {
+          "id": "abductor_hallucis",
+          "name": "Abductor hallucis",
+          "selected": "true"
+        }
+      ],
+      "visibleCount": "1 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "narrow-start",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "A closer look.",
+      "detail": "STRUCTURE INSPECTORA closer look.Select a structure on the model or in the anatomy tree to explore its attachments and function.Explore the tibia ",
+      "links": [],
+      "results": [
+        {
+          "id": "abductor_hallucis",
+          "name": "Abductor hallucis",
+          "selected": "false"
+        }
+      ],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace"
+    },
+    {
+      "name": "11-narrow-selection",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Abductor hallucis",
+      "detail": "Muscles / RightAbductor hallucisFootIntrinsic foot muscle shown using the source anatomy mesh.source meshZ-Anatomy / BodyParts3DTechnical review only; independent anatomical validation pending. Focus F Isolate IOrigin / proximal attachmentIntrinsic foot origin; see source anatomyInsertion / distal attachmentDigital tendons and phalangesFunctionContributes to coordinated toe motion and foot support.Related clinical landmarks 0No overlay in this edition. Browse the clinical explorer for neighbouring landmarks.CATALOGUE ID abductor_hallucis",
+      "links": [],
+      "results": [
+        {
+          "id": "abductor_hallucis",
+          "name": "Abductor hallucis",
+          "selected": "true"
+        }
+      ],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace show-left"
+    },
+    {
+      "name": "12-narrow-details",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Abductor hallucis",
+      "detail": "Muscles / RightAbductor hallucisFootIntrinsic foot muscle shown using the source anatomy mesh.source meshZ-Anatomy / BodyParts3DTechnical review only; independent anatomical validation pending. Focus F Isolate IOrigin / proximal attachmentIntrinsic foot origin; see source anatomyInsertion / distal attachmentDigital tendons and phalangesFunctionContributes to coordinated toe motion and foot support.Related clinical landmarks 0No overlay in this edition. Browse the clinical explorer for neighbouring landmarks.CATALOGUE ID abductor_hallucis",
+      "links": [],
+      "results": [
+        {
+          "id": "abductor_hallucis",
+          "name": "Abductor hallucis",
+          "selected": "true"
+        }
+      ],
+      "visibleCount": "69 / 94 visible",
+      "overlayClearVisible": false,
+      "workspaceClass": "workspace show-right"
+    }
+  ],
+  "errors": []
+}

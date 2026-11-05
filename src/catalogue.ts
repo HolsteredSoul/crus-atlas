@@ -9,6 +9,7 @@ export interface Part {
   laterality: 'right'; group: string; parentGroup: string;
   provenance?:Provenance; colourTissue?:PartType; defaultHidden?:boolean;
   attachments?: {origin: string; insertion: string}; action: string; description: string; wikiUrl?: string;
+  teachingReferences?: {title:string;url:string}[]; coverage?:string;
 }
 export const compartmentNames: Record<Compartment,string> = {anterior:'Anterior',lateral:'Lateral',superficial_posterior:'Superficial posterior',deep_posterior:'Deep posterior',knee:'Knee',ankle:'Ankle',foot:'Foot',neurovascular:'Neurovascular',none:'Supporting structures'};
 export const typeNames: Record<PartType,string> = {bone:'Bones',cartilage:'Cartilage',joint:'Joints',muscle:'Muscles',tendon:'Tendons',ligament:'Ligaments',fascia:'Fascia & compartments',nerve:'Nerves',vessel:'Vessels',bursa:'Bursae',retinaculum:'Retinacula',skin:'Skin',sheath:'Tendon sheaths'};
@@ -69,12 +70,55 @@ for(let toe=1;toe<=5;toe++)for(const segment of ['proximal','middle','distal']){
  if(toe===1&&segment==='middle')continue;
  catalogue.push(p(`toe_${toe}_${segment}`,`${segment[0].toUpperCase()+segment.slice(1)} phalanx · toe ${toe}`,'bone','foot','Not applicable — bone','Toe joints and flexor/extensor attachments','Contributes to toe motion and load transfer.','Source-derived phalanx; toe 1 is the hallux.'));
 }
-for(const [id,name] of [['extensor_digitorum_brevis','Extensor digitorum brevis'],['extensor_hallucis_brevis','Extensor hallucis brevis'],['abductor_hallucis','Abductor hallucis'],['flexor_digitorum_brevis','Flexor digitorum brevis'],['foot_interossei','Dorsal interossei of foot'],['foot_lumbricals','Lumbricals of foot']]){
- catalogue.push(p(id,name,'muscle','foot','Intrinsic foot origin; see source anatomy','Digital tendons and phalanges','Contributes to coordinated toe motion and foot support.','Intrinsic foot muscle shown using the source anatomy mesh.'));
-}
+catalogue.push(
+ {
+  ...p('extensor_digitorum_brevis','Extensor digitorum brevis','muscle','foot',
+   'Upper outer surface of the calcaneus (heel bone). This is the main bony attachment.',
+   'Joins the extensor expansions of toes 2–4: tendon structures on the upper side of those toes, shared with the long toe extensor.',
+   'Helps straighten toes 2–4. Compare it with the separately listed extensor hallucis brevis, which straightens the great toe.',
+   'A short toe-extensor muscle on the upper side of the foot. Its main bony origin is on the upper outer heel bone. In this atlas, the short extensor going to the great toe is listed separately as extensor hallucis brevis.'),
+  coverage:'Extensor hallucis brevis and the long toe-extensor tendon are separate selections. Fine extensor expansions are not separately selectable, and complete extensor-hood anatomy has not been established in these source surfaces.',
+  teachingReferences:[
+   {title:'Texas Tech · Foot anatomy: separate EDB and EHB entries',url:'https://anatomy.ttuhscep.edu/musculoskeletal_system/leg_tables.html'},
+   {title:'UAMS · Lower-limb muscles and the EDB/EHB naming convention',url:'https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/'}
+  ]
+ },
+ p('extensor_hallucis_brevis','Extensor hallucis brevis','muscle','foot','Intrinsic foot origin; see source anatomy','Digital tendons and phalanges','Contributes to coordinated toe motion and foot support.','Intrinsic foot muscle shown using the source anatomy mesh.'),
+ {
+  ...p('abductor_hallucis','Abductor hallucis','muscle','foot',
+   'Inner part of the heel bone’s tuberosity, with attachments to the flexor retinaculum and plantar aponeurosis.',
+   'Inner side of the base of the great toe’s proximal phalanx, through the medial sesamoid complex. The proximal phalanx is the first of the great toe’s two bones.',
+   'Moves the great toe away from the second toe and helps bend it at its base joint. These movements are called abduction and metatarsophalangeal flexion. It also helps support the inner longitudinal arch.',
+   'This muscle runs along the inner, or medial, edge of the sole, from the heel toward the great toe. “Hallux” means great toe. Follow this side of the foot to connect the muscle’s name with its location.'),
+  coverage:'The flexor retinaculum is named as a typical attachment but has no separate mesh in this atlas. The muscle’s source surfaces do not independently validate precise attachment boundaries.',
+  teachingReferences:[
+   {title:'UAMS · Abductor hallucis location and action',url:'https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/'},
+   {title:'Loyola LUMEN · Abductor hallucis attachments and function',url:'https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/abhf.htm'},
+   {title:'NCBI Bookshelf · Foot muscles',url:'https://www.ncbi.nlm.nih.gov/books/NBK539705/'}
+  ]
+ },
+ p('flexor_digitorum_brevis','Flexor digitorum brevis','muscle','foot','Intrinsic foot origin; see source anatomy','Digital tendons and phalanges','Contributes to coordinated toe motion and foot support.','Intrinsic foot muscle shown using the source anatomy mesh.'),
+ p('foot_interossei','Dorsal interossei of foot','muscle','foot','Intrinsic foot origin; see source anatomy','Digital tendons and phalanges','Contributes to coordinated toe motion and foot support.','Intrinsic foot muscle shown using the source anatomy mesh.'),
+ {
+  ...p('foot_lumbricals','Lumbricals of foot · partial source','muscle','foot',
+   'Typical anatomy: tendons of flexor digitorum longus in the sole.',
+   'Typical anatomy: medial sides of the extensor expansions of toes 2–5, the tendon sheets on top of the toes. Fine attachments of this source course remain unverified.',
+   'As an anatomical group, lumbricals bend toes 2–5 at their base (metatarsophalangeal) joints and help straighten the interphalangeal joints within the toes.',
+   'This partial source entry shows one narrow course on the inner side of the second metatarsal/toe region. Typical anatomy has four lumbricals linking the long toe-flexor tendons with the toe extensor expansions.'),
+  coverage:'The source object “Lumbrical muscles of foot.r” contains one connected component and does not demonstrate the full four-lumbrical arrangement. Individual muscle identity and fine digital attachments remain unverified; one connected component does not identify a particular lumbrical.',
+  wikiUrl:'https://www.jstage.jst.go.jp/article/ofaj1936/69/2-3/69_77/_article/-char/en',
+  teachingReferences:[
+   {title:'Oukouchi et al. · Lumbrical and interosseous insertions in 25 feet',url:'https://www.jstage.jst.go.jp/article/ofaj1936/69/2-3/69_77/_article/-char/en'},
+   {title:'UAMS · Lumbrical attachments and toe-joint actions',url:'https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/'},
+   {title:'Chandrupatla et al. · Normal four-lumbrical arrangement in anatomical background',url:'https://pmc.ncbi.nlm.nih.gov/articles/PMC10231165/'}
+  ]
+ }
+);
 for(const entry of supplements){
  const item=p(entry.id,entry.displayName,entry.type as PartType,entry.compartment as Compartment,entry.origin,entry.insertion,entry.action,entry.description);
  if('colourTissue' in entry)item.colourTissue=entry.colourTissue as PartType;
+ if('teachingReferences' in entry)item.teachingReferences=entry.teachingReferences as Part['teachingReferences'];
+ if('coverage' in entry)item.coverage=entry.coverage as string;
  if('references' in entry)item.provenance={kind:'source_mesh',source:'Z-Anatomy / BodyParts3D',references:[...(entry.references as string[]),'https://github.com/Z-Anatomy/Models-of-human-anatomy'],review:'Source geometry; technical and reference review only, not independent anatomical validation.'};
  if('provenance' in entry){item.provenance=entry.provenance as Provenance;item.wikiUrl=item.provenance.references[0];}
  catalogue.push(item);

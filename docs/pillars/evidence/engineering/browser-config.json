@@ -1,0 +1,11 @@
+{
+  "browser": {
+    "browserName": "chromium",
+    "launchOptions": {
+      "executablePath": "C:/Users/pierr/AppData/Local/ms-playwright/chromium-1243/chrome-win64/chrome.exe",
+      "headless": true
+    },
+    "contextOptions": { "viewport": { "width": 1440, "height": 1000 }, "deviceScaleFactor": 1 }
+  },
+  "outputDir": "C:/DEV/Leg/docs/pillars/evidence/engineering/browser"
+}

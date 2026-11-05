@@ -1,0 +1,1904 @@
+{
+  "Quadratus plantae muscle.r": {
+    "calcaneus": {
+      "intersectingTrianglePairs": 111,
+      "minVertexToSurfaceMm": 0.005758024752140045,
+      "candidateVertex": 520,
+      "candidatePointApp": [
+        7.996543884277344,
+        25.12270164489746,
+        -19.364070892333984
+      ],
+      "targetPointApp": [
+        7.999836444854736,
+        25.122331619262695,
+        -19.35936164855957
+      ],
+      "targetLoopTriangle": 554,
+      "verticesWithinHalfMm": 39,
+      "verticesWithinOneMm": 62,
+      "intersectionCandidateBoundsApp": {
+        "min": [
+          -10.476448059082031,
+          17.65450096130371,
+          -26.627904891967773
+        ],
+        "max": [
+          8.947491645812988,
+          26.603282928466797,
+          -11.967119216918945
+        ]
+      },
+      "candidateTriangleIndices": [
+        40,
+        42,
+        43,
+        48,
+        49,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        80,
+        83,
+        147,
+        148,
+        150,
+        151,
+        152,
+        153,
+        458,
+        459,
+        460,
+        584,
+        585,
+        586,
+        590,
+        597,
+        676,
+        677,
+        678,
+        679,
+        680,
+        681,
+        682,
+        683,
+        684,
+        685,
+        774,
+        775,
+        776,
+        777,
+        778,
+        779,
+        781,
+        782,
+        785,
+        866,
+        868,
+        871,
+        938,
+        942,
+        943,
+        944,
+        945,
+        995,
+        997,
+        998,
+        1000,
+        1001,
+        1002,
+        1005
+      ]
+    },
+    "talus": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 20.29720687866211,
+      "candidateVertex": 582,
+      "candidatePointApp": [
+        -2.241403102874756,
+        34.02764892578125,
+        17.06804847717285
+      ],
+      "targetPointApp": [
+        2.929680824279785,
+        53.214664459228516,
+        12.933446884155273
+      ],
+      "targetLoopTriangle": 498,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "navicular": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 17.377477645874023,
+      "candidateVertex": 579,
+      "candidatePointApp": [
+        -3.256805419921875,
+        34.38300704956055,
+        21.113351821899414
+      ],
+      "targetPointApp": [
+        0.017985425889492035,
+        51.42877197265625,
+        21.94664764404297
+      ],
+      "targetLoopTriangle": 162,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "cuboid": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 2.6837432384490967,
+      "candidateVertex": 231,
+      "candidatePointApp": [
+        -15.687100410461426,
+        26.919584274291992,
+        20.991043090820312
+      ],
+      "targetPointApp": [
+        -16.550582885742188,
+        29.46060562133789,
+        20.981765747070312
+      ],
+      "targetLoopTriangle": 240,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "medial_cuneiform": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 17.59528160095215,
+      "candidateVertex": 551,
+      "candidatePointApp": [
+        -6.7224507331848145,
+        31.439308166503906,
+        31.855857849121094
+      ],
+      "targetPointApp": [
+        3.0629727840423584,
+        42.072322845458984,
+        41.89470291137695
+      ],
+      "targetLoopTriangle": 31,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "intermediate_cuneiform": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 19.277816772460938,
+      "candidateVertex": 496,
+      "candidatePointApp": [
+        -12.944594383239746,
+        29.308292388916016,
+        39.960323333740234
+      ],
+      "targetPointApp": [
+        -10.085783958435059,
+        46.903594970703125,
+        47.299720764160156
+      ],
+      "targetLoopTriangle": 43,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "lateral_cuneiform": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 10.907271385192871,
+      "candidateVertex": 457,
+      "candidatePointApp": [
+        -12.08163070678711,
+        29.675151824951172,
+        38.252288818359375
+      ],
+      "targetPointApp": [
+        -13.503045082092285,
+        40.39772415161133,
+        39.65748977661133
+      ],
+      "targetLoopTriangle": 635,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "sesamoids": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 55.21315383911133,
+      "candidateVertex": 121,
+      "candidatePointApp": [
+        -26.482276916503906,
+        20.266834259033203,
+        49.99031448364258
+      ],
+      "targetPointApp": [
+        -3.922991991043091,
+        14.90341567993164,
+        100.0982437133789
+      ],
+      "targetLoopTriangle": 242,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "metatarsal_1": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 21.279762268066406,
+      "candidateVertex": 496,
+      "candidatePointApp": [
+        -12.944594383239746,
+        29.308292388916016,
+        39.960323333740234
+      ],
+      "targetPointApp": [
+        -3.7577080726623535,
+        39.35589599609375,
+        56.31498718261719
+      ],
+      "targetLoopTriangle": 1007,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "metatarsal_2": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 18.860488891601562,
+      "candidateVertex": 496,
+      "candidatePointApp": [
+        -12.944594383239746,
+        29.308292388916016,
+        39.960323333740234
+      ],
+      "targetPointApp": [
+        -11.446520805358887,
+        44.881690979003906,
+        50.4932746887207
+      ],
+      "targetLoopTriangle": 62,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "metatarsal_3": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 13.396342277526855,
+      "candidateVertex": 364,
+      "candidatePointApp": [
+        -19.532793045043945,
+        26.04587173461914,
+        45.29659652709961
+      ],
+      "targetPointApp": [
+        -18.680631637573242,
+        38.2018928527832,
+        50.861392974853516
+      ],
+      "targetLoopTriangle": 281,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "metatarsal_4": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 8.14680004119873,
+      "candidateVertex": 267,
+      "candidatePointApp": [
+        -21.49979019165039,
+        25.734424591064453,
+        43.59750747680664
+      ],
+      "targetPointApp": [
+        -23.636266708374023,
+        33.44652557373047,
+        45.12371826171875
+      ],
+      "targetLoopTriangle": 398,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "metatarsal_5": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 4.017656326293945,
+      "candidateVertex": 131,
+      "candidatePointApp": [
+        -24.910449981689453,
+        25.22711944580078,
+        37.086002349853516
+      ],
+      "targetPointApp": [
+        -27.096712112426758,
+        28.556766510009766,
+        37.61066436767578
+      ],
+      "targetLoopTriangle": 655,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_1_proximal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 69.78160095214844,
+      "candidateVertex": 121,
+      "candidatePointApp": [
+        -26.482276916503906,
+        20.266834259033203,
+        49.99031448364258
+      ],
+      "targetPointApp": [
+        -2.1221566200256348,
+        14.33521842956543,
+        115.11228942871094
+      ],
+      "targetLoopTriangle": 57,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_1_distal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 95.04937744140625,
+      "candidateVertex": 121,
+      "candidatePointApp": [
+        -26.482276916503906,
+        20.266834259033203,
+        49.99031448364258
+      ],
+      "targetPointApp": [
+        -10.002241134643555,
+        13.378501892089844,
+        143.3463134765625
+      ],
+      "targetLoopTriangle": 135,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_2_proximal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 67.7862548828125,
+      "candidateVertex": 121,
+      "candidatePointApp": [
+        -26.482276916503906,
+        20.266834259033203,
+        49.99031448364258
+      ],
+      "targetPointApp": [
+        -23.22160530090332,
+        22.39594268798828,
+        117.66461181640625
+      ],
+      "targetLoopTriangle": 130,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_2_middle": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 94.37799072265625,
+      "candidateVertex": 121,
+      "candidatePointApp": [
+        -26.482276916503906,
+        20.266834259033203,
+        49.99031448364258
+      ],
+      "targetPointApp": [
+        -27.22107696533203,
+        13.668282508850098,
+        144.1344451904297
+      ],
+      "targetLoopTriangle": 85,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_2_distal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 109.21244049072266,
+      "candidateVertex": 121,
+      "candidatePointApp": [
+        -26.482276916503906,
+        20.266834259033203,
+        49.99031448364258
+      ],
+      "targetPointApp": [
+        -27.269847869873047,
+        11.323854446411133,
+        158.8331298828125
+      ],
+      "targetLoopTriangle": 215,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_3_proximal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 62.12987518310547,
+      "candidateVertex": 121,
+      "candidatePointApp": [
+        -26.482276916503906,
+        20.266834259033203,
+        49.99031448364258
+      ],
+      "targetPointApp": [
+        -35.722206115722656,
+        17.13663101196289,
+        111.34947967529297
+      ],
+      "targetLoopTriangle": 68,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_3_middle": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 90.1250991821289,
+      "candidateVertex": 121,
+      "candidatePointApp": [
+        -26.482276916503906,
+        20.266834259033203,
+        49.99031448364258
+      ],
+      "targetPointApp": [
+        -41.19063949584961,
+        13.394247055053711,
+        138.64111328125
+      ],
+      "targetLoopTriangle": 150,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_3_distal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 105.40293884277344,
+      "candidateVertex": 121,
+      "candidatePointApp": [
+        -26.482276916503906,
+        20.266834259033203,
+        49.99031448364258
+      ],
+      "targetPointApp": [
+        -44.4922981262207,
+        11.486682891845703,
+        153.4713592529297
+      ],
+      "targetLoopTriangle": 64,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_4_proximal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 58.059600830078125,
+      "candidateVertex": 121,
+      "candidatePointApp": [
+        -26.482276916503906,
+        20.266834259033203,
+        49.99031448364258
+      ],
+      "targetPointApp": [
+        -39.58969497680664,
+        18.98150634765625,
+        106.53640747070312
+      ],
+      "targetLoopTriangle": 416,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_4_middle": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 82.16700744628906,
+      "candidateVertex": 121,
+      "candidatePointApp": [
+        -26.482276916503906,
+        20.266834259033203,
+        49.99031448364258
+      ],
+      "targetPointApp": [
+        -51.59457015991211,
+        13.084325790405273,
+        127.8953857421875
+      ],
+      "targetLoopTriangle": 250,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_4_distal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 94.26315307617188,
+      "candidateVertex": 121,
+      "candidatePointApp": [
+        -26.482276916503906,
+        20.266834259033203,
+        49.99031448364258
+      ],
+      "targetPointApp": [
+        -55.39167022705078,
+        11.573834419250488,
+        139.28880310058594
+      ],
+      "targetLoopTriangle": 219,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_5_proximal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 50.68103790283203,
+      "candidateVertex": 121,
+      "candidatePointApp": [
+        -26.482276916503906,
+        20.266834259033203,
+        49.99031448364258
+      ],
+      "targetPointApp": [
+        -51.72555160522461,
+        14.526474952697754,
+        93.56086730957031
+      ],
+      "targetLoopTriangle": 400,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_5_middle": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 75.60442352294922,
+      "candidateVertex": 121,
+      "candidatePointApp": [
+        -26.482276916503906,
+        20.266834259033203,
+        49.99031448364258
+      ],
+      "targetPointApp": [
+        -62.8355598449707,
+        11.529266357421875,
+        115.7027359008789
+      ],
+      "targetLoopTriangle": 79,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_5_distal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 81.9434585571289,
+      "candidateVertex": 121,
+      "candidatePointApp": [
+        -26.482276916503906,
+        20.266834259033203,
+        49.99031448364258
+      ],
+      "targetPointApp": [
+        -65.9308853149414,
+        10.778789520263672,
+        121.1838150024414
+      ],
+      "targetLoopTriangle": 182,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "fdl_tendon": {
+      "intersectingTrianglePairs": 192,
+      "minVertexToSurfaceMm": 0.000993811059743166,
+      "candidateVertex": 324,
+      "candidatePointApp": [
+        -21.3468074798584,
+        24.91011619567871,
+        47.06413269042969
+      ],
+      "targetPointApp": [
+        -21.346172332763672,
+        24.909427642822266,
+        47.0644645690918
+      ],
+      "targetLoopTriangle": 3426,
+      "verticesWithinHalfMm": 80,
+      "verticesWithinOneMm": 87,
+      "intersectionCandidateBoundsApp": {
+        "min": [
+          -26.482276916503906,
+          19.797929763793945,
+          13.818928718566895
+        ],
+        "max": [
+          2.0585877895355225,
+          33.78145217895508,
+          49.99031448364258
+        ]
+      },
+      "candidateTriangleIndices": [
+        288,
+        289,
+        290,
+        292,
+        295,
+        296,
+        381,
+        382,
+        384,
+        389,
+        461,
+        465,
+        466,
+        468,
+        469,
+        470,
+        471,
+        472,
+        473,
+        476,
+        479,
+        481,
+        488,
+        493,
+        595,
+        600,
+        603,
+        609,
+        611,
+        612,
+        614,
+        700,
+        790,
+        793,
+        795,
+        796,
+        797,
+        798,
+        875,
+        876,
+        877,
+        878,
+        879,
+        880,
+        881,
+        882,
+        928,
+        947,
+        949,
+        953,
+        954,
+        956,
+        1010,
+        1013,
+        1014,
+        1015,
+        1016,
+        1024,
+        1063,
+        1064,
+        1065,
+        1066,
+        1067,
+        1068,
+        1071,
+        1072,
+        1074,
+        1075,
+        1078,
+        1079,
+        1120,
+        1121,
+        1128,
+        1133,
+        1135,
+        1161,
+        1162,
+        1163,
+        1167,
+        1169,
+        1171
+      ]
+    },
+    "fhl_tendon": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 7.268041133880615,
+      "candidateVertex": 583,
+      "candidatePointApp": [
+        -1.2333842515945435,
+        33.78145217895508,
+        17.95962142944336
+      ],
+      "targetPointApp": [
+        3.9552175998687744,
+        38.6942138671875,
+        19.289134979248047
+      ],
+      "targetLoopTriangle": 1053,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "foot_interossei": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 19.40382957458496,
+      "candidateVertex": 172,
+      "candidatePointApp": [
+        -24.954877853393555,
+        22.857105255126953,
+        48.616458892822266
+      ],
+      "targetPointApp": [
+        -39.452003479003906,
+        35.22444152832031,
+        52.275821685791016
+      ],
+      "targetLoopTriangle": 1880,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "foot_lumbricals": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 6.050567626953125,
+      "candidateVertex": 574,
+      "candidatePointApp": [
+        -5.589015960693359,
+        31.890106201171875,
+        30.097888946533203
+      ],
+      "targetPointApp": [
+        -0.2269669771194458,
+        30.511640548706055,
+        32.53871536254883
+      ],
+      "targetLoopTriangle": 330,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "flexor_digitorum_brevis": {
+      "intersectingTrianglePairs": 151,
+      "minVertexToSurfaceMm": 0.007149736862629652,
+      "candidateVertex": 439,
+      "candidatePointApp": [
+        -3.5385046005249023,
+        24.813404083251953,
+        10.422325134277344
+      ],
+      "targetPointApp": [
+        -3.5402016639709473,
+        24.820270538330078,
+        10.421280860900879
+      ],
+      "targetLoopTriangle": 1710,
+      "verticesWithinHalfMm": 51,
+      "verticesWithinOneMm": 90,
+      "intersectionCandidateBoundsApp": {
+        "min": [
+          -10.001055717468262,
+          17.378578186035156,
+          -26.627904891967773
+        ],
+        "max": [
+          4.841863632202148,
+          30.461883544921875,
+          21.69875144958496
+        ]
+      },
+      "candidateTriangleIndices": [
+        34,
+        46,
+        49,
+        71,
+        76,
+        78,
+        83,
+        150,
+        151,
+        669,
+        675,
+        752,
+        757,
+        765,
+        767,
+        768,
+        769,
+        831,
+        833,
+        835,
+        836,
+        837,
+        839,
+        846,
+        847,
+        850,
+        851,
+        852,
+        858,
+        899,
+        900,
+        904,
+        905,
+        906,
+        912,
+        914,
+        920,
+        964,
+        966,
+        967,
+        969,
+        971,
+        1028,
+        1032,
+        1034,
+        1038,
+        1039,
+        1104,
+        1142,
+        1146,
+        1147,
+        1149
+      ]
+    },
+    "plantar_aponeurosis": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 4.35186767578125,
+      "candidateVertex": 24,
+      "candidatePointApp": [
+        -11.236735343933105,
+        17.643747329711914,
+        -16.76022720336914
+      ],
+      "targetPointApp": [
+        -12.74970531463623,
+        13.564566612243652,
+        -16.860023498535156
+      ],
+      "targetLoopTriangle": 168,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "abductor_hallucis": {
+      "intersectingTrianglePairs": 132,
+      "minVertexToSurfaceMm": 0.004217073321342468,
+      "candidateVertex": 521,
+      "candidatePointApp": [
+        8.900239944458008,
+        25.47635269165039,
+        -19.555377960205078
+      ],
+      "targetPointApp": [
+        8.89976978302002,
+        25.472597122192383,
+        -19.553518295288086
+      ],
+      "targetLoopTriangle": 166,
+      "verticesWithinHalfMm": 24,
+      "verticesWithinOneMm": 44,
+      "intersectionCandidateBoundsApp": {
+        "min": [
+          -1.0960253477096558,
+          20.412139892578125,
+          -20.93241310119629
+        ],
+        "max": [
+          8.947491645812988,
+          30.461883544921875,
+          14.16641616821289
+        ]
+      },
+      "candidateTriangleIndices": [
+        597,
+        677,
+        681,
+        682,
+        683,
+        684,
+        685,
+        768,
+        772,
+        779,
+        781,
+        782,
+        785,
+        786,
+        839,
+        851,
+        852,
+        858,
+        868,
+        869,
+        870,
+        871,
+        872,
+        912,
+        914,
+        940,
+        941,
+        942,
+        944,
+        945,
+        971,
+        972,
+        990,
+        991,
+        992,
+        997,
+        998,
+        999,
+        1001,
+        1002,
+        1003,
+        1005,
+        1038,
+        1039,
+        1048,
+        1052,
+        1055,
+        1057,
+        1103,
+        1104,
+        1110,
+        1113,
+        1114,
+        1117,
+        1118,
+        1146,
+        1147,
+        1149
+      ]
+    }
+  },
+  "Plantar interossei muscles.r": {
+    "calcaneus": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 37.837074279785156,
+      "candidateVertex": 407,
+      "candidatePointApp": [
+        -31.615018844604492,
+        27.98691749572754,
+        47.76034927368164
+      ],
+      "targetPointApp": [
+        -20.33255958557129,
+        33.01789474487305,
+        11.996684074401855
+      ],
+      "targetLoopTriangle": 259,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "talus": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 46.06560134887695,
+      "candidateVertex": 108,
+      "candidatePointApp": [
+        -18.441513061523438,
+        41.14858627319336,
+        63.74519348144531
+      ],
+      "targetPointApp": [
+        -1.974517822265625,
+        61.477325439453125,
+        25.8292293548584
+      ],
+      "targetLoopTriangle": 489,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "navicular": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 33.88120651245117,
+      "candidateVertex": 108,
+      "candidatePointApp": [
+        -18.441513061523438,
+        41.14858627319336,
+        63.74519348144531
+      ],
+      "targetPointApp": [
+        -1.5538114309310913,
+        53.909996032714844,
+        37.289794921875
+      ],
+      "targetLoopTriangle": 230,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "cuboid": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 9.343066215515137,
+      "candidateVertex": 407,
+      "candidatePointApp": [
+        -31.615018844604492,
+        27.98691749572754,
+        47.76034927368164
+      ],
+      "targetPointApp": [
+        -25.10561752319336,
+        32.66203308105469,
+        42.957862854003906
+      ],
+      "targetLoopTriangle": 248,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "medial_cuneiform": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 16.720413208007812,
+      "candidateVertex": 108,
+      "candidatePointApp": [
+        -18.441513061523438,
+        41.14858627319336,
+        63.74519348144531
+      ],
+      "targetPointApp": [
+        -5.9764909744262695,
+        52.2926025390625,
+        63.665496826171875
+      ],
+      "targetLoopTriangle": 349,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "intermediate_cuneiform": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 18.066848754882812,
+      "candidateVertex": 108,
+      "candidatePointApp": [
+        -18.441513061523438,
+        41.14858627319336,
+        63.74519348144531
+      ],
+      "targetPointApp": [
+        -10.093195915222168,
+        50.25564193725586,
+        50.56269836425781
+      ],
+      "targetLoopTriangle": 87,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "lateral_cuneiform": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 14.040362358093262,
+      "candidateVertex": 108,
+      "candidatePointApp": [
+        -18.441513061523438,
+        41.14858627319336,
+        63.74519348144531
+      ],
+      "targetPointApp": [
+        -14.103638648986816,
+        44.67518615722656,
+        50.865840911865234
+      ],
+      "targetLoopTriangle": 341,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "sesamoids": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 18.951852798461914,
+      "candidateVertex": 222,
+      "candidatePointApp": [
+        -21.48073959350586,
+        25.33561134338379,
+        102.58539581298828
+      ],
+      "targetPointApp": [
+        -4.532590866088867,
+        17.135225296020508,
+        104.75025177001953
+      ],
+      "targetLoopTriangle": 36,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "metatarsal_1": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 11.404274940490723,
+      "candidateVertex": 108,
+      "candidatePointApp": [
+        -18.441513061523438,
+        41.14858627319336,
+        63.74519348144531
+      ],
+      "targetPointApp": [
+        -7.050410270690918,
+        41.62136459350586,
+        64.02220153808594
+      ],
+      "targetLoopTriangle": 98,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "metatarsal_2": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 2.185129165649414,
+      "candidateVertex": 219,
+      "candidatePointApp": [
+        -22.80924415588379,
+        24.008346557617188,
+        107.5350570678711
+      ],
+      "targetPointApp": [
+        -21.070833206176758,
+        24.70119857788086,
+        108.6631851196289
+      ],
+      "targetLoopTriangle": 94,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "metatarsal_3": {
+      "intersectingTrianglePairs": 127,
+      "minVertexToSurfaceMm": 0.00472706463187933,
+      "candidateVertex": 27,
+      "candidatePointApp": [
+        -20.745546340942383,
+        41.59446716308594,
+        67.16343688964844
+      ],
+      "targetPointApp": [
+        -20.74121856689453,
+        41.593055725097656,
+        67.16471099853516
+      ],
+      "targetLoopTriangle": 647,
+      "verticesWithinHalfMm": 57,
+      "verticesWithinOneMm": 75,
+      "intersectionCandidateBoundsApp": {
+        "min": [
+          -29.370033264160156,
+          18.195552825927734,
+          64.61216735839844
+        ],
+        "max": [
+          -19.842185974121094,
+          41.86153030395508,
+          118.06856536865234
+        ]
+      },
+      "candidateTriangleIndices": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        9,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        23,
+        24,
+        28,
+        29,
+        30,
+        32,
+        33,
+        34,
+        35,
+        37,
+        38,
+        40,
+        45,
+        46,
+        51,
+        52,
+        57,
+        75,
+        76,
+        80,
+        85,
+        86,
+        91,
+        92,
+        93,
+        105,
+        115,
+        116,
+        117,
+        118,
+        120,
+        121,
+        124,
+        127,
+        128,
+        130,
+        133,
+        204,
+        205,
+        206,
+        293,
+        294,
+        339,
+        340,
+        341,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        354,
+        381,
+        388
+      ]
+    },
+    "metatarsal_4": {
+      "intersectingTrianglePairs": 106,
+      "minVertexToSurfaceMm": 0.0032735036220401525,
+      "candidateVertex": 490,
+      "candidatePointApp": [
+        -31.241819381713867,
+        36.15486145019531,
+        68.27385711669922
+      ],
+      "targetPointApp": [
+        -31.23868751525879,
+        36.154972076416016,
+        68.2748031616211
+      ],
+      "targetLoopTriangle": 700,
+      "verticesWithinHalfMm": 44,
+      "verticesWithinOneMm": 70,
+      "intersectionCandidateBoundsApp": {
+        "min": [
+          -35.202354431152344,
+          28.214195251464844,
+          58.120758056640625
+        ],
+        "max": [
+          -26.556238174438477,
+          38.897178649902344,
+          79.57049560546875
+        ]
+      },
+      "candidateTriangleIndices": [
+        601,
+        769,
+        770,
+        773,
+        779,
+        811,
+        812,
+        813,
+        814,
+        815,
+        817,
+        819,
+        820,
+        822,
+        823,
+        824,
+        826,
+        827,
+        828,
+        831,
+        832,
+        833,
+        836,
+        837,
+        839,
+        840,
+        841,
+        894,
+        895,
+        901,
+        908,
+        926,
+        927,
+        929,
+        931,
+        933,
+        934,
+        936,
+        937,
+        940,
+        941,
+        949,
+        952,
+        953,
+        958,
+        959,
+        960,
+        961,
+        962,
+        963,
+        1037,
+        1040,
+        1041,
+        1042,
+        1043,
+        1046
+      ]
+    },
+    "metatarsal_5": {
+      "intersectingTrianglePairs": 171,
+      "minVertexToSurfaceMm": 0.0013493963051587343,
+      "candidateVertex": 336,
+      "candidatePointApp": [
+        -38.88406753540039,
+        29.025981903076172,
+        60.566654205322266
+      ],
+      "targetPointApp": [
+        -38.883277893066406,
+        29.026914596557617,
+        60.56722640991211
+      ],
+      "targetLoopTriangle": 854,
+      "verticesWithinHalfMm": 51,
+      "verticesWithinOneMm": 66,
+      "intersectionCandidateBoundsApp": {
+        "min": [
+          -46.3903694152832,
+          20.2307071685791,
+          47.619422912597656
+        ],
+        "max": [
+          -31.525901794433594,
+          30.27092933654785,
+          85.14273834228516
+        ]
+      },
+      "candidateTriangleIndices": [
+        542,
+        543,
+        544,
+        545,
+        549,
+        550,
+        552,
+        553,
+        570,
+        571,
+        573,
+        575,
+        576,
+        577,
+        580,
+        581,
+        582,
+        583,
+        585,
+        586,
+        588,
+        589,
+        592,
+        593,
+        597,
+        598,
+        599,
+        620,
+        624,
+        625,
+        628,
+        629,
+        630,
+        631,
+        632,
+        633,
+        634,
+        637,
+        638,
+        639,
+        640,
+        643,
+        644,
+        645,
+        646,
+        669,
+        688,
+        689,
+        691,
+        692,
+        693,
+        695,
+        697,
+        698,
+        699,
+        702,
+        703,
+        705,
+        706,
+        708,
+        709,
+        751,
+        753,
+        755,
+        757,
+        759,
+        760,
+        763,
+        764,
+        765,
+        767,
+        768,
+        772,
+        780,
+        781,
+        785,
+        787,
+        788,
+        789,
+        790,
+        791,
+        793,
+        795,
+        796,
+        799,
+        802,
+        807,
+        946,
+        1233,
+        1234,
+        1238
+      ]
+    },
+    "toe_1_proximal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 18.85843849182129,
+      "candidateVertex": 218,
+      "candidatePointApp": [
+        -24.32196617126465,
+        21.223142623901367,
+        112.8271255493164
+      ],
+      "targetPointApp": [
+        -6.3101277351379395,
+        20.83090591430664,
+        118.40032196044922
+      ],
+      "targetLoopTriangle": 114,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_1_distal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 31.073888778686523,
+      "candidateVertex": 180,
+      "candidatePointApp": [
+        -27.821563720703125,
+        19.658931732177734,
+        118.27722930908203
+      ],
+      "targetPointApp": [
+        -11.403464317321777,
+        14.360326766967773,
+        144.12210083007812
+      ],
+      "targetLoopTriangle": 191,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_2_proximal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 3.4619081020355225,
+      "candidateVertex": 202,
+      "candidatePointApp": [
+        -25.797815322875977,
+        21.27886199951172,
+        115.17616271972656
+      ],
+      "targetPointApp": [
+        -23.4771785736084,
+        21.54851531982422,
+        117.73091125488281
+      ],
+      "targetLoopTriangle": 132,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_2_middle": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 25.7042293548584,
+      "candidateVertex": 113,
+      "candidatePointApp": [
+        -31.88686752319336,
+        18.374940872192383,
+        119.29928588867188
+      ],
+      "targetPointApp": [
+        -27.22107696533203,
+        13.668282508850098,
+        144.1344451904297
+      ],
+      "targetLoopTriangle": 78,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_2_distal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 40.278419494628906,
+      "candidateVertex": 72,
+      "candidatePointApp": [
+        -33.00929260253906,
+        18.415983200073242,
+        119.40630340576172
+      ],
+      "targetPointApp": [
+        -30.85603904724121,
+        13.000728607177734,
+        159.2609100341797
+      ],
+      "targetLoopTriangle": 210,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_3_proximal": {
+      "intersectingTrianglePairs": 43,
+      "minVertexToSurfaceMm": 0.039530687034130096,
+      "candidateVertex": 162,
+      "candidatePointApp": [
+        -28.22753143310547,
+        19.796052932739258,
+        115.96123504638672
+      ],
+      "targetPointApp": [
+        -28.226905822753906,
+        19.78860855102539,
+        116.00005340576172
+      ],
+      "targetLoopTriangle": 393,
+      "verticesWithinHalfMm": 8,
+      "verticesWithinOneMm": 13,
+      "intersectionCandidateBoundsApp": {
+        "min": [
+          -31.504444122314453,
+          17.716861724853516,
+          111.74237060546875
+        ],
+        "max": [
+          -24.547889709472656,
+          20.98033332824707,
+          118.89530181884766
+        ]
+      },
+      "candidateTriangleIndices": [
+        286,
+        287,
+        290,
+        294,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        339,
+        340,
+        341,
+        342,
+        343
+      ]
+    },
+    "toe_3_middle": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 21.323490142822266,
+      "candidateVertex": 68,
+      "candidatePointApp": [
+        -33.603668212890625,
+        17.911155700683594,
+        119.2316665649414
+      ],
+      "targetPointApp": [
+        -41.19063949584961,
+        13.394247055053711,
+        138.64111328125
+      ],
+      "targetLoopTriangle": 150,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_3_distal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 36.40778350830078,
+      "candidateVertex": 68,
+      "candidatePointApp": [
+        -33.603668212890625,
+        17.911155700683594,
+        119.2316665649414
+      ],
+      "targetPointApp": [
+        -43.87664031982422,
+        11.922414779663086,
+        153.642822265625
+      ],
+      "targetLoopTriangle": 118,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_4_proximal": {
+      "intersectingTrianglePairs": 58,
+      "minVertexToSurfaceMm": 0.0038369351532310247,
+      "candidateVertex": 520,
+      "candidatePointApp": [
+        -39.73825454711914,
+        20.991853713989258,
+        107.73029327392578
+      ],
+      "targetPointApp": [
+        -39.74142837524414,
+        20.98970603942871,
+        107.73048400878906
+      ],
+      "targetLoopTriangle": 430,
+      "verticesWithinHalfMm": 14,
+      "verticesWithinOneMm": 24,
+      "intersectionCandidateBoundsApp": {
+        "min": [
+          -42.62548828125,
+          17.92818832397461,
+          102.811279296875
+        ],
+        "max": [
+          -37.764183044433594,
+          21.87350845336914,
+          111.62931060791016
+        ]
+      },
+      "candidateTriangleIndices": [
+        852,
+        964,
+        965,
+        966,
+        967,
+        968,
+        971,
+        973,
+        974,
+        978,
+        979,
+        980,
+        981,
+        1050,
+        1051,
+        1055,
+        1056,
+        1062,
+        1063,
+        1064,
+        1066,
+        1068,
+        1070,
+        1075,
+        1076,
+        1127
+      ]
+    },
+    "toe_4_middle": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 19.05301284790039,
+      "candidateVertex": 68,
+      "candidatePointApp": [
+        -33.603668212890625,
+        17.911155700683594,
+        119.2316665649414
+      ],
+      "targetPointApp": [
+        -49.37708282470703,
+        14.24757194519043,
+        129.27133178710938
+      ],
+      "targetLoopTriangle": 376,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_4_distal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 30.054563522338867,
+      "candidateVertex": 68,
+      "candidatePointApp": [
+        -33.603668212890625,
+        17.911155700683594,
+        119.2316665649414
+      ],
+      "targetPointApp": [
+        -54.08155822753906,
+        12.168845176696777,
+        140.4674530029297
+      ],
+      "targetLoopTriangle": 229,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_5_proximal": {
+      "intersectingTrianglePairs": 46,
+      "minVertexToSurfaceMm": 0.022881127893924713,
+      "candidateVertex": 243,
+      "candidatePointApp": [
+        -56.16950988769531,
+        17.37342643737793,
+        99.52532958984375
+      ],
+      "targetPointApp": [
+        -56.157169342041016,
+        17.386249542236328,
+        99.53971099853516
+      ],
+      "targetLoopTriangle": 424,
+      "verticesWithinHalfMm": 21,
+      "verticesWithinOneMm": 42,
+      "intersectionCandidateBoundsApp": {
+        "min": [
+          -56.16707992553711,
+          15.565784454345703,
+          91.85205841064453
+        ],
+        "max": [
+          -46.766563415527344,
+          18.7108211517334,
+          99.44049072265625
+        ]
+      },
+      "candidateTriangleIndices": [
+        482,
+        485,
+        488,
+        489,
+        491,
+        493,
+        498,
+        499,
+        502,
+        503,
+        504,
+        505,
+        510,
+        512,
+        517,
+        521,
+        522,
+        530,
+        536,
+        537,
+        539,
+        774,
+        775
+      ]
+    },
+    "toe_5_middle": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 15.481955528259277,
+      "candidateVertex": 223,
+      "candidatePointApp": [
+        -61.426578521728516,
+        18.163625717163086,
+        101.43001556396484
+      ],
+      "targetPointApp": [
+        -64.41448211669922,
+        12.136086463928223,
+        115.37390899658203
+      ],
+      "targetLoopTriangle": 75,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "toe_5_distal": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 21.373477935791016,
+      "candidateVertex": 223,
+      "candidatePointApp": [
+        -61.426578521728516,
+        18.163625717163086,
+        101.43001556396484
+      ],
+      "targetPointApp": [
+        -67.02384948730469,
+        11.060009002685547,
+        120.79582977294922
+      ],
+      "targetLoopTriangle": 126,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "fdl_tendon": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 2.3810672760009766,
+      "candidateVertex": 69,
+      "candidatePointApp": [
+        -33.633201599121094,
+        17.522056579589844,
+        118.96441650390625
+      ],
+      "targetPointApp": [
+        -33.988243103027344,
+        15.2131929397583,
+        119.42547607421875
+      ],
+      "targetLoopTriangle": 1717,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "fhl_tendon": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 24.6046142578125,
+      "candidateVertex": 110,
+      "candidatePointApp": [
+        -18.608226776123047,
+        40.62894058227539,
+        63.60223388671875
+      ],
+      "targetPointApp": [
+        2.942708969116211,
+        29.777774810791016,
+        58.78596878051758
+      ],
+      "targetLoopTriangle": 1281,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "foot_interossei": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 0.33524763584136963,
+      "candidateVertex": 291,
+      "candidatePointApp": [
+        -48.6757698059082,
+        18.538436889648438,
+        94.9758529663086
+      ],
+      "targetPointApp": [
+        -48.76554489135742,
+        18.832889556884766,
+        95.10862731933594
+      ],
+      "targetLoopTriangle": 614,
+      "verticesWithinHalfMm": 1,
+      "verticesWithinOneMm": 6
+    },
+    "foot_lumbricals": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 13.50053882598877,
+      "candidateVertex": 204,
+      "candidatePointApp": [
+        -25.16355323791504,
+        21.137348175048828,
+        114.70796203613281
+      ],
+      "targetPointApp": [
+        -13.215557098388672,
+        18.52450180053711,
+        120.42486572265625
+      ],
+      "targetLoopTriangle": 40,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "flexor_digitorum_brevis": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 6.389000415802002,
+      "candidateVertex": 69,
+      "candidatePointApp": [
+        -33.633201599121094,
+        17.522056579589844,
+        118.96441650390625
+      ],
+      "targetPointApp": [
+        -34.044700622558594,
+        11.250591278076172,
+        120.1127700805664
+      ],
+      "targetLoopTriangle": 2342,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "plantar_aponeurosis": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 11.264385223388672,
+      "candidateVertex": 323,
+      "candidatePointApp": [
+        -45.952735900878906,
+        18.643230438232422,
+        88.32940673828125
+      ],
+      "targetPointApp": [
+        -44.762245178222656,
+        7.487091064453125,
+        87.3245849609375
+      ],
+      "targetLoopTriangle": 375,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    },
+    "abductor_hallucis": {
+      "intersectingTrianglePairs": 0,
+      "minVertexToSurfaceMm": 30.36208152770996,
+      "candidateVertex": 108,
+      "candidatePointApp": [
+        -18.441513061523438,
+        41.14858627319336,
+        63.74519348144531
+      ],
+      "targetPointApp": [
+        9.778573989868164,
+        35.300453186035156,
+        54.1910285949707
+      ],
+      "targetLoopTriangle": 801,
+      "verticesWithinHalfMm": 0,
+      "verticesWithinOneMm": 0
+    }
+  }
+}

@@ -86,7 +86,7 @@ export class AtlasViewer {
   this.travel(target,target.clone().add(direction),animate);
  }
  focus(id?:string){
-  const box=new THREE.Box3();if(id){const p=this.pieces.get(id);if(!p)return;this.hidden.delete(id);this.apply();box.setFromObject(p.mesh);}else for(const p of this.pieces.values())if(p.mesh.visible)box.union(new THREE.Box3().setFromObject(p.mesh));
+  const box=new THREE.Box3();if(id){const p=this.pieces.get(id);if(!p)return;this.hidden.delete(id);this.isolated?.add(id);this.apply();box.setFromObject(p.mesh);}else for(const p of this.pieces.values())if(p.mesh.visible)box.union(new THREE.Box3().setFromObject(p.mesh));
   if(box.isEmpty())return;const center=box.getCenter(new THREE.Vector3()),size=box.getSize(new THREE.Vector3());const dist=Math.max(size.y,size.x/this.camera.aspect,size.z)*.65/Math.tan(THREE.MathUtils.degToRad(this.camera.fov/2));
   const direction=this.camera.position.clone().sub(this.controls.target).normalize();this.travel(center,center.clone().addScaledVector(direction,Math.max(100,dist)));
  }

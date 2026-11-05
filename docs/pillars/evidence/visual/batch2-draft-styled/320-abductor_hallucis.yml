@@ -1,0 +1,31 @@
+- tabpanel "Structure":
+  - text: Muscles / Right
+  - button "Clear selection"
+  - heading "Abductor hallucis" [level=2]
+  - text: Foot
+  - paragraph: This muscle runs along the inner, or medial, edge of the sole, from the heel toward the great toe. “Hallux” means great toe. Follow this side of the foot to connect the muscle’s name with its location.
+  - region "Model coverage":
+    - heading "Model coverage" [level=3]
+    - paragraph: The flexor retinaculum is named as a typical attachment but has no separate mesh in this atlas. The muscle’s source surfaces do not independently validate precise attachment boundaries.
+  - strong: source mesh
+  - text: Z-Anatomy / BodyParts3D Technical review only; independent anatomical validation pending.
+  - button "Focus F"
+  - button "Isolate I"
+  - heading "Origin / proximal attachment" [level=3]
+  - paragraph: Inner part of the heel bone’s tuberosity, with attachments to the flexor retinaculum and plantar aponeurosis.
+  - heading "Insertion / distal attachment" [level=3]
+  - paragraph: Inner side of the base of the great toe’s proximal phalanx, through the medial sesamoid complex. The proximal phalanx is the first of the great toe’s two bones.
+  - heading "Function" [level=3]
+  - paragraph: Moves the great toe away from the second toe and helps bend it at its base joint. These movements are called abduction and metatarsophalangeal flexion. It also helps support the inner longitudinal arch.
+  - region "Anatomy references":
+    - heading "Anatomy references" [level=3]
+    - link "UAMS · Abductor hallucis location and action":
+      - /url: https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/
+    - link "Loyola LUMEN · Abductor hallucis attachments and function":
+      - /url: https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/abhf.htm
+    - link "NCBI Bookshelf · Foot muscles":
+      - /url: https://www.ncbi.nlm.nih.gov/books/NBK539705/
+  - heading "Related clinical landmarks 0" [level=3]
+  - paragraph: No overlay in this edition. Browse the clinical explorer for neighbouring landmarks.
+  - text: CATALOGUE ID
+  - code: abductor_hallucis

@@ -1,0 +1,29 @@
+- tabpanel "Structure":
+  - text: Muscles / Right
+  - button "Clear selection"
+  - heading "Extensor digitorum brevis" [level=2]
+  - text: Foot
+  - paragraph: A short toe-extensor muscle on the upper side of the foot. Its main bony origin is on the upper outer heel bone. In this atlas, the short extensor going to the great toe is listed separately as extensor hallucis brevis.
+  - region "Model coverage":
+    - heading "Model coverage" [level=3]
+    - paragraph: Extensor hallucis brevis and the long toe-extensor tendon are separate selections. Fine extensor expansions are not separately selectable, and complete extensor-hood anatomy has not been established in these source surfaces.
+  - strong: source mesh
+  - text: Z-Anatomy / BodyParts3D Technical review only; independent anatomical validation pending.
+  - button "Focus F"
+  - button "Isolate I"
+  - heading "Origin / proximal attachment" [level=3]
+  - paragraph: Upper outer surface of the calcaneus (heel bone). This is the main bony attachment.
+  - heading "Insertion / distal attachment" [level=3]
+  - paragraph: "Joins the extensor expansions of toes 2–4: tendon structures on the upper side of those toes, shared with the long toe extensor."
+  - heading "Function" [level=3]
+  - paragraph: Helps straighten toes 2–4. Compare it with the separately listed extensor hallucis brevis, which straightens the great toe.
+  - region "Anatomy references":
+    - heading "Anatomy references" [level=3]
+    - 'link "Texas Tech · Foot anatomy: separate EDB and EHB entries"':
+      - /url: https://anatomy.ttuhscep.edu/musculoskeletal_system/leg_tables.html
+    - link "UAMS · Lower-limb muscles and the EDB/EHB naming convention":
+      - /url: https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/
+  - heading "Related clinical landmarks 0" [level=3]
+  - paragraph: No overlay in this edition. Browse the clinical explorer for neighbouring landmarks.
+  - text: CATALOGUE ID
+  - code: extensor_digitorum_brevis

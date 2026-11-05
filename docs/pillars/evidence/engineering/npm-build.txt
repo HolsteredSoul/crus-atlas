@@ -1,0 +1,15 @@
+npm warn "docs/pillars/evidence/engineering/build" is being parsed as a normal command line argument.
+npm warn Unknown cli config "--outDir". This will stop working in the next major version of npm.
+
+> crus-atlas@1.0.0 build
+> tsc --noEmit && vite build docs/pillars/evidence/engineering/build
+
+vite v7.3.6 building client environment for production...
+✓ 0 modules transformed.
+✗ Build failed in 35ms
+error during build:
+Could not resolve entry module "docs/pillars/evidence/engineering/build/index.html".
+    at getRollupError (file:///C:/DEV/Leg/node_modules/rollup/dist/es/shared/parseAst.js:317:41)
+    at error (file:///C:/DEV/Leg/node_modules/rollup/dist/es/shared/parseAst.js:313:42)
+    at ModuleLoader.loadEntryModule (file:///C:/DEV/Leg/node_modules/rollup/dist/es/shared/node-entry.js:22023:20)
+    at async Promise.all (index 0)

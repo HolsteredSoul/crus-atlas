@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-11-05T13:46:01.698Z",
+  "browser": "153.0.8010.12",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "server": "http://127.0.0.1:5177/",
+  "fingerprints": {
+    "src/main.ts": "87dfb0c73517ffc5de5453f6cefac4d3442a06ec604220c869e9981f77dccabd",
+    "src/catalogue.ts": "60828aae7ace97d77e3e07e2665bca373159e307a32dac9d21586acd242e3557",
+    "src/viewer.ts": "98b522218de7faf3643c59d34549f6893c3d2ff41a89a9fda0ebdf949fee5a11",
+    "src/style.css": "144a986c2d9883a4652001b83e1ebe827684715c0118fb99243df8dfca942fac",
+    "tests/atlas.test.ts": "a81475ee49b6b35e51824145684619381d27124b1c5772b9befdcfb237e74c1a",
+    "assets/supplements.json": "c36acafcf2601b8a419387dfcbb2171d89e26be5d0c15b3331df7d0795123a3c",
+    "public/models/right-lower-leg.glb": "a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda",
+    "public/models/manifest.json": "cf219ba7ac2783bb1557906da7f70b67e7cae0b09aa9a9774897055d5646de2b",
+    "assets/review/foot-clinical-registration.json": "b7d013a88ef7ca8c0c3679d9dc513835a1fdb654bb5786ac53d91cb6f7180f8f"
+  },
+  "results": [],
+  "errors": [
+    {
+      "kind": "runner",
+      "message": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:5177/\", waiting until \"load\"\u001b[22m\n\n    at C:\\DEV\\Leg\\docs\\pillars\\evidence\\engineering\\batch2\\smoke.cjs:37:14"
+    }
+  ]
+}

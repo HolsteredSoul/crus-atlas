@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-05T13:46:12.120Z",
+  "browser": "153.0.8010.12",
+  "catalogueCount": 94,
+  "results": [
+    {
+      "check": "teaching, coverage, references and keyboard selection",
+      "id": "extensor_digitorum_brevis",
+      "references": 2,
+      "passed": true
+    },
+    {
+      "check": "teaching, coverage, references and keyboard selection",
+      "id": "abductor_hallucis",
+      "references": 3,
+      "passed": true
+    },
+    {
+      "check": "teaching, coverage, references and keyboard selection",
+      "id": "foot_lumbricals",
+      "references": 3,
+      "passed": true
+    },
+    {
+      "check": "ordinary entries omit empty coverage and reference sections",
+      "passed": true
+    },
+    {
+      "check": "long coverage/reference panel fits",
+      "width": 1440,
+      "passed": true,
+      "bounds": {
+        "viewport": 1440,
+        "page": 1440,
+        "detail": 311,
+        "detailContent": 311
+      }
+    },
+    {
+      "check": "long coverage/reference panel fits",
+      "width": 1366,
+      "passed": true,
+      "bounds": {
+        "viewport": 1366,
+        "page": 1366,
+        "detail": 311,
+        "detailContent": 311
+      }
+    },
+    {
+      "check": "long coverage/reference panel fits",
+      "width": 390,
+      "passed": true,
+      "bounds": {
+        "viewport": 390,
+        "page": 390,
+        "detail": 319,
+        "detailContent": 319
+      }
+    },
+    {
+      "check": "long coverage/reference panel fits",
+      "width": 320,
+      "passed": true,
+      "bounds": {
+        "viewport": 320,
+        "page": 320,
+        "detail": 293,
+        "detailContent": 293
+      }
+    }
+  ],
+  "errors": []
+}

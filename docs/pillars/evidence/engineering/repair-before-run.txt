@@ -1,0 +1,47 @@
+PASS search typing retains focus
+FAIL Enter and Space select, then Tab reaches same row eye AssertionError [ERR_ASSERTION]: Expected focus to remain on control
+
+false !== true
+
+FAIL visibility button keeps focus across name changes AssertionError [ERR_ASSERTION]: Expected focus to remain on control
+
+false !== true
+
+FAIL system disclosure collapses and expands repeatedly AssertionError [ERR_ASSERTION]: Expected focus to remain on control
+
+false !== true
+
+FAIL compartment disclosure retains focus AssertionError [ERR_ASSERTION]: Expected focus to remain on control
+
+false !== true
+
+FAIL system visibility keeps focus and count synchronized AssertionError [ERR_ASSERTION]: Expected focus to remain on control
+
+false !== true
+
+FAIL Clear search falls back to Search input AssertionError [ERR_ASSERTION]: Expected focus to remain on control
+
+false !== true
+
+FAIL toolbar isolate hide focus reset synchronizes visibility without moving focus AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ '0 / 94 visible'
+- '1 / 94 visible'
+
+FAIL keyboard I H F R synchronizes visibility and keeps selected tree focus AssertionError [ERR_ASSERTION]: Expected focus to remain on control
+
+false !== true
+
+FAIL Focus admits a new selection to existing isolation and preserves its context AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+-   'abductor_hallucis',
+    'cuboid'
+  ]
+
+PASS canvas selection and double-click do not steal focus into tree
+FAIL 390px anatomy panel selection and repeated hide preserve focus AssertionError [ERR_ASSERTION]: Expected focus to remain on control
+
+false !== true

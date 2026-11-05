@@ -1,0 +1,33 @@
+PASS search typing retains focus
+PASS Enter and Space select, then Tab reaches same row eye
+FAIL visibility button keeps focus across name changes Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'stats')
+    at eval (eval at evaluate (:311:30), <anonymous>:1:95)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+PASS system disclosure collapses and expands repeatedly
+PASS compartment disclosure retains focus
+FAIL system visibility keeps focus and count synchronized Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'stats')
+    at eval (eval at evaluate (:311:30), <anonymous>:1:95)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+PASS Clear search falls back to Search input
+FAIL toolbar isolate hide focus reset synchronizes visibility without moving focus Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'stats')
+    at eval (eval at evaluate (:311:30), <anonymous>:1:95)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+FAIL keyboard I H F R synchronizes visibility and keeps selected tree focus Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'stats')
+    at eval (eval at evaluate (:311:30), <anonymous>:1:95)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+FAIL Focus admits a new selection to existing isolation and preserves its context Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'isolated')
+    at eval (eval at evaluate (:311:30), <anonymous>:1:45)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+FAIL canvas selection and double-click do not steal focus into tree Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'pieces')
+    at eval (eval at evaluate (:311:30), <anonymous>:1:49)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+FAIL 390px anatomy panel selection and repeated hide preserve focus Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'stats')
+    at eval (eval at evaluate (:311:30), <anonymous>:1:95)
+    at UtilityScript.evaluate (<anonymous>:313:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)

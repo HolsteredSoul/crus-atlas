@@ -1,0 +1,12 @@
+PASS search typing retains focus
+PASS Enter and Space select, then Tab reaches same row eye
+PASS visibility button keeps focus across name changes
+PASS system disclosure collapses and expands repeatedly
+PASS compartment disclosure retains focus
+PASS system visibility keeps focus and count synchronized
+PASS Clear search falls back to Search input
+PASS toolbar isolate hide focus reset synchronizes visibility without moving focus
+PASS keyboard I H F R synchronizes visibility and keeps selected tree focus
+PASS Focus admits a new selection to existing isolation and preserves its context
+PASS canvas selection and double-click do not steal focus into tree
+PASS 390px anatomy panel selection and repeated hide preserve focus

@@ -1,0 +1,218 @@
+{
+  "checkedAtUtc": "2026-11-05T13:46:20.912Z",
+  "records": [
+    {
+      "id": "extensor_digitorum_brevis",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "teachingTextMatches": true,
+      "coverageMatches": true,
+      "referenceCount": 2,
+      "state": {
+        "title": "Extensor digitorum brevis",
+        "structureTab": "true",
+        "clearOverlayHidden": true,
+        "clinicalDot": false,
+        "errorHidden": true
+      }
+    },
+    {
+      "id": "abductor_hallucis",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "teachingTextMatches": true,
+      "coverageMatches": true,
+      "referenceCount": 3,
+      "state": {
+        "title": "Abductor hallucis",
+        "structureTab": "true",
+        "clearOverlayHidden": true,
+        "clinicalDot": false,
+        "errorHidden": true
+      }
+    },
+    {
+      "id": "foot_lumbricals",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "teachingTextMatches": true,
+      "coverageMatches": true,
+      "referenceCount": 3,
+      "state": {
+        "title": "Lumbricals of foot · partial source",
+        "structureTab": "true",
+        "clearOverlayHidden": true,
+        "clinicalDot": false,
+        "errorHidden": true
+      }
+    }
+  ],
+  "citations": [
+    {
+      "part": "extensor_digitorum_brevis",
+      "label": "Texas Tech · Foot anatomy: separate EDB and EHB entries",
+      "requestedUrl": "https://anatomy.ttuhscep.edu/musculoskeletal_system/leg_tables.html",
+      "finalUrl": "https://anatomy.ttuhscep.edu/musculoskeletal_system/leg_tables.html",
+      "title": "Anatomy Tables - Anterior & Lateral Leg & Foot",
+      "challenge": false,
+      "expectedArticleMarker": "Anatomy Tables",
+      "articleTextPresent": true,
+      "status": "article_text_present",
+      "atlasStatePreserved": {
+        "title": "Extensor digitorum brevis",
+        "structureTab": "true",
+        "clearOverlayHidden": true,
+        "clinicalDot": false,
+        "errorHidden": true
+      }
+    },
+    {
+      "part": "extensor_digitorum_brevis",
+      "label": "UAMS · Lower-limb muscles and the EDB/EHB naming convention",
+      "requestedUrl": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+      "finalUrl": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+      "title": "Muscles of the Lower Limb | UAMS Department of Neuroscience",
+      "challenge": false,
+      "expectedArticleMarker": "Muscles of the Lower Limb",
+      "articleTextPresent": true,
+      "status": "article_text_present",
+      "atlasStatePreserved": {
+        "title": "Extensor digitorum brevis",
+        "structureTab": "true",
+        "clearOverlayHidden": true,
+        "clinicalDot": false,
+        "errorHidden": true
+      }
+    },
+    {
+      "part": "abductor_hallucis",
+      "label": "UAMS · Abductor hallucis location and action",
+      "requestedUrl": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+      "finalUrl": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+      "title": "Muscles of the Lower Limb | UAMS Department of Neuroscience",
+      "challenge": false,
+      "expectedArticleMarker": "Muscles of the Lower Limb",
+      "articleTextPresent": true,
+      "status": "article_text_present",
+      "atlasStatePreserved": {
+        "title": "Abductor hallucis",
+        "structureTab": "true",
+        "clearOverlayHidden": true,
+        "clinicalDot": false,
+        "errorHidden": true
+      }
+    },
+    {
+      "part": "abductor_hallucis",
+      "label": "Loyola LUMEN · Abductor hallucis attachments and function",
+      "requestedUrl": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/abhf.htm",
+      "finalUrl": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/abhf.htm",
+      "title": "Abductor Hallucis",
+      "challenge": false,
+      "expectedArticleMarker": "ABDUCTOR HALLUCIS",
+      "articleTextPresent": true,
+      "status": "article_text_present",
+      "atlasStatePreserved": {
+        "title": "Abductor hallucis",
+        "structureTab": "true",
+        "clearOverlayHidden": true,
+        "clinicalDot": false,
+        "errorHidden": true
+      }
+    },
+    {
+      "part": "abductor_hallucis",
+      "label": "NCBI Bookshelf · Foot muscles",
+      "requestedUrl": "https://www.ncbi.nlm.nih.gov/books/NBK539705/",
+      "finalUrl": "https://www.ncbi.nlm.nih.gov/books/NBK539705/",
+      "title": "Checking your browser – reCAPTCHA",
+      "challenge": true,
+      "expectedArticleMarker": "Foot Muscles",
+      "articleTextPresent": false,
+      "status": "access_challenge",
+      "atlasStatePreserved": {
+        "title": "Abductor hallucis",
+        "structureTab": "true",
+        "clearOverlayHidden": true,
+        "clinicalDot": false,
+        "errorHidden": true
+      }
+    },
+    {
+      "part": "foot_lumbricals",
+      "label": "Oukouchi et al. · Lumbrical and interosseous insertions in 25 feet",
+      "requestedUrl": "https://www.jstage.jst.go.jp/article/ofaj1936/69/2-3/69_77/_article/-char/en",
+      "finalUrl": "https://www.jstage.jst.go.jp/article/ofaj1936/69/2-3/69_77/_article/-char/en",
+      "title": "Insertions of the Lumbrical and Interosseous Muscles in the Human Foot",
+      "challenge": false,
+      "expectedArticleMarker": "Insertions of the Lumbrical and Interosseous Muscles",
+      "articleTextPresent": true,
+      "status": "article_text_present",
+      "atlasStatePreserved": {
+        "title": "Lumbricals of foot · partial source",
+        "structureTab": "true",
+        "clearOverlayHidden": true,
+        "clinicalDot": false,
+        "errorHidden": true
+      }
+    },
+    {
+      "part": "foot_lumbricals",
+      "label": "UAMS · Lumbrical attachments and toe-joint actions",
+      "requestedUrl": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+      "finalUrl": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+      "title": "Muscles of the Lower Limb | UAMS Department of Neuroscience",
+      "challenge": false,
+      "expectedArticleMarker": "Muscles of the Lower Limb",
+      "articleTextPresent": true,
+      "status": "article_text_present",
+      "atlasStatePreserved": {
+        "title": "Lumbricals of foot · partial source",
+        "structureTab": "true",
+        "clearOverlayHidden": true,
+        "clinicalDot": false,
+        "errorHidden": true
+      }
+    },
+    {
+      "part": "foot_lumbricals",
+      "label": "Chandrupatla et al. · Normal four-lumbrical arrangement in anatomical background",
+      "requestedUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10231165/",
+      "finalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10231165/",
+      "title": "A Rare Variation of Plantar Interossei Muscles of the Foot – a Case Report - PMC",
+      "challenge": false,
+      "expectedArticleMarker": "A Rare Variation of Plantar Interossei",
+      "articleTextPresent": true,
+      "status": "article_text_present",
+      "atlasStatePreserved": {
+        "title": "Lumbricals of foot · partial source",
+        "structureTab": "true",
+        "clearOverlayHidden": true,
+        "clinicalDot": false,
+        "errorHidden": true
+      }
+    }
+  ],
+  "appErrors": [],
+  "catalogueSha256": "60828aae7ace97d77e3e07e2665bca373159e307a32dac9d21586acd242e3557",
+  "glbSha256": "a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda",
+  "glbEntryCount": 94,
+  "frozenTeachingMetadataMatchesExport": true,
+  "browser": "153.0.8010.12",
+  "loadedBadge": "Z-Anatomy · CC BY-SA 4.0",
+  "narrow": {
+    "viewport": 390,
+    "documentWidth": 390,
+    "detailWidth": 319,
+    "detailScrollWidth": 319,
+    "heading": "Lumbricals of foot · partial source",
+    "coverage": "The source object “Lumbrical muscles of foot.r” contains one connected component and does not demonstrate the full four-lumbrical arrangement. Individual muscle identity and fine digital attachments remain unverified; one connected component does not identify a particular lumbrical."
+  },
+  "status": "app journey complete; inspect citation statuses for external access limits"
+}

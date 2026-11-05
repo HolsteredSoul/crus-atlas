@@ -1,0 +1,199 @@
+{
+  "date": "2026-11-05T13:08:20.299Z",
+  "browser": "153.0.8010.12",
+  "results": [
+    {
+      "check": "tree keyboard selection, visibility, collapse and expand",
+      "passed": true
+    },
+    {
+      "check": "hide/isolate/focus synchronization, keyboard and toolbar, reset",
+      "passed": true
+    },
+    {
+      "check": "focus reveals a different selected part inside existing isolation",
+      "passed": true,
+      "visible": [
+        "abductor_hallucis",
+        "cuboid"
+      ]
+    },
+    {
+      "check": "explode controls at 320px",
+      "passed": true,
+      "bounds": {
+        "innerWidth": 320,
+        "scrollWidth": 320,
+        "clientWidth": 320,
+        "controls": [
+          {
+            "selector": ".explode-controls",
+            "left": 12,
+            "right": 308,
+            "width": 296
+          },
+          {
+            "selector": "#explode-mode",
+            "left": 66.71875,
+            "right": 245.984375,
+            "width": 179.265625
+          },
+          {
+            "selector": "#explode",
+            "left": 12,
+            "right": 245.984375,
+            "width": 233.984375
+          },
+          {
+            "selector": "[data-action=\"reassemble\"]",
+            "left": 255.984375,
+            "right": 308,
+            "width": 52.015625
+          }
+        ]
+      }
+    },
+    {
+      "check": "explode controls at 375px",
+      "passed": true,
+      "bounds": {
+        "innerWidth": 375,
+        "scrollWidth": 375,
+        "clientWidth": 375,
+        "controls": [
+          {
+            "selector": ".explode-controls",
+            "left": 12,
+            "right": 363,
+            "width": 351
+          },
+          {
+            "selector": "#explode-mode",
+            "left": 66.71875,
+            "right": 300.984375,
+            "width": 234.265625
+          },
+          {
+            "selector": "#explode",
+            "left": 12,
+            "right": 300.984375,
+            "width": 288.984375
+          },
+          {
+            "selector": "[data-action=\"reassemble\"]",
+            "left": 310.984375,
+            "right": 363,
+            "width": 52.015625
+          }
+        ]
+      }
+    },
+    {
+      "check": "explode controls at 390px",
+      "passed": true,
+      "bounds": {
+        "innerWidth": 390,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "controls": [
+          {
+            "selector": ".explode-controls",
+            "left": 12,
+            "right": 378,
+            "width": 366
+          },
+          {
+            "selector": "#explode-mode",
+            "left": 66.71875,
+            "right": 315.984375,
+            "width": 249.265625
+          },
+          {
+            "selector": "#explode",
+            "left": 12,
+            "right": 315.984375,
+            "width": 303.984375
+          },
+          {
+            "selector": "[data-action=\"reassemble\"]",
+            "left": 325.984375,
+            "right": 378,
+            "width": 52.015625
+          }
+        ]
+      }
+    },
+    {
+      "check": "explode controls at 1366px",
+      "passed": true,
+      "bounds": {
+        "innerWidth": 1366,
+        "scrollWidth": 1366,
+        "clientWidth": 1366,
+        "controls": [
+          {
+            "selector": ".explode-controls",
+            "left": 278,
+            "right": 1034,
+            "width": 756
+          },
+          {
+            "selector": "#explode-mode",
+            "left": 360.6875,
+            "right": 490.6875,
+            "width": 130
+          },
+          {
+            "selector": "#explode",
+            "left": 504.6875,
+            "right": 920.4375,
+            "width": 415.75
+          },
+          {
+            "selector": "[data-action=\"reassemble\"]",
+            "left": 976.4375,
+            "right": 1034,
+            "width": 57.5625
+          }
+        ]
+      }
+    },
+    {
+      "check": "explode controls at 1440px",
+      "passed": true,
+      "bounds": {
+        "innerWidth": 1440,
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "controls": [
+          {
+            "selector": ".explode-controls",
+            "left": 278,
+            "right": 1108,
+            "width": 830
+          },
+          {
+            "selector": "#explode-mode",
+            "left": 360.6875,
+            "right": 490.6875,
+            "width": 130
+          },
+          {
+            "selector": "#explode",
+            "left": 504.6875,
+            "right": 994.4375,
+            "width": 489.75
+          },
+          {
+            "selector": "[data-action=\"reassemble\"]",
+            "left": 1050.4375,
+            "right": 1108,
+            "width": 57.5625
+          }
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "scope": "Local Chromium functional and layout checks; not clinical validation or representative-device performance."
+}

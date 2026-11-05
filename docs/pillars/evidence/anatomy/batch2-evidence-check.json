@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-05",
+  "gate": "withheld",
+  "localLinksChecked": 34,
+  "interfaces": 6,
+  "screenedMeshes": 94,
+  "originalGapRecordsUnchanged": true,
+  "protectedHashes": {
+    "src/conditions.ts": "fa8df6288bbbcb343432ef120c27f794b0496b5fbe1ecd43dddb0cd539f5e399",
+    "src/landmarks.json": "65e84c8f3b3a58ba7e29a8c54c63f06a6a36a75055137d4d5a850cac3fe7fc12",
+    "assets/supplements.json": "c36acafcf2601b8a419387dfcbb2171d89e26be5d0c15b3331df7d0795123a3c"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-05",
+  "mode": "metadata only; all non-JSON GLB bytes retained",
+  "changedEntries": [
+    "abductor_hallucis",
+    "extensor_digitorum_brevis",
+    "foot_lumbricals"
+  ],
+  "baselineSha256": "8572097f72f70b541ffd1dbf475d288efded3874abe42681950e19c9765e9e49",
+  "stagedSha256": "a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda",
+  "nonJsonChunksSha256": "a46c43440dd8c3726cf03df5c665fa02f67ac21bcd25be01e5e5762a0270b6d3",
+  "nonJsonChunksIdentical": true,
+  "nonExtrasJsonIdentical": true,
+  "manifestNeedsChange": false,
+  "bytesBefore": 697976,
+  "bytesAfter": 701304,
+  "catalogueSha256": "60828aae7ace97d77e3e07e2665bca373159e307a32dac9d21586acd242e3557"
+}

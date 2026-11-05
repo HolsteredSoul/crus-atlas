@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-05",
+  "catalogue": 94,
+  "clinicalCards": 20,
+  "markerCount": 25,
+  "checks": [
+    "Exact GLB metadata membership and provenance",
+    "Draco and COLOR_0 on every primitive",
+    "Accepted collection counts/bounds match manifest",
+    "Marker target IDs exist",
+    "Interpreted dATTL 28-face membership matches pin"
+  ],
+  "hashes": {
+    "public/models/right-lower-leg.glb": "8572097f72f70b541ffd1dbf475d288efded3874abe42681950e19c9765e9e49",
+    "assets/generated/crus-atlas.blend": "ff364a34e17de22578bba486060f35b6f4cca71e03fd6322f410a217f2ac90b2",
+    "src/landmarks.json": "65e84c8f3b3a58ba7e29a8c54c63f06a6a36a75055137d4d5a850cac3fe7fc12"
+  }
+}

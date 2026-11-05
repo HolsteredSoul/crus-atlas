@@ -40,5 +40,27 @@
     "status": "source identity disputed; historical ID retained, default hidden",
     "reason": "One connected source sheet spans the anterior ankle rather than staying behind the lateral malleolus. It is not relabelled as a verified extensor retinaculum either.",
     "needed": "A verified retromalleolar source component or registered reconstruction; existing mesh remains explicitly labelled for review only."
+  },
+  {
+    "candidate": "foot_lumbricals",
+    "status": "partial source coverage; individual identity unverified",
+    "reason": "The accepted Lumbrical muscles of foot.r source has 207 vertices and 418 polygons in one connected component. Isolated context views show one narrow course at the medial second ray, not a demonstrated complete four-lumbrical arrangement. Connectivity and the upstream group label alone do not establish individual muscle identity.",
+    "needed": "Source-specific identification and attachment review before assigning an ordinal muscle identity or claiming complete group coverage. No missing muscle is reconstructed from component count alone.",
+    "references": [
+      "https://pubmed.ncbi.nlm.nih.gov/1436952/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10231165/"
+    ],
+    "evidence": "docs/pillars/anatomy.md"
+  },
+  {
+    "candidate": "plantar_interossei",
+    "status": "withheld after source attachment review",
+    "reason": "The existing 627-vertex, 1242-face, three-component source is licensed and registered, but terminal sections are fully enclosed within the third and fifth proximal phalanges. Maximum sampled intrabony depths are 3.223 mm at toe 3, 1.494 mm at toe 4 and 1.607 mm at toe 5 in nominal atlas coordinates. Gross course and intersection counts do not establish a satisfactory muscle-to-bone surface attachment.",
+    "needed": "Source-specific distal attachment annotations and anatomically reviewed corrected or alternative registered geometry. The batch requires exact source preservation, so no endpoint clipping, shrinkwrapping or guessed repair is accepted.",
+    "references": [
+      "https://pubmed.ncbi.nlm.nih.gov/3654378/",
+      "https://pubmed.ncbi.nlm.nih.gov/1436952/"
+    ],
+    "evidence": "docs/pillars/evidence/anatomy/batch2-interface-audit.json"
   }
 ]

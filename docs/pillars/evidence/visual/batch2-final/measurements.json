@@ -1,0 +1,1331 @@
+{
+  "phase": "final",
+  "browser": "153.0.8010.12",
+  "records": [
+    {
+      "width": 1440,
+      "height": 900,
+      "id": "abductor_hallucis",
+      "modelStatus": "Z-Anatomy · CC BY-SA 4.0",
+      "coverage": {
+        "text": "Model coverageThe flexor retinaculum is named as a typical attachment but has no separate mesh in this atlas. The muscle’s source surfaces do not independently validate precise attachment boundaries.",
+        "box": {
+          "x": 1151,
+          "y": 435.984375,
+          "width": 257,
+          "height": 185.359375,
+          "top": 435.984375,
+          "right": 1408,
+          "bottom": 621.34375,
+          "left": 1151
+        },
+        "style": {
+          "display": "block",
+          "fontSize": "14px",
+          "color": "rgb(231, 238, 236)",
+          "background": "rgb(33, 48, 56)"
+        },
+        "html": "<section class=\"coverage-note\" aria-labelledby=\"coverage-heading\"><h3 id=\"coverage-heading\">Model coverage</h3><p>The flexor retinaculum is named as a typical attachment but has no separate mesh in this atlas. The muscle’s source surfaces do not independently validate precise attachment boundaries.</p></section>"
+      },
+      "references": [
+        {
+          "text": "UAMS · Abductor hallucis location and action ",
+          "href": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+          "box": {
+            "x": 1151,
+            "y": 407.234375,
+            "width": 257,
+            "height": 37.1875,
+            "top": 407.234375,
+            "right": 1408,
+            "bottom": 444.421875,
+            "left": 1151
+          },
+          "fontSize": "12px",
+          "scrollWidth": 257,
+          "clientWidth": 257
+        },
+        {
+          "text": "Loyola LUMEN · Abductor hallucis attachments and function ",
+          "href": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/abhf.htm",
+          "box": {
+            "x": 1151,
+            "y": 454.421875,
+            "width": 257,
+            "height": 37.1875,
+            "top": 454.421875,
+            "right": 1408,
+            "bottom": 491.609375,
+            "left": 1151
+          },
+          "fontSize": "12px",
+          "scrollWidth": 257,
+          "clientWidth": 257
+        },
+        {
+          "text": "NCBI Bookshelf · Foot muscles ",
+          "href": "https://www.ncbi.nlm.nih.gov/books/NBK539705/",
+          "box": {
+            "x": 1151,
+            "y": 501.609375,
+            "width": 257,
+            "height": 18.59375,
+            "top": 501.609375,
+            "right": 1408,
+            "bottom": 520.203125,
+            "left": 1151
+          },
+          "fontSize": "12px",
+          "scrollWidth": 257,
+          "clientWidth": 257
+        }
+      ],
+      "focus": {
+        "text": "UAMS · Abductor hallucis location and action ",
+        "tag": "A",
+        "inAnatomyReferences": true,
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "offset": "3px",
+        "box": {
+          "x": 1151,
+          "y": 407.234375,
+          "width": 257,
+          "height": 37.1875,
+          "top": 407.234375,
+          "right": 1408,
+          "bottom": 444.421875,
+          "left": 1151
+        }
+      },
+      "bounds": {
+        "documentWidth": 1440,
+        "clientWidth": 1440,
+        "detailWidth": 301,
+        "detailScrollWidth": 301,
+        "detailHeight": 592,
+        "detailScrollHeight": 1541,
+        "detailBox": {
+          "x": 1129,
+          "y": 130,
+          "width": 311,
+          "height": 591.5,
+          "top": 130,
+          "right": 1440,
+          "bottom": 721.5,
+          "left": 1129
+        },
+        "explodeDisplay": "flex",
+        "explodeHeight": 62
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "id": "extensor_digitorum_brevis",
+      "modelStatus": "Z-Anatomy · CC BY-SA 4.0",
+      "coverage": {
+        "text": "Model coverageExtensor hallucis brevis and the long toe-extensor tendon are separate selections. Fine extensor expansions are not separately selectable, and complete extensor-hood anatomy has not been established in these source surfaces.",
+        "box": {
+          "x": 1151,
+          "y": 469.1875,
+          "width": 257,
+          "height": 231.546875,
+          "top": 469.1875,
+          "right": 1408,
+          "bottom": 700.734375,
+          "left": 1151
+        },
+        "style": {
+          "display": "block",
+          "fontSize": "14px",
+          "color": "rgb(231, 238, 236)",
+          "background": "rgb(33, 48, 56)"
+        },
+        "html": "<section class=\"coverage-note\" aria-labelledby=\"coverage-heading\"><h3 id=\"coverage-heading\">Model coverage</h3><p>Extensor hallucis brevis and the long toe-extensor tendon are separate selections. Fine extensor expansions are not separately selectable, and complete extensor-hood anatomy has not been established in these source surfaces.</p></section>"
+      },
+      "references": [
+        {
+          "text": "Texas Tech · Foot anatomy: separate EDB and EHB entries ",
+          "href": "https://anatomy.ttuhscep.edu/musculoskeletal_system/leg_tables.html",
+          "box": {
+            "x": 1151,
+            "y": 420.25,
+            "width": 257,
+            "height": 37.1875,
+            "top": 420.25,
+            "right": 1408,
+            "bottom": 457.4375,
+            "left": 1151
+          },
+          "fontSize": "12px",
+          "scrollWidth": 257,
+          "clientWidth": 257
+        },
+        {
+          "text": "UAMS · Lower-limb muscles and the EDB/EHB naming convention ",
+          "href": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+          "box": {
+            "x": 1151,
+            "y": 467.4375,
+            "width": 257,
+            "height": 37.1875,
+            "top": 467.4375,
+            "right": 1408,
+            "bottom": 504.625,
+            "left": 1151
+          },
+          "fontSize": "12px",
+          "scrollWidth": 257,
+          "clientWidth": 257
+        }
+      ],
+      "focus": {
+        "text": "Texas Tech · Foot anatomy: separate EDB and EHB entries ",
+        "tag": "A",
+        "inAnatomyReferences": true,
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "offset": "3px",
+        "box": {
+          "x": 1151,
+          "y": 420.25,
+          "width": 257,
+          "height": 37.1875,
+          "top": 420.25,
+          "right": 1408,
+          "bottom": 457.4375,
+          "left": 1151
+        }
+      },
+      "bounds": {
+        "documentWidth": 1440,
+        "clientWidth": 1440,
+        "detailWidth": 301,
+        "detailScrollWidth": 301,
+        "detailHeight": 592,
+        "detailScrollHeight": 1499,
+        "detailBox": {
+          "x": 1129,
+          "y": 130,
+          "width": 311,
+          "height": 591.5,
+          "top": 130,
+          "right": 1440,
+          "bottom": 721.5,
+          "left": 1129
+        },
+        "explodeDisplay": "flex",
+        "explodeHeight": 62
+      }
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "id": "foot_lumbricals",
+      "modelStatus": "Z-Anatomy · CC BY-SA 4.0",
+      "coverage": {
+        "text": "Model coverageThe source object “Lumbrical muscles of foot.r” contains one connected component and does not demonstrate the full four-lumbrical arrangement. Individual muscle identity and fine digital attachments remain unverified; one connected component does not identify a particular lumbrical.",
+        "box": {
+          "x": 1151,
+          "y": 466.6875,
+          "width": 257,
+          "height": 254.640625,
+          "top": 466.6875,
+          "right": 1408,
+          "bottom": 721.328125,
+          "left": 1151
+        },
+        "style": {
+          "display": "block",
+          "fontSize": "14px",
+          "color": "rgb(231, 238, 236)",
+          "background": "rgb(33, 48, 56)"
+        },
+        "html": "<section class=\"coverage-note\" aria-labelledby=\"coverage-heading\"><h3 id=\"coverage-heading\">Model coverage</h3><p>The source object “Lumbrical muscles of foot.r” contains one connected component and does not demonstrate the full four-lumbrical arrangement. Individual muscle identity and fine digital attachments remain unverified; one connected component does not identify a particular lumbrical.</p></section>"
+      },
+      "references": [
+        {
+          "text": "Oukouchi et al. · Lumbrical and interosseous insertions in 25 feet ",
+          "href": "https://www.jstage.jst.go.jp/article/ofaj1936/69/2-3/69_77/_article/-char/en",
+          "box": {
+            "x": 1151,
+            "y": 406.9375,
+            "width": 257,
+            "height": 37.1875,
+            "top": 406.9375,
+            "right": 1408,
+            "bottom": 444.125,
+            "left": 1151
+          },
+          "fontSize": "12px",
+          "scrollWidth": 257,
+          "clientWidth": 257
+        },
+        {
+          "text": "UAMS · Lumbrical attachments and toe-joint actions ",
+          "href": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+          "box": {
+            "x": 1151,
+            "y": 454.125,
+            "width": 257,
+            "height": 37.1875,
+            "top": 454.125,
+            "right": 1408,
+            "bottom": 491.3125,
+            "left": 1151
+          },
+          "fontSize": "12px",
+          "scrollWidth": 257,
+          "clientWidth": 257
+        },
+        {
+          "text": "Chandrupatla et al. · Normal four-lumbrical arrangement in anatomical background ",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10231165/",
+          "box": {
+            "x": 1151,
+            "y": 501.3125,
+            "width": 257,
+            "height": 37.1875,
+            "top": 501.3125,
+            "right": 1408,
+            "bottom": 538.5,
+            "left": 1151
+          },
+          "fontSize": "12px",
+          "scrollWidth": 257,
+          "clientWidth": 257
+        }
+      ],
+      "focus": {
+        "text": "Oukouchi et al. · Lumbrical and interosseous insertions in 25 feet ",
+        "tag": "A",
+        "inAnatomyReferences": true,
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "offset": "3px",
+        "box": {
+          "x": 1151,
+          "y": 406.9375,
+          "width": 257,
+          "height": 37.1875,
+          "top": 406.9375,
+          "right": 1408,
+          "bottom": 444.125,
+          "left": 1151
+        }
+      },
+      "bounds": {
+        "documentWidth": 1440,
+        "clientWidth": 1440,
+        "detailWidth": 301,
+        "detailScrollWidth": 301,
+        "detailHeight": 592,
+        "detailScrollHeight": 1593,
+        "detailBox": {
+          "x": 1129,
+          "y": 130,
+          "width": 311,
+          "height": 591.5,
+          "top": 130,
+          "right": 1440,
+          "bottom": 721.5,
+          "left": 1129
+        },
+        "explodeDisplay": "flex",
+        "explodeHeight": 62
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "id": "abductor_hallucis",
+      "modelStatus": "Z-Anatomy · CC BY-SA 4.0",
+      "coverage": {
+        "text": "Model coverageThe flexor retinaculum is named as a typical attachment but has no separate mesh in this atlas. The muscle’s source surfaces do not independently validate precise attachment boundaries.",
+        "box": {
+          "x": 1077,
+          "y": 403.984375,
+          "width": 257,
+          "height": 185.359375,
+          "top": 403.984375,
+          "right": 1334,
+          "bottom": 589.34375,
+          "left": 1077
+        },
+        "style": {
+          "display": "block",
+          "fontSize": "14px",
+          "color": "rgb(231, 238, 236)",
+          "background": "rgb(33, 48, 56)"
+        },
+        "html": "<section class=\"coverage-note\" aria-labelledby=\"coverage-heading\"><h3 id=\"coverage-heading\">Model coverage</h3><p>The flexor retinaculum is named as a typical attachment but has no separate mesh in this atlas. The muscle’s source surfaces do not independently validate precise attachment boundaries.</p></section>"
+      },
+      "references": [
+        {
+          "text": "UAMS · Abductor hallucis location and action ",
+          "href": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+          "box": {
+            "x": 1077,
+            "y": 341.234375,
+            "width": 257,
+            "height": 37.1875,
+            "top": 341.234375,
+            "right": 1334,
+            "bottom": 378.421875,
+            "left": 1077
+          },
+          "fontSize": "12px",
+          "scrollWidth": 257,
+          "clientWidth": 257
+        },
+        {
+          "text": "Loyola LUMEN · Abductor hallucis attachments and function ",
+          "href": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/abhf.htm",
+          "box": {
+            "x": 1077,
+            "y": 388.421875,
+            "width": 257,
+            "height": 37.1875,
+            "top": 388.421875,
+            "right": 1334,
+            "bottom": 425.609375,
+            "left": 1077
+          },
+          "fontSize": "12px",
+          "scrollWidth": 257,
+          "clientWidth": 257
+        },
+        {
+          "text": "NCBI Bookshelf · Foot muscles ",
+          "href": "https://www.ncbi.nlm.nih.gov/books/NBK539705/",
+          "box": {
+            "x": 1077,
+            "y": 435.609375,
+            "width": 257,
+            "height": 18.59375,
+            "top": 435.609375,
+            "right": 1334,
+            "bottom": 454.203125,
+            "left": 1077
+          },
+          "fontSize": "12px",
+          "scrollWidth": 257,
+          "clientWidth": 257
+        }
+      ],
+      "focus": {
+        "text": "UAMS · Abductor hallucis location and action ",
+        "tag": "A",
+        "inAnatomyReferences": true,
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "offset": "3px",
+        "box": {
+          "x": 1077,
+          "y": 341.234375,
+          "width": 257,
+          "height": 37.1875,
+          "top": 341.234375,
+          "right": 1334,
+          "bottom": 378.421875,
+          "left": 1077
+        }
+      },
+      "bounds": {
+        "documentWidth": 1366,
+        "clientWidth": 1366,
+        "detailWidth": 301,
+        "detailScrollWidth": 301,
+        "detailHeight": 460,
+        "detailScrollHeight": 1541,
+        "detailBox": {
+          "x": 1055,
+          "y": 130,
+          "width": 311,
+          "height": 459.5,
+          "top": 130,
+          "right": 1366,
+          "bottom": 589.5,
+          "left": 1055
+        },
+        "explodeDisplay": "flex",
+        "explodeHeight": 62
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "id": "extensor_digitorum_brevis",
+      "modelStatus": "Z-Anatomy · CC BY-SA 4.0",
+      "coverage": {
+        "text": "Model coverageExtensor hallucis brevis and the long toe-extensor tendon are separate selections. Fine extensor expansions are not separately selectable, and complete extensor-hood anatomy has not been established in these source surfaces.",
+        "box": {
+          "x": 1077,
+          "y": 358.1875,
+          "width": 257,
+          "height": 231.546875,
+          "top": 358.1875,
+          "right": 1334,
+          "bottom": 589.734375,
+          "left": 1077
+        },
+        "style": {
+          "display": "block",
+          "fontSize": "14px",
+          "color": "rgb(231, 238, 236)",
+          "background": "rgb(33, 48, 56)"
+        },
+        "html": "<section class=\"coverage-note\" aria-labelledby=\"coverage-heading\"><h3 id=\"coverage-heading\">Model coverage</h3><p>Extensor hallucis brevis and the long toe-extensor tendon are separate selections. Fine extensor expansions are not separately selectable, and complete extensor-hood anatomy has not been established in these source surfaces.</p></section>"
+      },
+      "references": [
+        {
+          "text": "Texas Tech · Foot anatomy: separate EDB and EHB entries ",
+          "href": "https://anatomy.ttuhscep.edu/musculoskeletal_system/leg_tables.html",
+          "box": {
+            "x": 1077,
+            "y": 341.25,
+            "width": 257,
+            "height": 37.1875,
+            "top": 341.25,
+            "right": 1334,
+            "bottom": 378.4375,
+            "left": 1077
+          },
+          "fontSize": "12px",
+          "scrollWidth": 257,
+          "clientWidth": 257
+        },
+        {
+          "text": "UAMS · Lower-limb muscles and the EDB/EHB naming convention ",
+          "href": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+          "box": {
+            "x": 1077,
+            "y": 388.4375,
+            "width": 257,
+            "height": 37.1875,
+            "top": 388.4375,
+            "right": 1334,
+            "bottom": 425.625,
+            "left": 1077
+          },
+          "fontSize": "12px",
+          "scrollWidth": 257,
+          "clientWidth": 257
+        }
+      ],
+      "focus": {
+        "text": "Texas Tech · Foot anatomy: separate EDB and EHB entries ",
+        "tag": "A",
+        "inAnatomyReferences": true,
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "offset": "3px",
+        "box": {
+          "x": 1077,
+          "y": 341.25,
+          "width": 257,
+          "height": 37.1875,
+          "top": 341.25,
+          "right": 1334,
+          "bottom": 378.4375,
+          "left": 1077
+        }
+      },
+      "bounds": {
+        "documentWidth": 1366,
+        "clientWidth": 1366,
+        "detailWidth": 301,
+        "detailScrollWidth": 301,
+        "detailHeight": 460,
+        "detailScrollHeight": 1499,
+        "detailBox": {
+          "x": 1055,
+          "y": 130,
+          "width": 311,
+          "height": 459.5,
+          "top": 130,
+          "right": 1366,
+          "bottom": 589.5,
+          "left": 1055
+        },
+        "explodeDisplay": "flex",
+        "explodeHeight": 62
+      }
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "id": "foot_lumbricals",
+      "modelStatus": "Z-Anatomy · CC BY-SA 4.0",
+      "coverage": {
+        "text": "Model coverageThe source object “Lumbrical muscles of foot.r” contains one connected component and does not demonstrate the full four-lumbrical arrangement. Individual muscle identity and fine digital attachments remain unverified; one connected component does not identify a particular lumbrical.",
+        "box": {
+          "x": 1077,
+          "y": 334.6875,
+          "width": 257,
+          "height": 254.640625,
+          "top": 334.6875,
+          "right": 1334,
+          "bottom": 589.328125,
+          "left": 1077
+        },
+        "style": {
+          "display": "block",
+          "fontSize": "14px",
+          "color": "rgb(231, 238, 236)",
+          "background": "rgb(33, 48, 56)"
+        },
+        "html": "<section class=\"coverage-note\" aria-labelledby=\"coverage-heading\"><h3 id=\"coverage-heading\">Model coverage</h3><p>The source object “Lumbrical muscles of foot.r” contains one connected component and does not demonstrate the full four-lumbrical arrangement. Individual muscle identity and fine digital attachments remain unverified; one connected component does not identify a particular lumbrical.</p></section>"
+      },
+      "references": [
+        {
+          "text": "Oukouchi et al. · Lumbrical and interosseous insertions in 25 feet ",
+          "href": "https://www.jstage.jst.go.jp/article/ofaj1936/69/2-3/69_77/_article/-char/en",
+          "box": {
+            "x": 1077,
+            "y": 340.9375,
+            "width": 257,
+            "height": 37.1875,
+            "top": 340.9375,
+            "right": 1334,
+            "bottom": 378.125,
+            "left": 1077
+          },
+          "fontSize": "12px",
+          "scrollWidth": 257,
+          "clientWidth": 257
+        },
+        {
+          "text": "UAMS · Lumbrical attachments and toe-joint actions ",
+          "href": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+          "box": {
+            "x": 1077,
+            "y": 388.125,
+            "width": 257,
+            "height": 37.1875,
+            "top": 388.125,
+            "right": 1334,
+            "bottom": 425.3125,
+            "left": 1077
+          },
+          "fontSize": "12px",
+          "scrollWidth": 257,
+          "clientWidth": 257
+        },
+        {
+          "text": "Chandrupatla et al. · Normal four-lumbrical arrangement in anatomical background ",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10231165/",
+          "box": {
+            "x": 1077,
+            "y": 435.3125,
+            "width": 257,
+            "height": 37.1875,
+            "top": 435.3125,
+            "right": 1334,
+            "bottom": 472.5,
+            "left": 1077
+          },
+          "fontSize": "12px",
+          "scrollWidth": 257,
+          "clientWidth": 257
+        }
+      ],
+      "focus": {
+        "text": "Oukouchi et al. · Lumbrical and interosseous insertions in 25 feet ",
+        "tag": "A",
+        "inAnatomyReferences": true,
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "offset": "3px",
+        "box": {
+          "x": 1077,
+          "y": 340.9375,
+          "width": 257,
+          "height": 37.1875,
+          "top": 340.9375,
+          "right": 1334,
+          "bottom": 378.125,
+          "left": 1077
+        }
+      },
+      "bounds": {
+        "documentWidth": 1366,
+        "clientWidth": 1366,
+        "detailWidth": 301,
+        "detailScrollWidth": 301,
+        "detailHeight": 460,
+        "detailScrollHeight": 1593,
+        "detailBox": {
+          "x": 1055,
+          "y": 130,
+          "width": 311,
+          "height": 459.5,
+          "top": 130,
+          "right": 1366,
+          "bottom": 589.5,
+          "left": 1055
+        },
+        "explodeDisplay": "flex",
+        "explodeHeight": 62
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "id": "abductor_hallucis",
+      "modelStatus": "Z-Anatomy · CC BY-SA 4.0",
+      "coverage": {
+        "text": "Model coverageThe flexor retinaculum is named as a typical attachment but has no separate mesh in this atlas. The muscle’s source surfaces do not independently validate precise attachment boundaries.",
+        "box": {
+          "x": 89,
+          "y": 419.296875,
+          "width": 273,
+          "height": 185.359375,
+          "top": 419.296875,
+          "right": 362,
+          "bottom": 604.65625,
+          "left": 89
+        },
+        "style": {
+          "display": "block",
+          "fontSize": "14px",
+          "color": "rgb(231, 238, 236)",
+          "background": "rgb(33, 48, 56)"
+        },
+        "html": "<section class=\"coverage-note\" aria-labelledby=\"coverage-heading\"><h3 id=\"coverage-heading\">Model coverage</h3><p>The flexor retinaculum is named as a typical attachment but has no separate mesh in this atlas. The muscle’s source surfaces do not independently validate precise attachment boundaries.</p></section>"
+      },
+      "references": [
+        {
+          "text": "UAMS · Abductor hallucis location and action ",
+          "href": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+          "box": {
+            "x": 89,
+            "y": 382.546875,
+            "width": 273,
+            "height": 18.59375,
+            "top": 382.546875,
+            "right": 362,
+            "bottom": 401.140625,
+            "left": 89
+          },
+          "fontSize": "12px",
+          "scrollWidth": 273,
+          "clientWidth": 273
+        },
+        {
+          "text": "Loyola LUMEN · Abductor hallucis attachments and function ",
+          "href": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/abhf.htm",
+          "box": {
+            "x": 89,
+            "y": 411.140625,
+            "width": 273,
+            "height": 37.1875,
+            "top": 411.140625,
+            "right": 362,
+            "bottom": 448.328125,
+            "left": 89
+          },
+          "fontSize": "12px",
+          "scrollWidth": 273,
+          "clientWidth": 273
+        },
+        {
+          "text": "NCBI Bookshelf · Foot muscles ",
+          "href": "https://www.ncbi.nlm.nih.gov/books/NBK539705/",
+          "box": {
+            "x": 89,
+            "y": 458.328125,
+            "width": 273,
+            "height": 18.59375,
+            "top": 458.328125,
+            "right": 362,
+            "bottom": 476.921875,
+            "left": 89
+          },
+          "fontSize": "12px",
+          "scrollWidth": 273,
+          "clientWidth": 273
+        }
+      ],
+      "focus": {
+        "text": "UAMS · Abductor hallucis location and action ",
+        "tag": "A",
+        "inAnatomyReferences": true,
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "offset": "3px",
+        "box": {
+          "x": 89,
+          "y": 382.546875,
+          "width": 273,
+          "height": 18.59375,
+          "top": 382.546875,
+          "right": 362,
+          "bottom": 401.140625,
+          "left": 89
+        }
+      },
+      "bounds": {
+        "documentWidth": 390,
+        "clientWidth": 390,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "detailHeight": 548,
+        "detailScrollHeight": 1517,
+        "detailBox": {
+          "x": 71,
+          "y": 118,
+          "width": 319,
+          "height": 547.5,
+          "top": 118,
+          "right": 390,
+          "bottom": 665.5,
+          "left": 71
+        },
+        "explodeDisplay": "grid",
+        "explodeHeight": 77
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "id": "extensor_digitorum_brevis",
+      "modelStatus": "Z-Anatomy · CC BY-SA 4.0",
+      "coverage": {
+        "text": "Model coverageExtensor hallucis brevis and the long toe-extensor tendon are separate selections. Fine extensor expansions are not separately selectable, and complete extensor-hood anatomy has not been established in these source surfaces.",
+        "box": {
+          "x": 89,
+          "y": 419.296875,
+          "width": 273,
+          "height": 208.453125,
+          "top": 419.296875,
+          "right": 362,
+          "bottom": 627.75,
+          "left": 89
+        },
+        "style": {
+          "display": "block",
+          "fontSize": "14px",
+          "color": "rgb(231, 238, 236)",
+          "background": "rgb(33, 48, 56)"
+        },
+        "html": "<section class=\"coverage-note\" aria-labelledby=\"coverage-heading\"><h3 id=\"coverage-heading\">Model coverage</h3><p>Extensor hallucis brevis and the long toe-extensor tendon are separate selections. Fine extensor expansions are not separately selectable, and complete extensor-hood anatomy has not been established in these source surfaces.</p></section>"
+      },
+      "references": [
+        {
+          "text": "Texas Tech · Foot anatomy: separate EDB and EHB entries ",
+          "href": "https://anatomy.ttuhscep.edu/musculoskeletal_system/leg_tables.html",
+          "box": {
+            "x": 89,
+            "y": 373.265625,
+            "width": 273,
+            "height": 37.1875,
+            "top": 373.265625,
+            "right": 362,
+            "bottom": 410.453125,
+            "left": 89
+          },
+          "fontSize": "12px",
+          "scrollWidth": 273,
+          "clientWidth": 273
+        },
+        {
+          "text": "UAMS · Lower-limb muscles and the EDB/EHB naming convention ",
+          "href": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+          "box": {
+            "x": 89,
+            "y": 420.453125,
+            "width": 273,
+            "height": 37.1875,
+            "top": 420.453125,
+            "right": 362,
+            "bottom": 457.640625,
+            "left": 89
+          },
+          "fontSize": "12px",
+          "scrollWidth": 273,
+          "clientWidth": 273
+        }
+      ],
+      "focus": {
+        "text": "Texas Tech · Foot anatomy: separate EDB and EHB entries ",
+        "tag": "A",
+        "inAnatomyReferences": true,
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "offset": "3px",
+        "box": {
+          "x": 89,
+          "y": 373.265625,
+          "width": 273,
+          "height": 37.1875,
+          "top": 373.265625,
+          "right": 362,
+          "bottom": 410.453125,
+          "left": 89
+        }
+      },
+      "bounds": {
+        "documentWidth": 390,
+        "clientWidth": 390,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "detailHeight": 548,
+        "detailScrollHeight": 1437,
+        "detailBox": {
+          "x": 71,
+          "y": 118,
+          "width": 319,
+          "height": 547.5,
+          "top": 118,
+          "right": 390,
+          "bottom": 665.5,
+          "left": 71
+        },
+        "explodeDisplay": "grid",
+        "explodeHeight": 77
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "id": "foot_lumbricals",
+      "modelStatus": "Z-Anatomy · CC BY-SA 4.0",
+      "coverage": {
+        "text": "Model coverageThe source object “Lumbrical muscles of foot.r” contains one connected component and does not demonstrate the full four-lumbrical arrangement. Individual muscle identity and fine digital attachments remain unverified; one connected component does not identify a particular lumbrical.",
+        "box": {
+          "x": 89,
+          "y": 410.8125,
+          "width": 273,
+          "height": 254.640625,
+          "top": 410.8125,
+          "right": 362,
+          "bottom": 665.453125,
+          "left": 89
+        },
+        "style": {
+          "display": "block",
+          "fontSize": "14px",
+          "color": "rgb(231, 238, 236)",
+          "background": "rgb(33, 48, 56)"
+        },
+        "html": "<section class=\"coverage-note\" aria-labelledby=\"coverage-heading\"><h3 id=\"coverage-heading\">Model coverage</h3><p>The source object “Lumbrical muscles of foot.r” contains one connected component and does not demonstrate the full four-lumbrical arrangement. Individual muscle identity and fine digital attachments remain unverified; one connected component does not identify a particular lumbrical.</p></section>"
+      },
+      "references": [
+        {
+          "text": "Oukouchi et al. · Lumbrical and interosseous insertions in 25 feet ",
+          "href": "https://www.jstage.jst.go.jp/article/ofaj1936/69/2-3/69_77/_article/-char/en",
+          "box": {
+            "x": 89,
+            "y": 373.0625,
+            "width": 273,
+            "height": 37.1875,
+            "top": 373.0625,
+            "right": 362,
+            "bottom": 410.25,
+            "left": 89
+          },
+          "fontSize": "12px",
+          "scrollWidth": 273,
+          "clientWidth": 273
+        },
+        {
+          "text": "UAMS · Lumbrical attachments and toe-joint actions ",
+          "href": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+          "box": {
+            "x": 89,
+            "y": 420.25,
+            "width": 273,
+            "height": 37.1875,
+            "top": 420.25,
+            "right": 362,
+            "bottom": 457.4375,
+            "left": 89
+          },
+          "fontSize": "12px",
+          "scrollWidth": 273,
+          "clientWidth": 273
+        },
+        {
+          "text": "Chandrupatla et al. · Normal four-lumbrical arrangement in anatomical background ",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10231165/",
+          "box": {
+            "x": 89,
+            "y": 467.4375,
+            "width": 273,
+            "height": 37.1875,
+            "top": 467.4375,
+            "right": 362,
+            "bottom": 504.625,
+            "left": 89
+          },
+          "fontSize": "12px",
+          "scrollWidth": 273,
+          "clientWidth": 273
+        }
+      ],
+      "focus": {
+        "text": "Oukouchi et al. · Lumbrical and interosseous insertions in 25 feet ",
+        "tag": "A",
+        "inAnatomyReferences": true,
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "offset": "3px",
+        "box": {
+          "x": 89,
+          "y": 373.0625,
+          "width": 273,
+          "height": 37.1875,
+          "top": 373.0625,
+          "right": 362,
+          "bottom": 410.25,
+          "left": 89
+        }
+      },
+      "bounds": {
+        "documentWidth": 390,
+        "clientWidth": 390,
+        "detailWidth": 309,
+        "detailScrollWidth": 309,
+        "detailHeight": 548,
+        "detailScrollHeight": 1583,
+        "detailBox": {
+          "x": 71,
+          "y": 118,
+          "width": 319,
+          "height": 547.5,
+          "top": 118,
+          "right": 390,
+          "bottom": 665.5,
+          "left": 71
+        },
+        "explodeDisplay": "grid",
+        "explodeHeight": 77
+      }
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "id": "abductor_hallucis",
+      "modelStatus": "Z-Anatomy · CC BY-SA 4.0",
+      "coverage": {
+        "text": "Model coverageThe flexor retinaculum is named as a typical attachment but has no separate mesh in this atlas. The muscle’s source surfaces do not independently validate precise attachment boundaries.",
+        "box": {
+          "x": 44.6015625,
+          "y": 376.296875,
+          "width": 247.3984375,
+          "height": 185.359375,
+          "top": 376.296875,
+          "right": 292,
+          "bottom": 561.65625,
+          "left": 44.6015625
+        },
+        "style": {
+          "display": "block",
+          "fontSize": "14px",
+          "color": "rgb(231, 238, 236)",
+          "background": "rgb(33, 48, 56)"
+        },
+        "html": "<section class=\"coverage-note\" aria-labelledby=\"coverage-heading\"><h3 id=\"coverage-heading\">Model coverage</h3><p>The flexor retinaculum is named as a typical attachment but has no separate mesh in this atlas. The muscle’s source surfaces do not independently validate precise attachment boundaries.</p></section>"
+      },
+      "references": [
+        {
+          "text": "UAMS · Abductor hallucis location and action ",
+          "href": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+          "box": {
+            "x": 44.6015625,
+            "y": 321.140625,
+            "width": 247.3984375,
+            "height": 37.1875,
+            "top": 321.140625,
+            "right": 292,
+            "bottom": 358.328125,
+            "left": 44.6015625
+          },
+          "fontSize": "12px",
+          "scrollWidth": 247,
+          "clientWidth": 247
+        },
+        {
+          "text": "Loyola LUMEN · Abductor hallucis attachments and function ",
+          "href": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/abhf.htm",
+          "box": {
+            "x": 44.6015625,
+            "y": 368.328125,
+            "width": 247.3984375,
+            "height": 37.1875,
+            "top": 368.328125,
+            "right": 292,
+            "bottom": 405.515625,
+            "left": 44.6015625
+          },
+          "fontSize": "12px",
+          "scrollWidth": 247,
+          "clientWidth": 247
+        },
+        {
+          "text": "NCBI Bookshelf · Foot muscles ",
+          "href": "https://www.ncbi.nlm.nih.gov/books/NBK539705/",
+          "box": {
+            "x": 44.6015625,
+            "y": 415.515625,
+            "width": 247.3984375,
+            "height": 18.59375,
+            "top": 415.515625,
+            "right": 292,
+            "bottom": 434.109375,
+            "left": 44.6015625
+          },
+          "fontSize": "12px",
+          "scrollWidth": 247,
+          "clientWidth": 247
+        }
+      ],
+      "focus": {
+        "text": "UAMS · Abductor hallucis location and action ",
+        "tag": "A",
+        "inAnatomyReferences": true,
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "offset": "3px",
+        "box": {
+          "x": 44.6015625,
+          "y": 321.140625,
+          "width": 247.3984375,
+          "height": 37.1875,
+          "top": 321.140625,
+          "right": 292,
+          "bottom": 358.328125,
+          "left": 44.6015625
+        }
+      },
+      "bounds": {
+        "documentWidth": 320,
+        "clientWidth": 320,
+        "detailWidth": 283,
+        "detailScrollWidth": 283,
+        "detailHeight": 444,
+        "detailScrollHeight": 1558,
+        "detailBox": {
+          "x": 26.6015625,
+          "y": 118,
+          "width": 293.3984375,
+          "height": 443.5,
+          "top": 118,
+          "right": 320,
+          "bottom": 561.5,
+          "left": 26.6015625
+        },
+        "explodeDisplay": "grid",
+        "explodeHeight": 77
+      }
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "id": "extensor_digitorum_brevis",
+      "modelStatus": "Z-Anatomy · CC BY-SA 4.0",
+      "coverage": {
+        "text": "Model coverageExtensor hallucis brevis and the long toe-extensor tendon are separate selections. Fine extensor expansions are not separately selectable, and complete extensor-hood anatomy has not been established in these source surfaces.",
+        "box": {
+          "x": 44.6015625,
+          "y": 329.8125,
+          "width": 247.3984375,
+          "height": 231.546875,
+          "top": 329.8125,
+          "right": 292,
+          "bottom": 561.359375,
+          "left": 44.6015625
+        },
+        "style": {
+          "display": "block",
+          "fontSize": "14px",
+          "color": "rgb(231, 238, 236)",
+          "background": "rgb(33, 48, 56)"
+        },
+        "html": "<section class=\"coverage-note\" aria-labelledby=\"coverage-heading\"><h3 id=\"coverage-heading\">Model coverage</h3><p>Extensor hallucis brevis and the long toe-extensor tendon are separate selections. Fine extensor expansions are not separately selectable, and complete extensor-hood anatomy has not been established in these source surfaces.</p></section>"
+      },
+      "references": [
+        {
+          "text": "Texas Tech · Foot anatomy: separate EDB and EHB entries ",
+          "href": "https://anatomy.ttuhscep.edu/musculoskeletal_system/leg_tables.html",
+          "box": {
+            "x": 44.6015625,
+            "y": 321.375,
+            "width": 247.3984375,
+            "height": 37.1875,
+            "top": 321.375,
+            "right": 292,
+            "bottom": 358.5625,
+            "left": 44.6015625
+          },
+          "fontSize": "12px",
+          "scrollWidth": 247,
+          "clientWidth": 247
+        },
+        {
+          "text": "UAMS · Lower-limb muscles and the EDB/EHB naming convention ",
+          "href": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+          "box": {
+            "x": 44.6015625,
+            "y": 368.5625,
+            "width": 247.3984375,
+            "height": 37.1875,
+            "top": 368.5625,
+            "right": 292,
+            "bottom": 405.75,
+            "left": 44.6015625
+          },
+          "fontSize": "12px",
+          "scrollWidth": 247,
+          "clientWidth": 247
+        }
+      ],
+      "focus": {
+        "text": "Texas Tech · Foot anatomy: separate EDB and EHB entries ",
+        "tag": "A",
+        "inAnatomyReferences": true,
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "offset": "3px",
+        "box": {
+          "x": 44.6015625,
+          "y": 321.375,
+          "width": 247.3984375,
+          "height": 37.1875,
+          "top": 321.375,
+          "right": 292,
+          "bottom": 358.5625,
+          "left": 44.6015625
+        }
+      },
+      "bounds": {
+        "documentWidth": 320,
+        "clientWidth": 320,
+        "detailWidth": 283,
+        "detailScrollWidth": 283,
+        "detailHeight": 444,
+        "detailScrollHeight": 1490,
+        "detailBox": {
+          "x": 26.6015625,
+          "y": 118,
+          "width": 293.3984375,
+          "height": 443.5,
+          "top": 118,
+          "right": 320,
+          "bottom": 561.5,
+          "left": 26.6015625
+        },
+        "explodeDisplay": "grid",
+        "explodeHeight": 77
+      }
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "id": "foot_lumbricals",
+      "modelStatus": "Z-Anatomy · CC BY-SA 4.0",
+      "coverage": {
+        "text": "Model coverageThe source object “Lumbrical muscles of foot.r” contains one connected component and does not demonstrate the full four-lumbrical arrangement. Individual muscle identity and fine digital attachments remain unverified; one connected component does not identify a particular lumbrical.",
+        "box": {
+          "x": 44.6015625,
+          "y": 306.8125,
+          "width": 247.3984375,
+          "height": 254.640625,
+          "top": 306.8125,
+          "right": 292,
+          "bottom": 561.453125,
+          "left": 44.6015625
+        },
+        "style": {
+          "display": "block",
+          "fontSize": "14px",
+          "color": "rgb(231, 238, 236)",
+          "background": "rgb(33, 48, 56)"
+        },
+        "html": "<section class=\"coverage-note\" aria-labelledby=\"coverage-heading\"><h3 id=\"coverage-heading\">Model coverage</h3><p>The source object “Lumbrical muscles of foot.r” contains one connected component and does not demonstrate the full four-lumbrical arrangement. Individual muscle identity and fine digital attachments remain unverified; one connected component does not identify a particular lumbrical.</p></section>"
+      },
+      "references": [
+        {
+          "text": "Oukouchi et al. · Lumbrical and interosseous insertions in 25 feet ",
+          "href": "https://www.jstage.jst.go.jp/article/ofaj1936/69/2-3/69_77/_article/-char/en",
+          "box": {
+            "x": 44.6015625,
+            "y": 321.0625,
+            "width": 247.3984375,
+            "height": 37.1875,
+            "top": 321.0625,
+            "right": 292,
+            "bottom": 358.25,
+            "left": 44.6015625
+          },
+          "fontSize": "12px",
+          "scrollWidth": 247,
+          "clientWidth": 247
+        },
+        {
+          "text": "UAMS · Lumbrical attachments and toe-joint actions ",
+          "href": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-lower-limb/",
+          "box": {
+            "x": 44.6015625,
+            "y": 368.25,
+            "width": 247.3984375,
+            "height": 37.1875,
+            "top": 368.25,
+            "right": 292,
+            "bottom": 405.4375,
+            "left": 44.6015625
+          },
+          "fontSize": "12px",
+          "scrollWidth": 247,
+          "clientWidth": 247
+        },
+        {
+          "text": "Chandrupatla et al. · Normal four-lumbrical arrangement in anatomical background ",
+          "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10231165/",
+          "box": {
+            "x": 44.6015625,
+            "y": 415.4375,
+            "width": 247.3984375,
+            "height": 55.78125,
+            "top": 415.4375,
+            "right": 292,
+            "bottom": 471.21875,
+            "left": 44.6015625
+          },
+          "fontSize": "12px",
+          "scrollWidth": 247,
+          "clientWidth": 247
+        }
+      ],
+      "focus": {
+        "text": "Oukouchi et al. · Lumbrical and interosseous insertions in 25 feet ",
+        "tag": "A",
+        "inAnatomyReferences": true,
+        "outline": "rgb(168, 230, 212) solid 2px",
+        "offset": "3px",
+        "box": {
+          "x": 44.6015625,
+          "y": 321.0625,
+          "width": 247.3984375,
+          "height": 37.1875,
+          "top": 321.0625,
+          "right": 292,
+          "bottom": 358.25,
+          "left": 44.6015625
+        }
+      },
+      "bounds": {
+        "documentWidth": 320,
+        "clientWidth": 320,
+        "detailWidth": 283,
+        "detailScrollWidth": 283,
+        "detailHeight": 444,
+        "detailScrollHeight": 1602,
+        "detailBox": {
+          "x": 26.6015625,
+          "y": 118,
+          "width": 293.3984375,
+          "height": 443.5,
+          "top": 118,
+          "right": 320,
+          "bottom": 561.5,
+          "left": 26.6015625
+        },
+        "explodeDisplay": "grid",
+        "explodeHeight": 77
+      }
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,2836 @@
+{
+  "date": "2026-11-05",
+  "baselineGlb": "8572097f72f70b541ffd1dbf475d288efded3874abe42681950e19c9765e9e49",
+  "currentGlb": "a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda",
+  "originalMeshes": 94,
+  "currentMeshes": 94,
+  "allOriginalDecodedArraysAndTransformsIdentical": true,
+  "sourceIdentifiersAndProvenanceUnchanged": true,
+  "protectedFiles": {
+    "src/landmarks.json": "65e84c8f3b3a58ba7e29a8c54c63f06a6a36a75055137d4d5a850cac3fe7fc12",
+    "src/conditions.ts": "fa8df6288bbbcb343432ef120c27f794b0496b5fbe1ecd43dddb0cd539f5e399",
+    "public/models/partition-audit.json": "8c9342b5f9abaa36230a4d5a59ddeaeafef28e0c6304fc2148b8848a6430d51d"
+  },
+  "meshes": {
+    "abductor_hallucis": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "6a44f34b4d86a03296312c221545fadf37b1ed7e84f4f2001f0257f56c8a0da6",
+          "points": 921,
+          "triangles": 1687,
+          "indicesSha256": "fa1828cef1ef3b083282a53c296cfabce348f517404017fd502b5ed7800943bc",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 2763,
+              "sha256": "ae18497cd03a80da9ad27895ddcbbd33bfcfe64797b05795fee04abbf9f711c8"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 2763,
+              "sha256": "38a8338f7c8f59b60f94c1c098e63410beaabb22fd27a778bf6df81510ac67f3"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 2763,
+              "sha256": "811ce839052611c344a70b18aef562e0c835fdeda55c79408a8ce1f3d7820390"
+            }
+          }
+        }
+      ]
+    },
+    "achilles": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "ad2e3530810631f34139eba4f4bd64c2b85f9e7ab12e5f60c1dd80338644fd0c",
+          "points": 2194,
+          "triangles": 4377,
+          "indicesSha256": "dd73916f65ba3b09ccc72e0cf5ea5a2ef480056a2ac9ab2e8172518ab2a7d004",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 6582,
+              "sha256": "bc9e10fac7367342003fa9e3bf591842b6260e7cbc0b0297c8ce0697c521c3bb"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 6582,
+              "sha256": "0ea9291c27ddeb6bc17121ebc1531173f7dc6c20bcb58890b88d5b3558a0a1e2"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 6582,
+              "sha256": "749421e71399cf52e526a73b1bdef5d692d278a0a0646c7988037cec9a832444"
+            }
+          }
+        }
+      ]
+    },
+    "anterior_compartment": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "3479624d947bf4b4eaa5db6db48b5c60aa57e501685b5aeb079468f1b1a92390",
+          "points": 101,
+          "triangles": 198,
+          "indicesSha256": "838e1d582e689f01170c78644c12d0bce9253b2b428df1947a865ad2e4da61d0",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 303,
+              "sha256": "161473aafef3b1a9b0b50db07a34415a2dad9dd7bba8b2a8c7086f422074efb5"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 303,
+              "sha256": "667d8d5c206c6f83cbb80e2b5597d254d50bb08314a2a5521ed12f1bf53c4466"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 303,
+              "sha256": "037c4c3f936b6d7f59e460b0a3090e187049dbbfe9a9810b3f9ce76eaf86f5af"
+            }
+          }
+        }
+      ]
+    },
+    "anterior_septum": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "b7c4307797fe7323f0ea369f0c7eed47e9fd8bce84c7373dc2acad0f2995109c",
+          "points": 155,
+          "triangles": 208,
+          "indicesSha256": "163249aa6f19a3274de5e491d65430eaeedb4e111629fdd1d6982eacc51b2e1f",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 465,
+              "sha256": "fb4985240115e9be58badf0ea9ccf5004757e8c181d95c3223f0d8865ae65992"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 465,
+              "sha256": "986d77a4cf9c9cf03f274f1c9493ccd3f02261001f222fedbe2b4c4ae8d07b7f"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 465,
+              "sha256": "96d882c269641d9c10c6e5431ff12059671fd7eb220c7b230d19f8f8979cded9"
+            }
+          }
+        }
+      ]
+    },
+    "atfl": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "6b2eb7c758dfbbb71b20df69699a0098eb8d2f60ca0e2df4ddbd410735d4128a",
+          "points": 18,
+          "triangles": 32,
+          "indicesSha256": "86d6fc26a590ed3015526303019b4e80d40d0d33bd5a7ff37082a3f4a057b3ed",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 54,
+              "sha256": "7762eb96783306928e9555e09ce833e0d4ea04b93765a586e8e187a2aeb777c9"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 54,
+              "sha256": "2c84d8135d5ce53f6628840189a6ee49c63b6d71b3f5beea06c42355aba5a0bc"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 54,
+              "sha256": "76e071ba8a602d642fc3e5de843178100d29c692245bea12108be363b3e461b9"
+            }
+          }
+        }
+      ]
+    },
+    "calcaneus": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "599f52d74b8cdcd31c863bea51fc5ef71bfd37a608d79ba9dc325dc74589fa49",
+          "points": 808,
+          "triangles": 1448,
+          "indicesSha256": "dbff2093257344891089522d1b507d565099bd65ac436957ae520177dc3035ef",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 2424,
+              "sha256": "684243d809ec446aa78eed6ba518869b76c4abac1bb17502f5935a67d59c8afd"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 2424,
+              "sha256": "8f6d1ae649c6b829d24680e8ecf9587d2f289080e6c527bd44af2d079a6407e5"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 2424,
+              "sha256": "76c89c116dce7d1a2f91a43a6c101765f0c4465124cb634dfd7fd9416d64ff3c"
+            }
+          }
+        }
+      ]
+    },
+    "cfl": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "2a73f53518624342b88c2ad43d375340d9a58350f957d6869714cbea952ab684",
+          "points": 18,
+          "triangles": 32,
+          "indicesSha256": "86d6fc26a590ed3015526303019b4e80d40d0d33bd5a7ff37082a3f4a057b3ed",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 54,
+              "sha256": "ceba3f6dbee3f82e4a1448bbda21841ebfad712d8070fffdf2fe6b7251060992"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 54,
+              "sha256": "a996505856950afc19e30c30646fe0088ebda76172ed3c3ef3edf97c6c184102"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 54,
+              "sha256": "76e071ba8a602d642fc3e5de843178100d29c692245bea12108be363b3e461b9"
+            }
+          }
+        }
+      ]
+    },
+    "common_fibular_nerve": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "8d1abd4d8ad83c7135a752f17ef33f9e080bb2d911c4bd26d40b737c08a9ce02",
+          "points": 1020,
+          "triangles": 2016,
+          "indicesSha256": "41176ec4957a9335d2ac1179ce55bc77a833e43676ed61f96fc82a0cdc8bd3f7",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 3060,
+              "sha256": "6a3d5d83101b354f9b5e223ba99cffbdcd9c80ddcc53fc7d3bdd6fbe36373f84"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 3060,
+              "sha256": "0490592e40687f6f09a1ef2e5a79c0ff8c5869547c167911c214316ecf979b82"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 3060,
+              "sha256": "44e9dc38cf9e7009deb2f7df4792f6794998566b81cd70a68d026a29a439e1e6"
+            }
+          }
+        }
+      ]
+    },
+    "crural_fascia": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "ea0b7b2ecb0568e4ce20247e462b6b47dcf5382a3dbbbb1735cb58e25eae4650",
+          "points": 5611,
+          "triangles": 10875,
+          "indicesSha256": "c5b6b8d42d515c91b78ff67019e1004b6c975727b78bcba97b22648c8baca64c",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 16833,
+              "sha256": "63ff335d9f670b6da884a65bc5faa04be2215ae0fa0bca83442d7bf309bc05b4"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 16833,
+              "sha256": "6b423546eb68f7132103af4bf21fa610a2e9ec3e3552676b12fab7e10e2e5434"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 16833,
+              "sha256": "8258aa027561ae44ae7020c96d3437e2c578daf6f4286a11b0ca9a09079ec587"
+            }
+          }
+        }
+      ]
+    },
+    "cuboid": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "6eea2564e7a4bd9dd29e9aa6a37d21a662c0da726381b8f781b34fc47ad48284",
+          "points": 569,
+          "triangles": 998,
+          "indicesSha256": "8790edf67a987f761a78250b28604ea077ce1409319e5da95676fd42fb7cfd44",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 1707,
+              "sha256": "3d54fd59ceb3f091c340e2e7c7893ff51e40a3ab0b4df809a986fcf1482c2716"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 1707,
+              "sha256": "c1eea8b65fcfbc3e7ba87201b50b72589b06bf723a41a0ecb0f790b0ea9de730"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 1707,
+              "sha256": "8fb28c82b18ad406ed7934b34e4578f86db07ea2732089131169d7e6c9af1cd9"
+            }
+          }
+        }
+      ]
+    },
+    "deep_anterior_tibiotalar": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "7c5010d5d131a087b36623e0bca47174bb13a452690a8b2174830c258ea7e378",
+          "points": 30,
+          "triangles": 56,
+          "indicesSha256": "3fc4b8168210043d424e5cc21a24c82a97b21f3f08f11dc5da49cc0498f651cc",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 90,
+              "sha256": "63f23757b67c17015fbff13d286bf353f51c7d22cc1f738663102415d50c2ad8"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 90,
+              "sha256": "b0d9219d2e0f36a9e694afa97f7760806de7977384bbb7bf9025cc67a6348fe0"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 90,
+              "sha256": "32d8de8a9453a4277e0435f4a4907822a2d2bbcebb4f1ca2a401a8c88c707167"
+            }
+          }
+        }
+      ]
+    },
+    "deep_posterior_compartment": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "4bb82cbbaf86e3c5caf41dfb5119e90bf4ec76622c5a98457319781a04acc4f9",
+          "points": 110,
+          "triangles": 216,
+          "indicesSha256": "c4850217bd705e3f3234572c5086a9bf572fb7a13172fad2dabfac4353f69e98",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 330,
+              "sha256": "1350b03f73f00a61fa30c57ccb8f701b1823f1be76dc56ecf05ef07e5f5898ca"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 330,
+              "sha256": "127be9dc6240498f2294186eca561cd2a9e6b82cf0cd4ce7f93a4ba6aa9679fc"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 330,
+              "sha256": "4e7654b9329bf45d8e540f7ca8a36400124edc3dba86c16deec051982101c83b"
+            }
+          }
+        }
+      ]
+    },
+    "deltoid": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "12ed6fb16e02c20afe55cd3f3f1e5e0f0a3dd0608c83324d4017f2c91bb05c4a",
+          "points": 150,
+          "triangles": 288,
+          "indicesSha256": "8a8b00204ef8847b6320d81591cdc60a5e0d61b1215f887c1f4a26bd930e29d5",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 450,
+              "sha256": "96d131767b6d301e295d034e8ab4a033ca214b789b0926e48faf70cbd682f66a"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 450,
+              "sha256": "5848b1ab9800d6bb77b328fffb6c90ac2f5634693889e1506f4e0abf2755f227"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 450,
+              "sha256": "4f127fa2a9afac4ab3181ab188f669b4ec1b935e419fe537e96cecd0acd951c3"
+            }
+          }
+        }
+      ]
+    },
+    "edl_sheath": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "c3f5ba228c15635c6489f04d1de1607867803401dd51d61035bcb4ccba4fd615",
+          "points": 1034,
+          "triangles": 2064,
+          "indicesSha256": "44da9983049f6c482e3bbd9998052218736f59c70da99ad578f4f8be7b7bf4d7",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 3102,
+              "sha256": "0b3b1933521dbed07b35987657cd2d50f6c833898cb78ae6c3bd42e015c2cabf"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 3102,
+              "sha256": "99cc6c80aa07e64fd93719614ac7dd212f3d10bdc4c917d161432035e6677d16"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 3102,
+              "sha256": "75524b6b02d90f2917aececab3674487a7c45759026a449e27fdcb207513089e"
+            }
+          }
+        }
+      ]
+    },
+    "edl_tendon": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "fecb74de6f063d7be9c903c05efbbcafe2f0f0d23fef7bee123771cc3cb40389",
+          "points": 2892,
+          "triangles": 5638,
+          "indicesSha256": "3a7ddc4e8d392e52577c103e9d2c96cf2b35f3b27e84c0d555954e5798a473f9",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 8676,
+              "sha256": "5b1cc62a414e14435649bb0095b28da3d6572351ec99e8179a0db93362c418c0"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 8676,
+              "sha256": "f6275df2c038392ed6d47f59bd452088587cb0fa54764a302f0ede916a68501f"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 8676,
+              "sha256": "eae5cde1a5c9af5b7f938a9f96d8354dbb92946c5febfce0ff9a4c02c147806d"
+            }
+          }
+        }
+      ]
+    },
+    "ehl_sheath": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "136481b69d8740e00a32c428daa4d32507da727d3d28815f63a27f2f48a4baeb",
+          "points": 298,
+          "triangles": 592,
+          "indicesSha256": "a974cfc32b11e3db16946a557c18ade645d11d8b34d701a9e12d158e5ef061c0",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 894,
+              "sha256": "10b75e006752c87d1af598337412f78b95772f10b9debd589d6ec713b41bb260"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 894,
+              "sha256": "804a0f5bfcdbd2636c664c766c8615abec5242802e1a09af53e01a1d54b09ac1"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 894,
+              "sha256": "3b20584a62f5d2c4775c40553301937f6c4d9f139c3f4e5f2507dd1f10d4dde5"
+            }
+          }
+        }
+      ]
+    },
+    "ehl_tendon": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "32bbfa05ab0acdcbb6d821c19d91fe0deb7929c87c405430d87bd470d6290a3d",
+          "points": 531,
+          "triangles": 1041,
+          "indicesSha256": "564f0b0dfb6caeb6d5db57b092985918fda087bfbfb38d20e56070a0969028f4",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 1593,
+              "sha256": "101ea2850d6971acc4a1375dd356c4e591c9d9eb5fc957eb94d5f38ae6675dc7"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 1593,
+              "sha256": "ee08944118c5941181007b591c541d62924c8b04bdc9b16063186f5fb10856ee"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 1593,
+              "sha256": "934073f2714fbecf3288fa80e569eee5aabbf58ecc6e4b43644f0d7cc6d06f8f"
+            }
+          }
+        }
+      ]
+    },
+    "extensor_digitorum_brevis": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "13dc7330960ae9f5363282bb60579fe986725ac687504f0d884f5e7f9b71afbd",
+          "points": 1780,
+          "triangles": 3184,
+          "indicesSha256": "b5e4eb073b00761016c07be2c595306de11b34b383024af89befdd9ccde14f21",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 5340,
+              "sha256": "10d88a42ed75ad0fa42c7a513bf8bd6862b0a9b6e83be7e2fbf099316fe9d68d"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 5340,
+              "sha256": "2bbc84aa47d1219289526cbdcd356f0e1ef0d9a2901b089927ddf7fd36ca31ff"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 5340,
+              "sha256": "a262d3d9d74834f23a1553671c350653f37a6d4547e57ddbf42bc71202164cf1"
+            }
+          }
+        }
+      ]
+    },
+    "extensor_digitorum_longus": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "b4700fe5c4e39de4a6f826955dd88f6cdb4905e6461eae97c69621828a7a7c43",
+          "points": 1371,
+          "triangles": 2722,
+          "indicesSha256": "893a38a08dd53d59658adb64f57ac18c83247dd8968bf4b93b9d58a83c193275",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 4113,
+              "sha256": "5342e0ab24a70766af60ad13607ad08a65111229306385fd671741a5f47043e0"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 4113,
+              "sha256": "08298796695475d0b0da47b1001db2439b8c36078d26f743bf55f0f1c91df411"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 4113,
+              "sha256": "a2e59d9ebd6d32a0bbe5472d9c3848e4626e8c1fe6ebc6edc28be2c5b0da4086"
+            }
+          }
+        }
+      ]
+    },
+    "extensor_hallucis_brevis": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "99465edbf8a9c6615c6dbb044b1a68371048bf463f990ea97af91e3c9000d2f5",
+          "points": 573,
+          "triangles": 1118,
+          "indicesSha256": "295f8bf41afabfaa7bdf2bc9ef0f965f87a38a4902f1406394845d172327d738",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 1719,
+              "sha256": "5d6b6c41271af74bade8f2f191c15a3eaaa5b12f23535442374ab788d5c40759"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 1719,
+              "sha256": "9e20e6b0c0b1efbc65e872b013a0f375c4240a60cb4d4b3c40925dd9574f6ffd"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 1719,
+              "sha256": "c36c44f96a0efabbdadf72768c97da24da1fbb4d32036eac4b56ac6448221778"
+            }
+          }
+        }
+      ]
+    },
+    "extensor_hallucis_longus": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "8131c8c4dc9c01fb0959e5d2e1612450c17871e27ae661c991f164f57ddfe2dc",
+          "points": 671,
+          "triangles": 1321,
+          "indicesSha256": "c65d956a98b7a072618ea116e35effb65634edb31e2c2a82cc8c5a9048fa5269",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 2013,
+              "sha256": "8f296627eb82be20bf1459b2445cad66452f2b445c3c17129ae892bca64f3c45"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 2013,
+              "sha256": "dd8645a0d710bcb3b9e705d82586d01336f01455e665fa82bb644fd9b272b5d2"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 2013,
+              "sha256": "a444dcb5293b2aaaef57a2a7fcfb4a59a49bb5c60246e62dbe9dfe5909805b00"
+            }
+          }
+        }
+      ]
+    },
+    "fb_tendon": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "37b54dda9293e7b78a4d45dd6579cdb0ccf70d4b20b88d623b48a9137177888d",
+          "points": 617,
+          "triangles": 1212,
+          "indicesSha256": "fa8a5a33d8c11f9bae38a052cec47accafadfad63db9173bee19cf185f382055",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 1851,
+              "sha256": "0a649f472649102055f09a4c7d4e907188b384d509de51e2b9fd7bbe30a4c4ff"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 1851,
+              "sha256": "0ba664b1edcee43b781cc070751c65542259ab5d3b8fc9295f3c03d2de5fc68f"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 1851,
+              "sha256": "9242f5c7fb677d0d7b1090107df529c391f30c65613cdecdb4cbc584f6522133"
+            }
+          }
+        }
+      ]
+    },
+    "fdl_sheath": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "feaa63bfea9e44d7b6d76897a1fa73848477d231f431a6bc19e44262235b8229",
+          "points": 130,
+          "triangles": 256,
+          "indicesSha256": "9e4551c4c32e8d7215dc7c4fbaf0563b06b4768520bde18f13590e453fbcd039",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 390,
+              "sha256": "7be1bb9dac86a3fd9883e080fb3ee93eb3f82be0cd8bef4e9109a66cc48b7bd5"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 390,
+              "sha256": "a82ba12e61f311f2b45aa29fcbc1d037004ce9023e64834d997d040b31b083d4"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 390,
+              "sha256": "69d4055692b15f18f64f18966a7506b736127796b186ccdb69b0c2aa608259c3"
+            }
+          }
+        }
+      ]
+    },
+    "fdl_tendon": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "c175b6547a26f8278aa64a69cb1e22152578fe95d6b9ed5c88b152981c2ff17c",
+          "points": 1979,
+          "triangles": 3922,
+          "indicesSha256": "3a173894689cdc35e61156520af2394eab4137243870b99ae267810391cd928c",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 5937,
+              "sha256": "6cd0bd9b5a5f7faca54c50f81b0585cea102deeffa8079a2c7188e56f952eb08"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 5937,
+              "sha256": "295bf2b2aec6392463b9a58c0c7cecb3f693f3b46ccdc8a614f1fc87acd51a4b"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 5937,
+              "sha256": "7419c3427789a9384130b979771a86a458300094e619230a6e3939509963d282"
+            }
+          }
+        }
+      ]
+    },
+    "femur_distal": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "b6d0fb310a02d471a051087a32a980a044b0d4aaa5ba42294562d1fb2549e5dc",
+          "points": 1005,
+          "triangles": 1808,
+          "indicesSha256": "9d171110e973b27ef98d06866e0ba94ce0882ea3acb6a58421506584f8e098f2",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 3015,
+              "sha256": "a430dd8fa78a38e9057e5a54870a42a0db3f747a03cc6d8770dc78bb94fd4827"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 3015,
+              "sha256": "ff5dd6b8432c48a87c7bee922ccd914e0ecc44dcf807dc1448739e6eaba36fe0"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 3015,
+              "sha256": "ed19cbf329049c091d8830d89a05e6ec1fdf56fd8c2d11e5a0d1c9fe3ced8350"
+            }
+          }
+        }
+      ]
+    },
+    "fhl_sheath": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "b509e6bbb4b97d472dd9ef2aa9cbbb160975952136c23197658fd9b3cbc1d196",
+          "points": 866,
+          "triangles": 1728,
+          "indicesSha256": "8aae72a2f70c537d1a9b4da0d2527cd04e0e54408f2fa45e32759605bb47fc2f",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 2598,
+              "sha256": "af74310b0d0ba96364d17703521dd473769d7955144fbbf04288ae7ee0fbe096"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 2598,
+              "sha256": "1486ce8913bd9d0c3bbcc6d0308743128303975e0bb12d6d40a6ed345c45f49d"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 2598,
+              "sha256": "16f51a66edb1de316a32d1ffc8668871b8638faebaf219715dd2487c9ce77c9d"
+            }
+          }
+        }
+      ]
+    },
+    "fhl_tendon": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "778aed1051f428083f5727a3fa585b30c5cece2ae61cd0a736abc718979e2a47",
+          "points": 1081,
+          "triangles": 2124,
+          "indicesSha256": "9449997b675e777508019f47dcd5a7e47ec2793d1aff02eba01e6624e183f03d",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 3243,
+              "sha256": "ef3d60fe0d8147cf9c5fd19958033d690498e5805072ebee09bd0577f9d87cfd"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 3243,
+              "sha256": "0e56526e0f88c59ff7b5491205deafdcf531db890d71a4c430e67e2347590d92"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 3243,
+              "sha256": "c1810e52501789c420914c6079e0c8753cb5ff7f7e26a45bfc196058bce76b07"
+            }
+          }
+        }
+      ]
+    },
+    "fibula": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "1e587a522da16500fcca2d9913417aace87dc543f15784a02338a75b9afe0e5a",
+          "points": 666,
+          "triangles": 1264,
+          "indicesSha256": "1d2b364c7e557cfcae80d091c78f15e1e2f7175fef35e09aef7dc6e571fcde2b",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 1998,
+              "sha256": "652014f0e22c6dc88d7ef13914ca4e0346b43ef7496a510854c106880d54be5f"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 1998,
+              "sha256": "15ec733bad8d8c6a1682bda898f0254a97b62f998b4c7d65c4de8a18b4e9886b"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 1998,
+              "sha256": "7137c3fc959a370dd4c180b0ead2a5138c7e35eb3256cd0963d426bb8fb440b0"
+            }
+          }
+        }
+      ]
+    },
+    "fibular_sheath": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "27afc1d54de02f2042cc10ce0cd99912da98619889f724d5f92c807c053dadb7",
+          "points": 770,
+          "triangles": 1536,
+          "indicesSha256": "83d03f9cd6da36bbc013de82268b39da89df40591eb0c39fc7cf88e2ca6cd63c",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 2310,
+              "sha256": "812c1c3afe2b40835fc4edf980ca1d9eebcef6ae8354bcb97f30ac0fef2b5eb2"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 2310,
+              "sha256": "7e9ca23c497f6522d1941857dcaa1c5f47cceee4b98a02643d6b8db577d1e410"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 2310,
+              "sha256": "a409cd7d5e1c4faea102eb55ad0f8cc12d73402f8d4fe6414f22c3cd52f19b68"
+            }
+          }
+        }
+      ]
+    },
+    "fibularis_brevis": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "65c1a931769a86565642091b4894f2a6ecc5b31e1fe59d63e59112194aa086de",
+          "points": 1130,
+          "triangles": 2234,
+          "indicesSha256": "1b9fcbbf475aa522f9ffce26e472f01dac859fa0f6d8ad991b883af29bb936c9",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 3390,
+              "sha256": "11770da78134fa7736d5278e0562aab6923187da17cdc66d2f272c97d029f1df"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 3390,
+              "sha256": "6bfc1ecbdbdfaf80c01b99431c286754e4362a09535101839a98d298caf3c357"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 3390,
+              "sha256": "7c3c6bb379995a8ea35e0fc60fafc9742b7556559b6351df1b0309a076ab37ba"
+            }
+          }
+        }
+      ]
+    },
+    "fibularis_longus": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "d2d9703b8a24baf60db497b5560b8e1f83759739b57430b387d7d07fb63c89f7",
+          "points": 1769,
+          "triangles": 3557,
+          "indicesSha256": "ed5d2bed46676512ed6a0880d6a24be256abb77add9d380b37a3bc9e472e3d52",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 5307,
+              "sha256": "531dd6a50442c2b264ba9a8c4dbf1401378ac2662538b2952d5300bbb9930946"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 5307,
+              "sha256": "e0bc785bd04ff7f793ada285844341d775ef345f438a47cfecb6c88efece045b"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 5307,
+              "sha256": "6a89d334bfd88e44a5e8f31021bff266938861279c83a2f6d5c7f55fbec521c3"
+            }
+          }
+        }
+      ]
+    },
+    "fibularis_tertius": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "0d6c8c71d22f77b7e905c9421a93e67871b77a7d87169d78828102841595a2ba",
+          "points": 309,
+          "triangles": 586,
+          "indicesSha256": "b6eb74c68f626ecfda4ef87661a4513d16382bbde44218bf3131f7d4e2197af2",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 927,
+              "sha256": "1659bfd591ad1bd14121e6110e923ccf219ce16b3746770f32e5c4746f67f290"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 927,
+              "sha256": "e4660067d9771c57f5cd100c6d3ae23807b6bc52c3138ddedbbd8d4858108c91"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 927,
+              "sha256": "3bfd9002b318919a85120c876c0e8ec3250984b1ce97426dc99a261ce0d38b58"
+            }
+          }
+        }
+      ]
+    },
+    "fl_tendon": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "a83fdc3f0ebac20ad36c75b9db2d6be965a07eb4e2f6027948b188993efc847c",
+          "points": 993,
+          "triangles": 1965,
+          "indicesSha256": "1912e842da2268f6836ffd2f689df760f466073a42f1056a234b4468434aefa5",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 2979,
+              "sha256": "538e9bd2367690558ca971c7b7df6b1e1423746e678ed95c96b670f8a4e9c397"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 2979,
+              "sha256": "b35dd744eba87b8f56fa1ef6d801f63f5b699029882ee9cfb5a28f6441873c0b"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 2979,
+              "sha256": "93214b6ac68a1ad78ed967ffc87832dd7b044740c771ac4d7dea565ab9b4b982"
+            }
+          }
+        }
+      ]
+    },
+    "flexor_digitorum_brevis": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "158f2082333d5cd2b8a3ef69c89edcb7586f06fe9a9ad1070ec9d6cb0b595a15",
+          "points": 1739,
+          "triangles": 3224,
+          "indicesSha256": "de5cb42219b9006ee34033ebc12ae8f67f8c22f617ba699e01772b179ff8829e",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 5217,
+              "sha256": "ff6dabf3cf8948b15bcaa72d812ee3a2afde8d6856702f311058648a055e0316"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 5217,
+              "sha256": "f2012dc87d2a4756c88eb616e1b9d1fade8618e3b856a3bb29a5a2ddfbe185f8"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 5217,
+              "sha256": "cdcdc16c94a02c4551357a4dcd8e00cb9fe4ee82c9260efd9f38236624ae1433"
+            }
+          }
+        }
+      ]
+    },
+    "flexor_digitorum_longus": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "70a6a872a747db1a2312ba7812de2e370d5b06ffcef22aa13301ce909c8a78a5",
+          "points": 1475,
+          "triangles": 2914,
+          "indicesSha256": "5c79a2a5f0401468da9b55aa1ae8d1da6ab6f34814cad432f3ead4bc185064ef",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 4425,
+              "sha256": "824958202ff20c2eb6f9be1e33681852fdf7b3a994658549fb357d63059e5e3c"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 4425,
+              "sha256": "ff5d198ae134e4539dc33008d866709641d1933018b93487411c39e5fae4524e"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 4425,
+              "sha256": "8fe70776f3a2e917c3097efcd2943dc96c2d37d149579301ca78a6650789311d"
+            }
+          }
+        }
+      ]
+    },
+    "flexor_hallucis_longus": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "97753145c7032279630b4c6b0c1ff84aa92c5e22e122ebac3aae1e1dde64269a",
+          "points": 1896,
+          "triangles": 3754,
+          "indicesSha256": "33ad9d2d511c13fdaac1e2a83468761a772a7afbea0fa22ce1b77cf4f2927340",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 5688,
+              "sha256": "02b8148da657ca7adb9c6d108c50db629d2936e56d62ed1d4049fae64ab68719"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 5688,
+              "sha256": "ad27ad4321a9ce78767934cb52aee9da2774da451d07db1e3b1f4189b4569e49"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 5688,
+              "sha256": "2e7a55dbb29b9b94a4886b5121b10fed5fd2a66806802c848ced84a83a7fe7a5"
+            }
+          }
+        }
+      ]
+    },
+    "foot_interossei": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "aac67a58b41e0bbec0da875c3b0e97775fba2f3e568cbe79fe0a7e396d5117dd",
+          "points": 975,
+          "triangles": 1946,
+          "indicesSha256": "848b21811e00f5c3e95c2f0a8d1ae71a155bdd98f93e854c7e319ce0e4490ba5",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 2925,
+              "sha256": "cdc4435e6e50b4590e23a363b40dce7dcaf7518525158954d03abfa39c9da3ce"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 2925,
+              "sha256": "02218fb06c57b987411b5457961a15323ed63ec0331aae5a75b596e485175cc5"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 2925,
+              "sha256": "57932da39205f65b19ea99d44451a4846fa2c24402de5c9f34434cc13bc0564e"
+            }
+          }
+        }
+      ]
+    },
+    "foot_lumbricals": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "9ed40928c0ec8f499bcf30e0738217a19f533d8c10cad0e4ff93399a2b031937",
+          "points": 207,
+          "triangles": 418,
+          "indicesSha256": "7550c8743928de0aed0f9d73334cd819da8d65164e0310467745f1571062aba1",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 621,
+              "sha256": "b80d4ee5a2eb27d0fd187c5807a9f9c30f30a13d83c30e582bb1d8eb83925ced"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 621,
+              "sha256": "65cda8c0dcf512f5f4b9fdd7030ecc7e4b56c6ed20567216e8e7f0a0c062d14e"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 621,
+              "sha256": "174ee4963c90df65d01bd0547fb535c0e27b4816201f7ee50dd2f50e922cc92b"
+            }
+          }
+        }
+      ]
+    },
+    "gastrocnemius_lateral": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "3712ecf9de6f79fb4dffa6045adf9c88ff4ac87c7862da3ccdb61dac5d3ef9fa",
+          "points": 2535,
+          "triangles": 4908,
+          "indicesSha256": "240bf8e4b381ed7179ee768680bfd6693d6f2d115e918267356e4d9186cc9632",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 7605,
+              "sha256": "cff78e85afac61118eec0f990a306eb08022c0932083ebfd22caf8e841f6782d"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 7605,
+              "sha256": "728d0fbc7bdf009c1319f3478fcffa20604cc9675dee9ab047715dcf59fac7b2"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 7605,
+              "sha256": "715c21929701a78457e525ac08c03b8d56666173309c540a67cdfbf95df72541"
+            }
+          }
+        }
+      ]
+    },
+    "gastrocnemius_medial": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "9354143d7224738d2a006c604d00cac8d5f5911d276850d1373ab221369c78a9",
+          "points": 3329,
+          "triangles": 6460,
+          "indicesSha256": "f0dc3432b00d71258e12c1875ba2d1153d0ce8f0aad48c2197b68edb62226673",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 9987,
+              "sha256": "62ce2f21af8b40d6ca538a1e9d91ba3ffc6ec8d8195a79fab1492cd80f750f28"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 9987,
+              "sha256": "e959d76f4def60bd3ed6ec945514e746a2ad05d123869811bee734ea9e46b19d"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 9987,
+              "sha256": "64f33ca1843642806dfc6a1948ebf1b92ea3d596dc222d11563a17e11ee41337"
+            }
+          }
+        }
+      ]
+    },
+    "intermediate_cuneiform": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "e4426c26659ac8a74dea0f4278cbb09ded39cfd7837cbc46f4086b3a5cd378fe",
+          "points": 288,
+          "triangles": 444,
+          "indicesSha256": "c7d7bf2306125e82fc02f17871144056a9b9706015e73dbbc6b541632a26c9da",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 864,
+              "sha256": "4b28785291e4df6bb7ed02274e05c1f383c2cd550916a7feec8415bea7f828a6"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 864,
+              "sha256": "cdf4ad95e8e22e7aa0955e7f1d456790df77a16f55eb53117aadbbf43f3b09a5"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 864,
+              "sha256": "0db077a535d89009872fdd77d30046e205fd134ab233abdeed26cf4a855b2338"
+            }
+          }
+        }
+      ]
+    },
+    "interosseous_membrane": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "67433ca9f24d4d39ffe6747f972cc101bf30e79b2f9207ba2808e3edd135fa8e",
+          "points": 6321,
+          "triangles": 12642,
+          "indicesSha256": "a0482ed77d79c13d6d99fff15cadc2f069f93a486b6ef8a9f1a7391dd426eecd",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 18963,
+              "sha256": "81470e8e15dca7be1cd654e795ed385d7eec9f8b649cd2cb6f5a00682a7c55c1"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 18963,
+              "sha256": "6f8e0bec831622b70cd0a7073b60c65dec1d27eb102e47b104be9a46d7197db8"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 18963,
+              "sha256": "0345ebb88b5cfc13495eff604e2d785d51f779d7d89938ee637722a2c27fe24e"
+            }
+          }
+        }
+      ]
+    },
+    "knee_joint": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "8310f0400b8d89b8a1b6217b5495bb070a4127a1500d11d774794a21c364fdf6",
+          "points": 380,
+          "triangles": 752,
+          "indicesSha256": "5bb9f17e7f3c3cf4b921a44672995dc1904c8a22c1d7af850045316b479f4e9b",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 1140,
+              "sha256": "2794bd47a17c1993f3067c88e2bc189a7711195de636faed676c6de7abff9715"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 1140,
+              "sha256": "4edc1472b9db6986c2f6e47c843bd9a97d98ae467c7cde585868a7d44e119a43"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 1140,
+              "sha256": "3b3d407a95247a82eeee963c62c4c04a810b41316772aacf4fb21b985bb76524"
+            }
+          }
+        }
+      ]
+    },
+    "lateral_compartment": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "1464f502e9877979800c2f9f13ea3af61b2de1ac5412906552103678316f2aad",
+          "points": 128,
+          "triangles": 252,
+          "indicesSha256": "34eb7afed6c2d963c0cb92359072334df7e3b244f5139d4256877ed721777f93",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 384,
+              "sha256": "fedda9994b17505001a90512e8d219ae13ffb30fc8abf6fb6f81d6e7ed158e37"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 384,
+              "sha256": "58f21ec27dc2596462fddf1716b46b80e25dca4cc8ec9b174cafc6ff1545849d"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 384,
+              "sha256": "5b1c539fac8e4b0d53d658956d5284854b684632eb94587df0c5d9fd68d0cbc7"
+            }
+          }
+        }
+      ]
+    },
+    "lateral_cuneiform": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "9f20a1616d489e8672854d181ecb85f48d4972c6e762f535802bf4c1bfcd6611",
+          "points": 397,
+          "triangles": 638,
+          "indicesSha256": "de5df50936d4d1f0336d16dccde2e63af19caab77cf7651229c0c22d50d7aea7",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 1191,
+              "sha256": "11b1ec1ffd7a046b95c883d4ce7e9841d6ddc3a63937d27fea5237b1dc3c08ca"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 1191,
+              "sha256": "24399dfd8ef7e678693cd92b6dc495eb3d63dbe4c9b4d878269e8819d92bb189"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 1191,
+              "sha256": "aca9145c1385c32ef56cd58c18704a690e1b3dcfa6a4aa1edafd2089a2e21dab"
+            }
+          }
+        }
+      ]
+    },
+    "medial_cuneiform": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "97d303ee8d65f5414e5d24bd15fb21c60bdda0ce037b5881961213dd38a77771",
+          "points": 560,
+          "triangles": 992,
+          "indicesSha256": "d90a47a30e6f8580f7105bdf2b2573d2921fa49379616d337679bffcdfc4f838",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 1680,
+              "sha256": "c6a81e26dea187631cf784ae7614c2844cfdcd22588290ea23055b035c9771ed"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 1680,
+              "sha256": "8f1919cd1e4de700fb08231bd53ea162ecfc2a71a821d27e1b0d0a518dcf843f"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 1680,
+              "sha256": "85ef3794da702d3ea3ae516fdacd52773464af7f460bf7274d903a7f06e0bdb6"
+            }
+          }
+        }
+      ]
+    },
+    "metatarsal_1": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "7f4e2a4e2176c55157e96e55513d540f851912a874ec8696cb26c1df59e283f9",
+          "points": 616,
+          "triangles": 1088,
+          "indicesSha256": "4f60766e40a54620f1893281fd31e0a35e4b094a012c8c32fe7028d95960ca30",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 1848,
+              "sha256": "9e7bbc2e628e12520d54d7892b834dc9ecacff2341ce3e289fc5b3db36f507cd"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 1848,
+              "sha256": "d9c275fdd73d892585abfebdef6794628f44b34b01779f8df12ddc1117cb3b53"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 1848,
+              "sha256": "3bbfac47e358a77b073179042e86bbb4d2a916a1544539c79881b7016f0f3179"
+            }
+          }
+        }
+      ]
+    },
+    "metatarsal_2": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "d000837125c55a8fac3a7eb6f8891c2a5f15675b517d2e4042995121b36cc44a",
+          "points": 408,
+          "triangles": 690,
+          "indicesSha256": "24f1640f3bdab76bd39f61a0be51065e56ec0381f8b401fef33326ecc2def64c",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 1224,
+              "sha256": "24f8c193e57c7f24f960e6cafd1330467ecc9ac8adee34f580f5c666d0b34ad6"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 1224,
+              "sha256": "25cb5704cfa29a7cddd2e9ba5d93f7cc36577538360a1f972e69157303a00fa5"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 1224,
+              "sha256": "20733aa2904bb4de231f84bf994290142a0d37a8c186931d1a3d119b449d64ac"
+            }
+          }
+        }
+      ]
+    },
+    "metatarsal_3": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "716b1b4ca0a45a016deafff381ca5a39681537e471ec4e296baad3252e460446",
+          "points": 454,
+          "triangles": 814,
+          "indicesSha256": "85d1441531f48e36de439beded762b3216bf7620b4bb852352701079cccb97ec",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 1362,
+              "sha256": "d0b7bbbf20e42037dd361af23e490bb6246c383cc793055b3f553849e85af1e5"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 1362,
+              "sha256": "62f251ac108a9fe30e399291bd840565506192df5193708a70c27a59ed3accb2"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 1362,
+              "sha256": "f9a76389a8ec2d6d1fc3867ddf25ddf1ab2d3a5879b2711928c57a358e02b257"
+            }
+          }
+        }
+      ]
+    },
+    "metatarsal_4": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "ca9432aa60c46dd4790eb16f0c34991c5f209cbe75a0319577071187d3284eef",
+          "points": 457,
+          "triangles": 834,
+          "indicesSha256": "5c7a0af176ef6c0a7c4c81b63ce35555819cdb9c3e2560c39f965cbd856f1e88",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 1371,
+              "sha256": "6012203184fc3c268f076762a5e0daeb4ccf8ed4b647995ab12cce9b814b79b9"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 1371,
+              "sha256": "d92cc118e967f898d4f8b71ac0ff8623a70769a4308b4bfb7f1dfff6516d6521"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 1371,
+              "sha256": "207da8e0f447cf03e69571583d4df2a13e5d2f6f882759ebb57b1243789d1b8a"
+            }
+          }
+        }
+      ]
+    },
+    "metatarsal_5": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "065a50674c0f2c0e48fb5f2a5d4cfc8573fc8784535e64c46abe837d0a577c05",
+          "points": 507,
+          "triangles": 894,
+          "indicesSha256": "84e7a9af76d3402fb05c6b39635255ee37e3af006880aa2598677462ceaca633",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 1521,
+              "sha256": "640a84974c773061c901eab15f3cc5e36fe46ac0c014002ba5efde6691a50797"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 1521,
+              "sha256": "1ea9b5d86626d482f0afc030c7fea52cdba54f1f97c5015f5400cc6683441872"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 1521,
+              "sha256": "8fc331aa2a1ec3c30460a01692e998c7790821ecddc1b8eadaf21bbd09150ae7"
+            }
+          }
+        }
+      ]
+    },
+    "navicular": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "a3ea022b1c77f131c62c687d0a3a139eb23b3e68845c4890fc32a9709f9c0b89",
+          "points": 428,
+          "triangles": 732,
+          "indicesSha256": "d69d7d46b468b673ce36a08582dfaa60e4bf69b83cba2a7d070db34b264771ad",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 1284,
+              "sha256": "2a3356b752c521dcc3cf62e38b34c3672d3018f2a238e87b9e8c9dd6702dc42d"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 1284,
+              "sha256": "70e8aa3203c5cde18ca2ad57cee2f01df54578274f790bd9e429b0b48926497d"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 1284,
+              "sha256": "8879c602275d0b79116406fd2fe334e75bd5d3b526250eef0a6dfeabe0aac9c1"
+            }
+          }
+        }
+      ]
+    },
+    "patella": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "f4093ed3d1a4ef15d480a63fe3db02a2711dd14303cfc70c6a138bbe4f88ac63",
+          "points": 165,
+          "triangles": 276,
+          "indicesSha256": "c03fdb43057c48b77059e785f13e9369142f23541c43b97a049b0860857a67f9",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 495,
+              "sha256": "74e78a6f50d4c6e74ac36ae2a02a8e66ae31f387a2798e6da26822d1a06e5892"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 495,
+              "sha256": "525c78449bc9c152e657142098194fcba56d89e22be745844dc87cb07547f423"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 495,
+              "sha256": "1799da9001e6ba09069530259b0d1f416fd8ecb4f257361f46c868e9ffbaf785"
+            }
+          }
+        }
+      ]
+    },
+    "plantar_aponeurosis": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "83f92c26e3997a5c433dadf1b5c0fb10660c436cc06683f51e1c144c0d04d84d",
+          "points": 240,
+          "triangles": 406,
+          "indicesSha256": "153e2141b9230e6f9f8a0af0f52bdf2cd383b9a7225b4bb4834887dbce663e1f",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 720,
+              "sha256": "66af5e50ec9623ecd6830fab2f15a22dc95228ce6e4a99e4fdaafb00082e48be"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 720,
+              "sha256": "82692e5873ef00020b5510415d2ffad122a780c030e953b3b41831b66cdd059e"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 720,
+              "sha256": "ad1ec51a34b7d4b27d9ff41d0eaed7c28fe8522ea539f68268c93911821400e5"
+            }
+          }
+        }
+      ]
+    },
+    "plantar_fl_sheath": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "4d2fd86701a2ce9598d389e011076d802ffa05524fe6b1a4ea08e06b58051fd2",
+          "points": 322,
+          "triangles": 640,
+          "indicesSha256": "f81f6df0692784407b3375b3056ce8c5354089e8b95f89a242c6dc5fb35b430d",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 966,
+              "sha256": "8715df80ed1bca5d434473f47f65163dc5ec965d43c833a8055cc2307544180c"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 966,
+              "sha256": "4270ad41d08d8442d59bfe26f90336af0b84647ad61d490fdb52b6c3fb54ebfc"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 966,
+              "sha256": "c0bbbd2e7b3a86508f28809d558f239c09a522098286bff3f02f7bfaa4aa79bf"
+            }
+          }
+        }
+      ]
+    },
+    "plantaris": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "ec9f36b0f073702cb10cefb96ebeeafc9cc3236d7f5bee36149e953f5bbb1327",
+          "points": 1103,
+          "triangles": 2173,
+          "indicesSha256": "2919408f0366a8050f00e4e4256cb4bf522d0dcae1b83a8ad3e3fb01dbfa4d33",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 3309,
+              "sha256": "2ff6ab2016b5977fc06ee2084f649fefd3a6a0b5ec8716d5524a506b9f018526"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 3309,
+              "sha256": "49477c8f90538fcc7f09252e99a5bc0289d57a1a7d4b67b5772a3b453daa3d54"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 3309,
+              "sha256": "df88b0a7153c719ccdf989638ff4ebc299cbff162af75cce44e85a84766cf131"
+            }
+          }
+        }
+      ]
+    },
+    "plantaris_tendon": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "0a76b8f77594e2b9fac9e3251c87cdd7caba90a0b33ab00bde94244b6e764a73",
+          "points": 1279,
+          "triangles": 2525,
+          "indicesSha256": "d14da8e93ca8a2c49a64e7e03bdcf943d7cd0a3df616445e5cc270026d9b9d97",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 3837,
+              "sha256": "125024bb96347a60dd9b883a20141c34665150f2b3f9058a9c59c093864b2a44"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 3837,
+              "sha256": "ae51473a332c37258cc5ea29c9d242123b12241ab6e784b83888b52e60ed5898"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 3837,
+              "sha256": "f474949df6caaae6912532a20dde44b9b1efa297df0be50b8f3cc7f5b8ec5ec3"
+            }
+          }
+        }
+      ]
+    },
+    "popliteus": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "e59bf698996d4599d0503b7a85af8309646125a18fd19b2a404570a7ac14f537",
+          "points": 615,
+          "triangles": 1132,
+          "indicesSha256": "098e236314f056bad0daec2167d8dc05bb7918d3432549fbe1548c072d7b0735",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 1845,
+              "sha256": "d28a789173928d9ccfebaab687c1a99908b463dd432239cd90bf40a57dd2418f"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 1845,
+              "sha256": "4252f9f524fcb627ebb4b4e4e9ac2f9e52c7784aece4071ba37574c6908e909e"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 1845,
+              "sha256": "9f51284e006b9c857da6d62bf328653f471b7d63ade0fedbfbe3e1eddb3a986a"
+            }
+          }
+        }
+      ]
+    },
+    "posterior_septum": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "48e8aba8d641bcbf976d176327367899394528dfa9229e4bba65dc4016ea7531",
+          "points": 179,
+          "triangles": 265,
+          "indicesSha256": "29046dca519accff94a561ce794bfbcda6d5a53beae9cb3ce103279bd0d9dcb7",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 537,
+              "sha256": "a3c8f38c35ba2115f8335078482ce3cd045a478e105f1ab0431258ccb6ae1c43"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 537,
+              "sha256": "78e9802e0583cd1ccdd45a3f1433716df746c505e9f0a9e11a73925936a576d4"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 537,
+              "sha256": "d17962a263fcd970a1323908aa433320101b12222d28a8e5b5102d94f6492923"
+            }
+          }
+        }
+      ]
+    },
+    "ptfl": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "94c1541a2dd377aad7e14d102a74d8f21d44a75bd9624e7f8cab0f2b2b8b568c",
+          "points": 18,
+          "triangles": 32,
+          "indicesSha256": "86d6fc26a590ed3015526303019b4e80d40d0d33bd5a7ff37082a3f4a057b3ed",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 54,
+              "sha256": "a4351c7abcd3fc0f19878a2ff2e25f4de7dc61d6f44be2e7b016741d7aab6cdb"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 54,
+              "sha256": "94349f46d31363a2ace64cfbecb4214ec4b6683dbe04b6b6d3e44b1956cbba79"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 54,
+              "sha256": "76e071ba8a602d642fc3e5de843178100d29c692245bea12108be363b3e461b9"
+            }
+          }
+        }
+      ]
+    },
+    "retrocalcaneal_bursa": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "3d6f303ebac179a15eb006b9efd08855c44c345b1b7dce3400e418f0dc172e58",
+          "points": 274,
+          "triangles": 544,
+          "indicesSha256": "13e7a25654843f2c57de2afd78265b21afe90a5ab7cee1c1df4bf4f73464550e",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 822,
+              "sha256": "e2050a052db1f8cb3799d0e56885714e3be6f668b97f71a573db8173097631fc"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 822,
+              "sha256": "7c8469329ae25928911cbe19423a81d5c6d33056262e7c2151022f428272af79"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 822,
+              "sha256": "b4c3e7dd3e11cdcff17d979aab350145541f6f3085609cfd8d0e068309d3c698"
+            }
+          }
+        }
+      ]
+    },
+    "sesamoids": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "52e3b22d837b69ebf6a5172c76606ee3e84df1463ab555443d4f695078440310",
+          "points": 180,
+          "triangles": 290,
+          "indicesSha256": "3813ea7a845641bffc37b0ae7659b01e6a062672550291494ef095952ad0a6cb",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 540,
+              "sha256": "334088709d46c11af8267727c80baefceadf002a41ad46160c9508721195511f"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 540,
+              "sha256": "49b02ea9da7cdb9cfa3c5d9e96a7e7bf8e52a2e34d3ba31a8cfdc99d8f2d9e91"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 540,
+              "sha256": "8c00a7df119e5627e1cb2f53e22f7edf6964b94794bd0e6b23a92412d5aa7857"
+            }
+          }
+        }
+      ]
+    },
+    "soleus": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "1fbb8597baed8c9cafeed7ad55529cf125b326153965bb05efcdbe2b2cdad7da",
+          "points": 3444,
+          "triangles": 6774,
+          "indicesSha256": "f786a246e4021a6fdbb3361cfd6092f62374d47a46ae510501ddf2d95968d7db",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 10332,
+              "sha256": "c603bf051c85e6120fae0869f996a4bc04c420f9beaf44833f17ea13019a0f0b"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 10332,
+              "sha256": "bcc3bdb2593b6cd9a0615ac4b5271769579e0fb7f87725058c4b447f52579d8f"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 10332,
+              "sha256": "8b5bfbe10c0a259031b9b3fd88ae21e05c144f8bfeeca424a214b6bddf29cf7b"
+            }
+          }
+        }
+      ]
+    },
+    "subtalar": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "3703144fba2a81a14c15933db897d0efcf5a752ad8d2630c05deabc1d8fbf55a",
+          "points": 127,
+          "triangles": 177,
+          "indicesSha256": "8e65106c97711fb721ceda7c08c4e40bb742fabd834853a1d5568af2f9a78908",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 381,
+              "sha256": "3644ffc1b6493bf45fcf15af1fd41f602f612230df94deaf9c1bb0dc456bc70c"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 381,
+              "sha256": "3cbc8228cdf3a463b76aeca809bc8102e3c25a50c0d558b4a951b32e4b84228e"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 381,
+              "sha256": "8ce78963d29c11d27cb0d5610b10fccf7b45ec15a3893739f6b1b8949648b3d6"
+            }
+          }
+        }
+      ]
+    },
+    "superficial_posterior_compartment": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "0b9a4af7cc80602c7535a1c5f42326f3d9390a05c845d4cd96636221a5492c30",
+          "points": 223,
+          "triangles": 442,
+          "indicesSha256": "99a4aa25732a4c84fa482be426bbbe2f7825d49376f7ddd7675e990b643e2c48",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 669,
+              "sha256": "c6ac6a0d3a32ef9bd24d7b2d3e9426c27d8f8fc05b0187084a0eb65712ca451d"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 669,
+              "sha256": "dc6146f0dcb314cce3d7e34f81851d842b50e11911530de1378a71d966cd4953"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 669,
+              "sha256": "d02fdb7e8d9b1968db414d1ff98306b9d8ec99eb953641feade3e6c10846d02b"
+            }
+          }
+        }
+      ]
+    },
+    "superior_fibular_retinaculum": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "c3de39235bbe862138f74bb2d998116bfece86ed17ad4db341c4e792e2c3a328",
+          "points": 328,
+          "triangles": 652,
+          "indicesSha256": "c2823c523d3e757c85a8036875e08fa5bb3d0fde12e8f1b2b46ad8085b1edd42",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 984,
+              "sha256": "e3efa89935987be84b6ae454c40f2cabbb449a1e002af2efee83ccecf6827ab8"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 984,
+              "sha256": "cf2bd0f5a25bb92bfa36f638064ea3d6dda4285b8d2f13d00611fd484e6608d8"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 984,
+              "sha256": "621de2ba992376b6101e20dc1049b4fb761e21514c4bea1a927cfe895471d40c"
+            }
+          }
+        }
+      ]
+    },
+    "syndesmosis": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "e3eb7660499024c254adc1d88f037eb8a5acf07bd8687007753d407d7ee6ddd4",
+          "points": 306,
+          "triangles": 600,
+          "indicesSha256": "15febfe109cb7f86850c46dee64f9166938a7535b6f8545b1f6396c5e68a9c09",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 918,
+              "sha256": "abf32b6474cc74bf346e96c16e5c3f400d9041174aa9da6c61d3304577d95c5e"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 918,
+              "sha256": "6bf98d96d54a19286f01d11aaa0daad8e1e0bd1ca25b9ce0a878c5d5bb3787cc"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 918,
+              "sha256": "5414028044ab66adaf71c341f5104a3e398ed1bfb668c6c2e36dbb9f53b72b44"
+            }
+          }
+        }
+      ]
+    },
+    "ta_sheath": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "70f36e711aa974fd17d5b09e44edf0c0abf38bf59a8316c7f3fe81c9bd3ed077",
+          "points": 122,
+          "triangles": 240,
+          "indicesSha256": "178a00002e127d7b83d83f0644af5b7f93035febe0eb05fb7f9d237fd951802e",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 366,
+              "sha256": "38fc0efdc60b9d11ec86c11a152b2ef2f38bf11e4000e5e60e555c676b1d3738"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 366,
+              "sha256": "1630746455d93a95a6cf4022f88a5872d9330c415a981e6ce57199a69d1ff0fa"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 366,
+              "sha256": "28d4de70520757c197f021ee71842452d90e57431267931bfcad7873122ce425"
+            }
+          }
+        }
+      ]
+    },
+    "ta_tendon": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "1d6c9db83cdef6115f9db6e59b4e0fcc8d7965b706ffb559d1f2e35d0bc8c157",
+          "points": 472,
+          "triangles": 925,
+          "indicesSha256": "e6ceb38164dffa4941cfe644d0ddeff09491535dc80092e649df0479eae8baa2",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 1416,
+              "sha256": "24ba6b75f0ca5c50313677195dc9ce27dd5450ecfb97d1919a475fac0d6f070d"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 1416,
+              "sha256": "77f9eb0c8db00b72035ef898f2413dd23e6b25cc1297f1fc0be78bd23c81d89c"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 1416,
+              "sha256": "5d38538f186c312d4a481db1e9693b0aa6b3b91bcd1d7081316f25452168a4e0"
+            }
+          }
+        }
+      ]
+    },
+    "talocrural": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "1880f296b3a2ce02d12a84c9e61f05dcfb03bc884622b6fc28341a30d60c5a89",
+          "points": 171,
+          "triangles": 272,
+          "indicesSha256": "07668a58f3873931a19ea63f5fcb25dd8e1660f49f0f92f7ab7668890ba82b44",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 513,
+              "sha256": "b514889bfbb616c3eab0316e7e7ff6308e735999bfe04b84c3ccd9b0cf50f1c7"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 513,
+              "sha256": "98305b1593329f3b18040d059dd626d842f54fdb4149fbe26db6fe5484d898ca"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 513,
+              "sha256": "9dd5b4913c3a887f2a9628cd346aa65e072fdad962b360c1edae7dea678037f6"
+            }
+          }
+        }
+      ]
+    },
+    "talus": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "305dd9293277256ac1dda97499a8551ab65afac167ac5202bb85efc95e30bab3",
+          "points": 784,
+          "triangles": 1350,
+          "indicesSha256": "e84e6468ba3a196383a92f6b7ae1aed50d572bddcf2215bb78bbd0412642acc4",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 2352,
+              "sha256": "5142ca17c113131ceb6e806330ef3c72367f9e271ba3d09114bcdb94994d3f93"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 2352,
+              "sha256": "3e04151afe0ccbe42b177bb8a2736d1242c98637132e2570bd39add6e481327f"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 2352,
+              "sha256": "2404dd5f95b1a56fbc3730fd17f5857d3d894a982c81fccb5f796abb51b6db3d"
+            }
+          }
+        }
+      ]
+    },
+    "tibfib_distal": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "ad9fc21e016e79e52d2bb7e7907b6b1c3f3ec43b12d1d989502dd634ee7939d2",
+          "points": 252,
+          "triangles": 496,
+          "indicesSha256": "425934ba2fa2c292ce5faace69f80f037de75b3bf68ff4d60f92feb3ae482e03",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 756,
+              "sha256": "3e12368dbe5914e5465f9e681fcd8fd901417aa40de08c8fba4ce87b133887ea"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 756,
+              "sha256": "60f3e128aba336b7096864bfbdf9be47e2c44bba57ebfe033400f5a2fc1743f7"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 756,
+              "sha256": "612982fe9f2627a32f81d17888e3c96aea4a0ac5f4ea1647cab6d1f89f7bc824"
+            }
+          }
+        }
+      ]
+    },
+    "tibfib_proximal": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "51bcde322d7162b1765e567e16d60395be46f4c47814f6cf2a808b878ed82d5c",
+          "points": 280,
+          "triangles": 560,
+          "indicesSha256": "32d320862caefaeb9d20ae3a8031ad7cea699c7d8d5f65dcc90a88294f883b0b",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 840,
+              "sha256": "b0cf806a6a5e36823f9783e92418a299014ec29fa5bea89df4f66f1d522ac870"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 840,
+              "sha256": "fa85de41593d17d6f8b74f440ab8f5b3fef846c73609158b57f82d4192a619da"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 840,
+              "sha256": "22e36b01e108b6ee5b18cd2d95b4da021143c99c8dd885d301f67bb37fcdacb9"
+            }
+          }
+        }
+      ]
+    },
+    "tibia": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "63af228b350aa564405a2269e3a641b4152f6cb8612c3483d3fd5da0fc4ba2db",
+          "points": 930,
+          "triangles": 1670,
+          "indicesSha256": "00605bd26fb79b546e749072dd20018f8500ac4ee14af243dfa97fad09325d66",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 2790,
+              "sha256": "60490d021eec20dc8acae64b1b18f8f138d9985b21e9aee65d5beb3f46ac6117"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 2790,
+              "sha256": "37e8da998744b97c992e3de23aa1b4135b000c1b9e6fd8a161c65d37f753e197"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 2790,
+              "sha256": "98e2143aa380d77221d13bf47b63748d2a9bea431de6cabb5de95dba63430160"
+            }
+          }
+        }
+      ]
+    },
+    "tibial_cartilage": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "151e8122d216afabe6591dee3d45922cb6804f5b982a0e7f4fa9920041edf1e0",
+          "points": 104,
+          "triangles": 141,
+          "indicesSha256": "02a24794633a0d8248e868588df3f0e924e3a695c6645693ef5255359251f5ac",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 312,
+              "sha256": "f51705b062311420e4aaaa8006aa4bef9f0f9fee4e60d9a1868564be20052e17"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 312,
+              "sha256": "295922b14402ed149e2055620aaa511f71b83abf038318aa1afcf1d783c469ed"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 312,
+              "sha256": "5598c8d935fe8b6be073ae126c5b8fa6c6f4780837557e74a7659514fac29ede"
+            }
+          }
+        }
+      ]
+    },
+    "tibialis_anterior": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "6ea82140406523a6cc8903a7ed3d5062c7d98723f4eb6983d7e3f1a8c25e9c53",
+          "points": 1306,
+          "triangles": 2601,
+          "indicesSha256": "3637c6ec5bc9de37acc0f6d37bb9883688272196a9c210845cea5e2638710091",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 3918,
+              "sha256": "3a77403c237d58d2dd88330b04889fd045799141d0181050f3be369623d13991"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 3918,
+              "sha256": "b8f42a5824420f1fc0946aaf291fbb0e9ec44b7edcda511b5e93bde3ba4375d4"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 3918,
+              "sha256": "6a826d3172b4d2f1439393029bf91e1374dec67fc0eee947d86c4a54fb02fdfe"
+            }
+          }
+        }
+      ]
+    },
+    "tibialis_posterior": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "98ca048924d6a3a9431811ff5f35707ea737339b92a82f4439c57ff0c5dc9233",
+          "points": 1331,
+          "triangles": 2646,
+          "indicesSha256": "2ab90c2b2d9f4f41ca48de1cd9499d973a169baa6f712fca6ffdf863bb58a366",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 3993,
+              "sha256": "7b18ca0d06699f545c7a8254e2efc57a11878ca2cecb9652f3bd2a9ea0b8058e"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 3993,
+              "sha256": "7d1bbf51c512b226cf132c8144bc1905f963af2097ecb01b2c7c159b7f6d335e"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 3993,
+              "sha256": "b0a66f7f7bb83d624eeb50a9474517ab9b7b67f5387274ce334f69b3d6d96557"
+            }
+          }
+        }
+      ]
+    },
+    "toe_1_distal": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "05be519a4430d89b553e20a6e5f33fdd126fd1c9d4afeaadfb407f6e11ad27e3",
+          "points": 258,
+          "triangles": 466,
+          "indicesSha256": "35a3c200d9d083dd398a1ea2d71aeffa6cf8ad1abe77e5a497f932a840629e7e",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 774,
+              "sha256": "8ae5196eb3a53fb00fd16254d43de6580be93a61406a94472338f336d24fb16d"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 774,
+              "sha256": "b20a57b6fea7d03195cd444579a67a2aaeb0ed94341f2cd631fa3747d23bb50d"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 774,
+              "sha256": "8220d621653ff395b27dbe9770bc9de0b2723a548dc287de3399b56f7076d67e"
+            }
+          }
+        }
+      ]
+    },
+    "toe_1_proximal": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "1af54ee433ae69b82642cf81f30fc91854050fcc087a1535bdec5806eaf0e61c",
+          "points": 319,
+          "triangles": 532,
+          "indicesSha256": "43679939263ccda89769ab7655be9d14f990d0c1ec52977bff92d234dff28bc3",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 957,
+              "sha256": "4d02b45d9e818505a9221196a8e930c6200b0fa473379001b9207d95797dc8df"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 957,
+              "sha256": "8f8742714f47f8c4d1e1e097d4afb9818dce09267dc0bc78650fa0c96410deda"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 957,
+              "sha256": "8ffe55d138caa6ca018f589dbb2416d6b8f1000bc58b79715f9f2776726ce961"
+            }
+          }
+        }
+      ]
+    },
+    "toe_2_distal": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "9a026b17c578279ded422f2e7ecb22270d2667758f5cb2b8a8b4d528381b8c28",
+          "points": 135,
+          "triangles": 236,
+          "indicesSha256": "1b074cb7ac645a8b486ef721b751fc21375537699f054f13626601b70ca215bd",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 405,
+              "sha256": "341df67af7a0e47dbeb5f98c6c8730e3628814d35fb40846217264591264efde"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 405,
+              "sha256": "17d1abe06c406b787a9a9e092a8e2646906387c266fe93d3f767ad6f190499c3"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 405,
+              "sha256": "4a192d663d077b24dc1878b9a50bd3fb6f7f7fd7a22e9fc14f59f1e9ef82b659"
+            }
+          }
+        }
+      ]
+    },
+    "toe_2_middle": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "4547e65a618e67e08825cededd080b7636bc49f8defeca6a57e27bb8927e5ce3",
+          "points": 227,
+          "triangles": 382,
+          "indicesSha256": "d56f3608de6a9de9d71d07e49e616b08f9ece3bf980d1dcb9ca978277e44af2a",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 681,
+              "sha256": "be0c1f3b3d2a1653a5ad16a8b037dd852afd9537ce40d7caf9bb8b2f2914e26a"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 681,
+              "sha256": "d23a03d7c3432db345d433552536ad6f5ed104f4b00ef4e7e56f67d03da8c8d1"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 681,
+              "sha256": "78ff469961453420230a13f7a184e500768adf9e3a1860b04f7ee1aae975987a"
+            }
+          }
+        }
+      ]
+    },
+    "toe_2_proximal": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "136315a7474c4868fcb345c2c4a509df759355493449d8a4b0f86a90420abdd1",
+          "points": 255,
+          "triangles": 426,
+          "indicesSha256": "e965e169168672d9ec832ecedf8d13b953ad4195d33a28390e779cbcb3c0bc27",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 765,
+              "sha256": "ad625831ef182122d186894082e510754167f0431b24484a5578fccd03ea9303"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 765,
+              "sha256": "54126f0eba15757ff15e5b63b905a1d7ec776ebb93e1f3791c7d350af6b4a14b"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 765,
+              "sha256": "38f344808425b2d07239ceb55801add611596d9003d8e99e3c83b64a48feabff"
+            }
+          }
+        }
+      ]
+    },
+    "toe_3_distal": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "4265ac330f2a755dae66535ee73d341e991418d92a5c234cc8ca60e7283b72de",
+          "points": 180,
+          "triangles": 318,
+          "indicesSha256": "eca5ffca23d21ae2944990ff930888aea71d2140b07220a43d8ffc81a3f50bd0",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 540,
+              "sha256": "7e4373e941cc2da242995cc4ba5f12c17a8651d246be5c85c97fecde134b1aef"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 540,
+              "sha256": "3ac9da7f7c279601d2be05a0001648517adcfdd633878d10165f2f2360622fed"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 540,
+              "sha256": "378483ea5750b3e98cb9bacaa9adde6eb072510298de3d47977c5e84310a32f8"
+            }
+          }
+        }
+      ]
+    },
+    "toe_3_middle": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "f9d832ee0d200826d4f86afc541a9a373ddffb410b4172e04d8f209178079501",
+          "points": 233,
+          "triangles": 400,
+          "indicesSha256": "e29a83e370935e3acbbb9dde69501aad180c72d8fbb53614735e614969f82a9a",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 699,
+              "sha256": "bfa2af59a73486a4d88f9f5f2484edbc4e3cfd01c44e56913eb77b8657a4e7d4"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 699,
+              "sha256": "439d898034af99372523bc72b8dbd963e648a4269a1294d7cd6db0bcddd360c3"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 699,
+              "sha256": "f78cdb58a87a973c9bbbac6aab404c3bd6c06cc5615ce67fbcfea63516b82b63"
+            }
+          }
+        }
+      ]
+    },
+    "toe_3_proximal": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "2bae6ca4694f95e95daeeb908be5313e5253c8687c493e604805bb68c8076a7d",
+          "points": 274,
+          "triangles": 460,
+          "indicesSha256": "571f8c1c5a8420517b0e28d2a0317adaa6beaff8d73ce7c43ccc121e032b2a57",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 822,
+              "sha256": "493ab6918813d9d29e5d62fd0975b3052564c9968ac4d5a42101927dd92b5667"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 822,
+              "sha256": "09c4eeb0c2c17e0531ebd393060bbcb0c59d5cd9adedc55d1d061c313c3dbf7a"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 822,
+              "sha256": "eaf4bdc480c5030d91387a6703be4b310a7e19aefe50182d58b1c647e495b4ae"
+            }
+          }
+        }
+      ]
+    },
+    "toe_4_distal": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "84741ec095cef0f4874775613e10037370ed4e44be7ae8405d26e078188f4aac",
+          "points": 154,
+          "triangles": 278,
+          "indicesSha256": "09e36c2a6145f3f019da7d8ab123125297eb768af657c2019725b6cb204c9459",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 462,
+              "sha256": "57bf74b32851a883d4f75d6577db8d02c6b4deb6709e1b3e9c48779f32b14e69"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 462,
+              "sha256": "295cf7bd7b1ae9d1ea9964c5d8d57f95a6e90317f9b44e2f52ec4658a4bf1209"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 462,
+              "sha256": "8322d8d43f471469253f80f5c702fc38eb66f0d09ac0521250cf8d597d4a5874"
+            }
+          }
+        }
+      ]
+    },
+    "toe_4_middle": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "47715fb6039c49bb952b00690ebfb634336f3f78a50e5b41907db751ac5e27a3",
+          "points": 265,
+          "triangles": 448,
+          "indicesSha256": "062bcc61b6460bae0b9cd7b8afa40fc9a26e2c1ea64b93c13bc7cabd2f12b4cc",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 795,
+              "sha256": "9cd1e9bb1672b7f4c2aee873e1604d185781c59977a5bd687e22cc98b0c3dd2b"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 795,
+              "sha256": "719def52cbfc5bc246505b7ca11a81627a1b79351f7e1ba58f746c925b702863"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 795,
+              "sha256": "02e3116efba0de6732ba9256f20fd050e3c4bb78bbf42844eb42b3dcf4ed93fe"
+            }
+          }
+        }
+      ]
+    },
+    "toe_4_proximal": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "9415dd38d3515daacb8881840fd723a3904bd93824bc7b5e1a62dcf5b25f337c",
+          "points": 270,
+          "triangles": 460,
+          "indicesSha256": "f4baaf1c6045992d4a0c2810e2f2b999d96ca24d3df754ee5f5b60bb04bdd180",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 810,
+              "sha256": "a737ae67c75e028547dd34d880145f9d4bb96d5f30120a895665879b26b98541"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 810,
+              "sha256": "6dbc291b4dfffd9b747908c92d4c5a4101e0bbbb9b9824808f7e6f787e952ec0"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 810,
+              "sha256": "3a8101c84ff5e768eb4090e6da29e699e7d253e10cb6fa0b6f8e1d38ebcc4f97"
+            }
+          }
+        }
+      ]
+    },
+    "toe_5_distal": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "a809ac12fe29232c355b1308c8c6db08e30567636cc99a744a34ccde3a9704cf",
+          "points": 129,
+          "triangles": 236,
+          "indicesSha256": "f6d9587159ee5c4e749d86990b7892afc2ecd2b1d26c67c20251134e5fad34df",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 387,
+              "sha256": "f2d68e865b666c3e7acf926ce5899dd9b4062dcade6a0bcbdc790584b43dd7ed"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 387,
+              "sha256": "e3e213532259367a74f50683c619122e80f1f86a0bddf661570ffbc68079a208"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 387,
+              "sha256": "e88159d3719161ee76cb25dd2c26f41dd02eef7d3dc2dd06e21a073a3b16a0b0"
+            }
+          }
+        }
+      ]
+    },
+    "toe_5_middle": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "eedd775e947b13473306913f3523f163620bf916786647491a8dabaf64c4ca97",
+          "points": 137,
+          "triangles": 216,
+          "indicesSha256": "1d7c135c7060eba0b3a0e17a0343ce3778ad366be1dadd89008e4931505972a6",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 411,
+              "sha256": "f09b17235434cda94117ce5ff8be2bf76a38600ee9e0c12ff71f9d9c549b79b5"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 411,
+              "sha256": "61803d82133647cee993ed87b8f7fb7deb7d3b2372e123438224f6fa84b86b2b"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 411,
+              "sha256": "c2f4f524d9b2009bd02d764af9dc51b83f2f761cf4d381be29afc11bee627786"
+            }
+          }
+        }
+      ]
+    },
+    "toe_5_proximal": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "7767e8d1d19ca48e708c3e157c19da767604a318ca7654d02a5bc67c4914b832",
+          "points": 294,
+          "triangles": 516,
+          "indicesSha256": "de789fd7c53c5c7e44497813a382da47098b1930b54dce00c53e1094058998d6",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 882,
+              "sha256": "ffc2bcf8a28452e9ab1d5dd3cc9621984672a41305de322120415957c1a11704"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 882,
+              "sha256": "d5eff684973ee9954611b81331e3839254dc5285ce8ebda93381202ca20b8236"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 882,
+              "sha256": "b105e36a905c66a0df6ed71d75f3c81569a45177d2427168e2f9b75d418ba6af"
+            }
+          }
+        }
+      ]
+    },
+    "tp_sheath": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "a28bb82829a1be4de4a1d0cf7a9dce62507bad3d3fa741b15c20d44c15a60b30",
+          "points": 145,
+          "triangles": 286,
+          "indicesSha256": "3f4bfe4ea63cc2b091a4ea95f4e4d4ddbaee945248eb581c07978412a1139e95",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 435,
+              "sha256": "cce918b00e5eb6a65703288fd22abe32f5b5354e927ca121378b76099681ab26"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 435,
+              "sha256": "0cdc0693aa23f440aadca94b94b23191696a1e630d01221530d6371ed7aca223"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 435,
+              "sha256": "e56ab9ab9cc774000492ff64e8cfc85b7427b67f1da20657bd96c77567ae03ee"
+            }
+          }
+        }
+      ]
+    },
+    "tp_tendon": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "9c2a18f09966def38b96ae5a1a7faafe71107f49e23cbffcb810a69841febea3",
+          "points": 1424,
+          "triangles": 2880,
+          "indicesSha256": "62c6cad65e5d6ad9f484e9e26c191f22d550d4fa88d4392ee485fdc324ccb5a7",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 4272,
+              "sha256": "98b7f1c1f1d5fe62fbd95d61b50199127e40a3164a590953474a3a232b143953"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 4272,
+              "sha256": "cfbe861441df6b2302471fd6f93199303de0fdfe15a63363fac6e3f66a84834b"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 4272,
+              "sha256": "5d1b88115ceaaec52e70df3dd65921d51cdb6e7ef384b51cd1c8aad1e54cf652"
+            }
+          }
+        }
+      ]
+    },
+    "transverse_septum": {
+      "decodedTopologyPositionsColoursNormalsIdentical": true,
+      "primitivePayloadsIdentical": true,
+      "transformsIdentical": true,
+      "primitives": [
+        {
+          "payloadSha256": "c2a6fcda603dcdee94501ff4b44b59ef2ef25a1c422d7a738dbe5110e3c16c6d",
+          "points": 301,
+          "triangles": 495,
+          "indicesSha256": "05892aa33fa1e3fb70b96567ba1dacc487084c4be5efc55754ccd6b5a345fda4",
+          "attributes": {
+            "POSITION": {
+              "components": 3,
+              "values": 903,
+              "sha256": "9d68093498ad8ed6c0843aa1dd61a24f565063228a28da9a4ca74cdbb551d427"
+            },
+            "NORMAL": {
+              "components": 3,
+              "values": 903,
+              "sha256": "ac38323a9af44318d00e71c97d2ec7f0c9541fef81a99f672d2c0fc456518994"
+            },
+            "COLOR_0": {
+              "components": 3,
+              "values": 903,
+              "sha256": "cc50fdd5ff033850c6d6d5fa6cd0c26ac8c8dbc89a1d69a8bb704238b6542515"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

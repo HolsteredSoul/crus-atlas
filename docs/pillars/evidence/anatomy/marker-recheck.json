@@ -1,0 +1,71 @@
+{
+  "glbSha256": "8572097f72f70b541ffd1dbf475d288efded3874abe42681950e19c9765e9e49",
+  "checks": {
+    "plantar_fasciopathy": {
+      "partId": "plantar_aponeurosis",
+      "position": [
+        9.073,
+        11.831,
+        -29.139
+      ],
+      "method": "surface",
+      "matchesPinnedFaceAndPosition": true,
+      "centreDistanceToSurfaceMm": 0.00023844337556511164
+    },
+    "fhl_tenosynovitis": {
+      "partId": "fhl_sheath",
+      "position": [
+        10.262,
+        67.97,
+        -25.061
+      ],
+      "method": "surface",
+      "matchesPinnedFaceAndPosition": true,
+      "centreDistanceToSurfaceMm": 0.00011613310198299587
+    },
+    "navicular_stress": {
+      "partId": "navicular",
+      "position": [
+        -0.155,
+        74.716,
+        29.088
+      ],
+      "method": "surface",
+      "matchesPinnedFaceAndPosition": true,
+      "centreDistanceToSurfaceMm": 7.136317435652018e-05
+    },
+    "metatarsal_stress": {
+      "partId": "metatarsal_2",
+      "position": [
+        -15.933,
+        47.599,
+        84.458
+      ],
+      "method": "surface",
+      "matchesPinnedFaceAndPosition": true,
+      "centreDistanceToSurfaceMm": 0.00022789424110669643
+    },
+    "calcaneal_stress": {
+      "partId": "calcaneus",
+      "position": [
+        -5.0,
+        32.0,
+        -32.0
+      ],
+      "method": "internal",
+      "matchesPinnedFaceAndPosition": true,
+      "centreDistanceToSurfaceMm": 9.561036109924316
+    },
+    "talar_osteochondral": {
+      "partId": "talus",
+      "position": [
+        10.011,
+        83.893,
+        -6.471
+      ],
+      "method": "surface",
+      "matchesPinnedFaceAndPosition": true,
+      "centreDistanceToSurfaceMm": 8.327602699864656e-06
+    }
+  }
+}

@@ -1,0 +1,2179 @@
+{
+  "date": "2026-11-05",
+  "meshes": 94,
+  "exactNativeGeometryColourTransformAndSourceSignaturesUnchanged": true,
+  "allCatalogueFieldsMatch": true,
+  "visibilityFlagsUnchanged": true,
+  "stagedLibrarySha256": "dddf8ee8296e80fb1c85aaeb4b06de8c4f98dc82a0b87a460bfca59f2d3b43e1",
+  "signatures": {
+    "tibia": {
+      "vertices": 837,
+      "faces": 1613,
+      "positions": "1fedef4c521dca3aa049d393488ba3e05a84ba371f7f746614b875cdaa70f14c",
+      "loops": "491b776eb8078377bfd42021cb2743ccbd081475b7e40ef484e4b0e4b288ef61",
+      "faceLoops": "efa195cf973fb717ba77a2f27a75d76a5cf3a0b10ef29c08b4afbf03e2aad91e",
+      "edges": "f36778b47e68a989edf13da7333e37a54794c51b23ef4844ce53d589c6f507c8",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "ff97bd3d28d79b210525d26017e5ca7035607b5e97a232c891564ac4ae740c21"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Tibia.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "fibula": {
+      "vertices": 634,
+      "faces": 1264,
+      "positions": "c48e7f6b47e7668b9b09d43e56d6e4e3e254121019482b0ca05a569ca6c5d8b3",
+      "loops": "aaaa5efe1c3d3eefcdfb34c40c1d1fb521bebc81916ed0512b2e9cb2b7767c16",
+      "faceLoops": "d3a3097d3e5d15a8dc41e896bb631264b716504bb3c430fcde86eb66ebd20d26",
+      "edges": "f1379aa10f0665b7557021359a3528f0bc0869e4502e301f5f1b6c999fb21efd",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "b74f3bd04a273a7ae25ac679b8f5ebce0f0cc1b0d95c760eb5d014a0a6f5b8c1"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Fibula.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "femur_distal": {
+      "vertices": 906,
+      "faces": 1716,
+      "positions": "12a1d88e266b847d6dafc29ea3ffb7ce6ebf5675577adcc98695c5825ba2221b",
+      "loops": "1f5f711d346b5102fb1f3732df58021e90d6336113ea9c7136655de44f23b969",
+      "faceLoops": "844e7ac613f8dc4c7072c018b7210468ea55d71a9cdfec1236de9a8a5fd47a9c",
+      "edges": "68e6de7db7ccab33b3275599356ac48efbe5ce3307ae49807d0e94d981f3f4fe",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "bc8ad102b897056579548553a07a85990ca9bc51561d4ff8f8c8d6eb5195aee8"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Femur.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "patella": {
+      "vertices": 140,
+      "faces": 274,
+      "positions": "f8d752bd7ff4e7c8521df40fec8f40efc51420fc2ceb0388f62261c679cecf98",
+      "loops": "b085024962c898cec07cea0911548143d2266460817edfab6aa99c61bada51df",
+      "faceLoops": "11d5b13a4a1a9a2d4cb2e58cb6bae161e1368aa7de6d324decbf67e8c9ccda4d",
+      "edges": "902c3d8b495536f96cc07afe15e945707e121dbb99e6abbb883dadf7faa495e4",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "c7e4b1496e50e04668b3cf00ab534d420bc87e5adcec4408f49a695125815757"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Patella.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "talus": {
+      "vertices": 677,
+      "faces": 1325,
+      "positions": "13843026b80038db220094cc854150d1f44a0a78fea883b05f27e3dfc2b62bf5",
+      "loops": "d006fc733d25c0ca3469cd2af6bc34ace336ed84edf85cbaacad066a361be58d",
+      "faceLoops": "dfd7f328be4fba4aa751dc09ceeb627543501fc5eb62df644dfad954f53b9540",
+      "edges": "1ff291ea6551e970a22bcbbdb8393b8f2ebd62dd61c7d077522ebeaa57c9214e",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "82a4c6b921bdfe81fd41b2facd5ef997b29ce44f0614a6a672d1072831de59f3"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Talus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "calcaneus": {
+      "vertices": 726,
+      "faces": 1432,
+      "positions": "727bf84b39b88e7ee76a526238888fbeae31969e60efaa4c931b6ce8d64482e1",
+      "loops": "21265ff1956b1fcfb64be72d9016b85382a0adb221adb16b507910613c01ecf8",
+      "faceLoops": "8c3bda31a63ee32d4809a1453d81289d5986be867dcd7702a28f68f732118a53",
+      "edges": "c9e8138a7a365ab033f798d1d89451b41e01b31dbd180a246c09e0d20001cc8a",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "1f8fbd56fc3dcc1180d991dd13b3f1579d1b7312d62d6e82a7be1a3966fe5395"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Calcaneus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "navicular": {
+      "vertices": 368,
+      "faces": 731,
+      "positions": "d6d0dc3eacfa5e1656442ba091ce103903503ece1e084f745e907df92adb52fd",
+      "loops": "22f7d698df29ff53cba254ba77ec101fe39d46fd58569c909ac7c977744f53d0",
+      "faceLoops": "fa2c165d7b0dd356dc4c01ab3f5616481cd9ff3cc615824cb0b91b2fdb2c561a",
+      "edges": "a48445c749fbe6282d9a663e617a33bcf49859dd98524ce7a7c03280179217de",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "9f3028c49d5739e4427df11ae6dc57b72339a2d26cf1f71cbcb719bc42a457fd"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Navicular bone.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "medial_cuneiform": {
+      "vertices": 498,
+      "faces": 968,
+      "positions": "b0a1446c9ac8b46a132e630f6563cadc27a91f8cbf4ad96741763f94e17fa8dc",
+      "loops": "27b49b6fde88abf251766e4936864b9dc97cef4c3b97468fdca304c9e283565d",
+      "faceLoops": "25f539aa687a6cb231d90ad75b0b455e9b15bc1d507823cdf55593da0f887b3d",
+      "edges": "b9153eeb3737593ffc8cf2be06ea327006cba21d8bd31af87c9452ae8588b508",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "4c5214ca596bf5cd630bd689bef4ea9c7b9120fd78dc80013d6f76fd6e3146b8"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Medial cuneiform bone.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "metatarsal_1": {
+      "vertices": 546,
+      "faces": 1087,
+      "positions": "3167bff3b46adfc4ed19e416d650bba14f40733d1527348f66fc20a95503ebed",
+      "loops": "aa05ce9cee394bba235befb4aeb68c5b3627cf2e9d358d05e1d3f956c3c1e830",
+      "faceLoops": "bab0732e057659a82c4e5c07d55769bee1d18582e895b2a37113f743cc626ad5",
+      "edges": "306b647acde731bc059d85d66544befcad94251427769c27733f9dce21418568",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "c0c517231db4aae6fa3e8737073ca94b0de59c5e3d593d97efaf5cbfb64138ef"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "First metatarsal bone.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "metatarsal_5": {
+      "vertices": 449,
+      "faces": 894,
+      "positions": "68e5217e465bba391dc5b29e4c7af0170548e1a39d9eab5223403cdf9ddd6cd9",
+      "loops": "0c573a2c4ee0d779bde449553addc08ed8f051aaafa332cf92f511ea085c56a6",
+      "faceLoops": "d0e4730dc4cbd3d858ab2b00b63f1df8b0e60d8aa9bfc510fb43d19aa048dcb6",
+      "edges": "2db64b3ee508608023b3aede145a7420f21818f29a7d3d265578ce0e8f407812",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "6917741c03e2449f9d02868e1826607348e5f6aee825adfbce8bfe42db290dd2"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Fifth metatarsal bone.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "knee_joint": {
+      "vertices": 380,
+      "faces": 376,
+      "positions": "1d839a47d607e5651be1cc25938fd47b9f29002471c7f0f5bc18842a5f85156d",
+      "loops": "644aebc43e5895dc0ac3e01949281000487b7d5a3e79c17d6535d44bc2363f09",
+      "faceLoops": "a5c41243e496aea7d615854587a41ff03dab995e3bb15e13f59141415a3e163d",
+      "edges": "f2cd253ed5e96dcc9f0448e58e1fe2e585b016245240db9e3a6a95beef40c645",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "8449d337a3505b11a4529eb1f5a4386e8768409a4bac1a4cd7f8662b0788d584"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Medial meniscus.r",
+        "Lateral meniscus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "derived_illustration",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "tibfib_proximal": {
+      "vertices": 280,
+      "faces": 280,
+      "positions": "9c5f74518969eee659fdee0ef7371f88df18b40f7eb1302ba02abca4d4235422",
+      "loops": "30e52647a11713d41eb74481e5cc2112375017f0a2979a59d576a34f3390ee09",
+      "faceLoops": "6288e58fbddeb442c041e1362427a923dddf51d0c08f01afed1b4bc3e301a170",
+      "edges": "86626ad005a5f5dff9069b2240e90a2635f7b3a28567c7b6d7e44cf9f3523fd9",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "666e30c43722e788320b826834c8a712b0fff1a089cbde80c2bfecbc5e11f5f1"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Articular capsule of superior tibiofibular joint.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "derived_illustration",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "tibfib_distal": {
+      "vertices": 252,
+      "faces": 248,
+      "positions": "97080562335c96c01dacb53180e8927909e553b0305f19501e6e90b568399759",
+      "loops": "9597b6949fdfb240ddd0aad04dc7ec1de0fb93256309708be1814778d22919e4",
+      "faceLoops": "ad9aad51e4b02b14a9e73ff59d92a5adb3236ea0ff0b7c4a5f723e4aaff76aff",
+      "edges": "c51c0488d8f65399fddab390cd17cab910e46fbe3adb47bd4d8b1d16695784e3",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "505d6ef2654eb4336cb4bf5fe866a91834eb5e9d193772dfe5eb8bba16123ca3"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Anterior tibiofibular ligament.r",
+        "Posterior tibiofibular ligament.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "derived_illustration",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "talocrural": {
+      "vertices": 170,
+      "faces": 247,
+      "positions": "b3f2901e3fce40c44c58534c6846ab5ef301c9938dc6ce3e6a3de405f39c4637",
+      "loops": "7ae0e1cdd9511af7472c6b8f2e67250ef28afc67899dd579da2e31b769cb72d6",
+      "faceLoops": "569eddfad94ba8da384434c5da9b5187b1133942abf4d041c34f35f83a6e9109",
+      "edges": "c6132d4d25577e3362c669028772dfba3ee8c9dafb4cc320624ec822103de298",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "17af0eca687010b56e17df1292e6d3cfb1abbec07331f3d1b0ca1ac2d7d2b1c5"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Talus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "derived_illustration",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "subtalar": {
+      "vertices": 127,
+      "faces": 177,
+      "positions": "f5964ebe77e7c77ddffaeab945fbe776012a5e6edaf383d90a12920a221a0e5e",
+      "loops": "39744025b3483a3871e8cfde22d44102a5b9d0b2b9e7055313aaa45f5261ab02",
+      "faceLoops": "c5468e39b5d3e73c502c36a1af3e5de68b4023b4ea8044c015423ccec90bb334",
+      "edges": "e12ecea083b42482737a17320f09d8492c1958d6913a4f453477751cc07a4f26",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "2e437f6b20c5f7f61821a7a77de9b4b1bd6525b8296db452cf8e71c8c7cb506c"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Talus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "derived_illustration",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "tibial_cartilage": {
+      "vertices": 104,
+      "faces": 140,
+      "positions": "a878455daed9754e847ca1971088d6745327eb3377596de29a75989495b47a2c",
+      "loops": "30a8301fb2151802db713c6a9c0667d11548bca4b01d4244f9697746ed530780",
+      "faceLoops": "03dac5742815e1b7a18945884474c2d3294c98e336ea8be2d19afb3f8dd253ab",
+      "edges": "54057b2e9fcd5ffc0e069d80114a967cde0a465eaca8ec5fa4fc39ddeb8c6f7f",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "a01e27cbedcb3619d45cbe24820524bc01222cb6338af8abe00107600280e427"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Tibia.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "tibialis_anterior": {
+      "vertices": 1306,
+      "faces": 2601,
+      "positions": "a70fefd94b1d768904ae3d0d048dbd65b312d2c3e61dbbf248e37756826aff0d",
+      "loops": "ada2d62ce3b111c02e22a59ae1d9ebe95bafb0c899eca73b2c2b88b1be514319",
+      "faceLoops": "c14d59ecc98e809170bdb7964d05b0b85306ed7e19adeb4e992e34f3f56822cb",
+      "edges": "e378b87cfdf97fbf93414db8a5ef2832373cbdd73563fad9824dc284178096b3",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "9f0106b35c82060c1f81948bd69c9f9c1595f1bb8644531271efe7bee88b484f"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Tibialis anterior muscle.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "ta_tendon": {
+      "vertices": 472,
+      "faces": 925,
+      "positions": "0bd9b9cb5dc0a9471deba815328ed67dac4e141ddf12acd97bfb936eff310cf4",
+      "loops": "c59e2959ffc0346637c22e6f31fee1a154a0a0e1112571046ea2574a6dc27e86",
+      "faceLoops": "33754540b136799725143981fa1e6455ba95c2ddf2ccee2b8852f765c171c1c2",
+      "edges": "24a848bc79b39a972f47b430828353afb1dc07148589d3490d523568876cd22b",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "3e12b30476d170418d7d449b595c139d74be3f8548864166639715688a611973"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Tibialis anterior muscle.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "extensor_hallucis_longus": {
+      "vertices": 671,
+      "faces": 1321,
+      "positions": "b585999ec5ecbdd53a2d361e6558dbafbb965835a0563ccac2cebbb31a7dacf5",
+      "loops": "bdff30efbc76bf43453e171f2243b428ea6bb8d19b7a5ff3b81d40b42a1277c1",
+      "faceLoops": "ae18e44c575d55207ca40e3924a0d7cda3536cb1c15d783afed80ceae34c7e9b",
+      "edges": "e144d30d0e442e4b7b8e2e150045acdfd46e80f93715296f441ee1c1f7e63067",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "587ba91c6850f1325de1dd4cfd403db4ad1f2c8b10e4beac9ce426582e676d65"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Extensor hallucis longus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "extensor_digitorum_longus": {
+      "vertices": 1371,
+      "faces": 2722,
+      "positions": "520cd330cb333ae6cc25b7044eb1a016ecbf72f4f9e1b7e457270a194839cbd9",
+      "loops": "a064dd1bbd5bf61f695cfecc52009aa0c4214537002ae82f440fef5a28a634a3",
+      "faceLoops": "2bed947afaec5088739d65fd31add751b4c5fd329a9616b1d51615d185e9bf36",
+      "edges": "1516c3f6470ced8908776917bd41fdf27e2675ca0ebe7fb203ff672bc3b36897",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "8cef5dadfcee1fa54801c869aec58cbc0f7043248cdecaeb902d45192cc31eed"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Extensor digitorum longus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "fibularis_tertius": {
+      "vertices": 294,
+      "faces": 586,
+      "positions": "4c41925b612a6c35a93f3fa5d7f39c5bdf5751a483527e51bd8146f5d870ba47",
+      "loops": "1a91a5bf142705d35384bdb61b12e63d2e3c61e0dd27064a04cb55d77fee6137",
+      "faceLoops": "de98417fa6092db0b46c24d6546d146d48633a8bf1b5d7e0c9e5fd1f62aca061",
+      "edges": "f33622309c8ff7479acb8b23ca8856166f05d65307ca20d47406105fc595b106",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "ad640b6d5b985dfcdb76ca92cf57caad13c8d26b7634e93af7400fa20717a655"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Fibularis tertius muscle.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "fibularis_longus": {
+      "vertices": 1769,
+      "faces": 3557,
+      "positions": "b40c5ef67676460b1eec51e2ea21b949ab420f2b6643a76332aa9dd68eda7f74",
+      "loops": "8d888e98923f0891234d636b5cda06e3b5e92478c3dce9da4bc4a899ccac6fd2",
+      "faceLoops": "84b2b905bdcf9d1a29e25fd58ddbfdffdf8de91dfa270b9532b8a3fea2cd7990",
+      "edges": "9d70ef50dbda35575d42641b321073c7aaec8d3537a602010bc0e033e5168ae3",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "364bb3a4e7eeaf1b5e5146cf0223caf654f585e6f98ea31d27241ea7330b7219"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Fibularis longus muscle.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "fl_tendon": {
+      "vertices": 993,
+      "faces": 1965,
+      "positions": "6cc992176dce39fd42ef826b7cc8c5d4ca6e0868b3492360f7202c5b083f9293",
+      "loops": "9975b0cf8b4128acb1786ca180c8ad4012e2e1713c63f3d3ca51857632028ea8",
+      "faceLoops": "4f67bdd72e0c7f63f4c0c3962083f1f7361ebacc3cb72ea4ac4111141cbc3cb1",
+      "edges": "05ad4f559482f74880edf88fed090c65fc96c54c65d3fb178ce267354d0143f0",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "3ebfbb3cd398d0114d8b75e195061694d1a2595be4d975ddfa85446d0dfbaf62"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Fibularis longus muscle.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "fibularis_brevis": {
+      "vertices": 1130,
+      "faces": 2234,
+      "positions": "a3e862b7203c95c636f7dfe70abddf8a74f6b010f6da84876ffb53b0852252a6",
+      "loops": "2e0f1f44f55e9776c919dad8e069770a366a1a78c830d45b0cdc3b018a4ddeee",
+      "faceLoops": "a41cb53e9a9c3fa1c45013a387cad65bef56dcd22323d79744dc505a25f680f8",
+      "edges": "0ef7f6bfe5af2873fc482d7ec0ce2817f71c1e42dcf51e8bc82f134fe76d04d0",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "a9b29ba27c9b0bf2faaf85680039779543b607af3ee783b485592bce890aae20"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Fibularis brevis muscle.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "fb_tendon": {
+      "vertices": 617,
+      "faces": 1212,
+      "positions": "da0965a01097c43bc11a206d2913312d10896be9ff8e3276b29c0f71ee69e70c",
+      "loops": "256f178fc0a82a975b3eb409250081e8d09953af5eefc592e6e08315cbfba1f0",
+      "faceLoops": "b3bef02a0223c332d1fb032befcf2cd7987a0aae192daa26827a9d40be5d2977",
+      "edges": "bb326215b7a58349eb10548f0df497dd1900bb45fb23dcaf995c16a40187a1f0",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "b7cf7b8d7d9a73799ab8e6413494285d04c7468cddd87a6935f2255395408c4d"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Fibularis brevis muscle.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "gastrocnemius_medial": {
+      "vertices": 3233,
+      "faces": 6460,
+      "positions": "f95fe9094b1877613b186a6d433e01553e5674cf6d31da91c904f79200c7d761",
+      "loops": "e8bfd53e69930ce3c88836c123447c9510c53d06ff1c0d76ec3eefcf23d72e2a",
+      "faceLoops": "8dc214c61d1551592b0ae7603d3b1b4caa7744dbe32c4f2d83ce2ba75ddd0208",
+      "edges": "63a3844f688520c16990450e6e4ec99e3f20b8dcb1945bff207f12680988d9e2",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "b690ac252c5756f8f00f201e314300b388ce2e157fbc680c67bbb714ca6d3f35"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Medial head of gastrocnemius.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "gastrocnemius_lateral": {
+      "vertices": 2454,
+      "faces": 4908,
+      "positions": "b50d7e99ef72a649e93f5d221b1c6db1c4c63c486213c044ac85aafdea678a5a",
+      "loops": "874ba90c35c10253326e64ede9f856f5c4d8e21fe24fe2d7d99a8ab2adbad8e0",
+      "faceLoops": "d00979477982bc612aa7c957fa9787a0499f905da848f1e8f05fd6fd10c2aa83",
+      "edges": "3e00bc92c9da74bb9ec7b8545eb8979211cfa7aac1702e7897bee5786440db4f",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "709a281814d8cb1661eece14a02d149637bd98d74e5ca4b120d182a09a67057e"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Lateral head of gastrocnemius.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "soleus": {
+      "vertices": 3379,
+      "faces": 6774,
+      "positions": "c0f5f61928b36722406613691ec9b23c92cfb7c9eca9c3c153213932e20bb0e0",
+      "loops": "f0063ba217e76118ae2adb9d49060fe136e5c9f4b5c022df9e9770bb6fda147b",
+      "faceLoops": "be725873aee65b3139a46309d74243acfd891fd1e0d8986a14d4cf668cca75e5",
+      "edges": "8098b3c7930fa23cf6b8c92309d89e414c69277516ea470dea544bb7b208d721",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "b67721ae4ccc722ff45ed96aea451db295c0cf60ca22e9fa7270ab6aa6909239"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Soleus muscle.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "plantaris": {
+      "vertices": 1103,
+      "faces": 2173,
+      "positions": "b2fd277f63be0f3fec3257f3edbc59f07f71ed084ff98ab7869f06b4412eebad",
+      "loops": "96916c555d11791aed0685531217f7acd51f95b3ff7093628aea986eafebd17e",
+      "faceLoops": "718391fcd816dcb686ad888f81c2a7b439f8a43036d85ce0bdc0e7d3ef186bb9",
+      "edges": "52bb9c3289f3aa5ad224a2ad1e35698c7110f9cc11fd2b0d6bc599f9704ae336",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "d30c116e78d18a6fdf52d184281b9102c1fc23b8241f9db388be6f0115cd0b84"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Plantaris muscle.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "popliteus": {
+      "vertices": 566,
+      "faces": 1132,
+      "positions": "1c345edcea7937ddb14f400cbfdca6a4f30b8119855f3dc897487892bbb6747a",
+      "loops": "735cd5db238c6eb203794369bc36a48687614d0950de9f83cafe279e5cc7d7f5",
+      "faceLoops": "a2707dd96b92d05e12f22e41cab9e4b17c7ec768ba0165c6a3de3b39e5228a50",
+      "edges": "1fe274273da9c3886fdbf3315f4ea4daf8dac440a8d0fb12f36a21233f452ef4",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "3c25ef6b0ae023c3974d28cac51073528507c7aaa7db480aac0c6a2d8f6ffbc0"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Popliteus muscle.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "tibialis_posterior": {
+      "vertices": 1331,
+      "faces": 2646,
+      "positions": "a28ceea5fcc9ca7939b289da11a78a1b288cf833097da190f95ad8b368aadb9c",
+      "loops": "9c98418858b0ae900b27ce680577ddf4263034d57c6ac36d77dabdb0c8930e97",
+      "faceLoops": "e123aa398ce6e7e5281c1bf244bfb0253658a3f5a3d1161f2dbb233451eeac7a",
+      "edges": "a44842abc4fdbff55e5c1e9a09c54aca50f44c44d9e479e8b1e81079a478c6c4",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "7cfd06ffeba5cb088f20604796392d33b75a486b13d869bb74b9366a917992a9"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Tibialis posterior muscle.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "tp_tendon": {
+      "vertices": 1424,
+      "faces": 2880,
+      "positions": "1ba3f542b9f829db8bf9ac9e21b5774cc263159bc3f9a5886e9f3bfb7d0d3d8b",
+      "loops": "4facc2a9384934eea932850594a6fc04c3beb5174769d6a1bd517c47802a09ce",
+      "faceLoops": "bd181e33e0c35d2a1c57f7988ac23c03cdfe6cb0d63e9f28d51b7f6554bafb23",
+      "edges": "95206662011b57fd48bce126b7d49f4384060d68174377fef57de89b92cbfd5a",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "bf2e2df72b9e6e8bdbdeeebe747fe8228d62a0476077f634245f3910fd67a6fd"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Tibialis posterior muscle.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "flexor_digitorum_longus": {
+      "vertices": 1475,
+      "faces": 2914,
+      "positions": "fea79ee265d8a44f6e9fdd9836101e497ea3fef4f9bd6a39a5d3ece7d9ee1f7d",
+      "loops": "3d5207e938434a71a7cfbaf0f3963375166484feb70940991be286b280a154d1",
+      "faceLoops": "693684a881d4d12288a22aac0dcd773712514552ee3f683c6bc59dccaf1cf4a8",
+      "edges": "e4ae730326a8c06a70ff9ffc15f129289f3e7b0b30c52052481e5dd218cf5ebe",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "3d913b991a7004434e17e3cbd9ff55697db52fa180f388b31f33b15b6319c313"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Flexor digitorum longus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "flexor_hallucis_longus": {
+      "vertices": 1896,
+      "faces": 3754,
+      "positions": "d03954519e6d42ae402e17827a76fd69f4b8b1bb033f97d65614a350c1869d23",
+      "loops": "c40db0632aff36e4ae3375879a753764a151244913e8fbd2ccb37ee272719dc6",
+      "faceLoops": "fd875cc7f6176a66dbf3858cdaedf1247c88338af9a8716c3ab47d60bb037a90",
+      "edges": "8da22287dd2593475be8ae770fafb0d7978f75e8555261e37da510bba81b83ad",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "8c0c9ebb5a096680ab208d98879e714da45608f12bd7666f5c7c03052c6808de"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Flexor hallucis longus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "achilles": {
+      "vertices": 2190,
+      "faces": 4334,
+      "positions": "bc388ff742c45f8e4f04a4f54e8ada93e4e22e563599103c08ad52f45e89b690",
+      "loops": "31f7997c3d1cb8d8a1f16494afe42ea9821fed814a5a4798e32718ed899cc575",
+      "faceLoops": "4644653c5757ffe31ffe3b96235dde3976cc95ea1970ce228d9d92438cd2fea5",
+      "edges": "5c249e92ad42c03448e690978ea8c5a9bbfa08eabb317a629ec0e6f2404e6c19",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "45b8858e75b8020938ec19976b8b831918cc230a3530b51426384276dc3c4be0"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Calcaneal tendon.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "atfl": {
+      "vertices": 18,
+      "faces": 16,
+      "positions": "70d60aba17e1afad59bbdb8eca00b29d17cdf0203561d88e656dd5f1ab961178",
+      "loops": "9213fb29b32ec2dea18a080c00e0c10ac1e45068f963c8d7e6eee984ddb60e75",
+      "faceLoops": "42abb82472f59af6f4f5e45495eecbc644513f842447b000d4b56d170c0aab60",
+      "edges": "f1a3b42040e78168d7afbe5165c18d807980a7e3629cb8cfbfd9632fcf9c7d4f",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "e7519e95fad7386b30ca598722031d660efe761455aaa28c406da8d94271c0a8"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Anterior talofibular ligament.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "cfl": {
+      "vertices": 18,
+      "faces": 16,
+      "positions": "8eca5bcf7a3ff769fd79b582b0d91c87be3b9714b2ba5050780f7e950a70e82b",
+      "loops": "9213fb29b32ec2dea18a080c00e0c10ac1e45068f963c8d7e6eee984ddb60e75",
+      "faceLoops": "42abb82472f59af6f4f5e45495eecbc644513f842447b000d4b56d170c0aab60",
+      "edges": "f1a3b42040e78168d7afbe5165c18d807980a7e3629cb8cfbfd9632fcf9c7d4f",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "e7519e95fad7386b30ca598722031d660efe761455aaa28c406da8d94271c0a8"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Calcaneofibular ligament.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "ptfl": {
+      "vertices": 18,
+      "faces": 16,
+      "positions": "dab15c9d5665cf7534c7fba114378fbc7594093cf8f428e2d00f9d37cf02327e",
+      "loops": "9213fb29b32ec2dea18a080c00e0c10ac1e45068f963c8d7e6eee984ddb60e75",
+      "faceLoops": "42abb82472f59af6f4f5e45495eecbc644513f842447b000d4b56d170c0aab60",
+      "edges": "f1a3b42040e78168d7afbe5165c18d807980a7e3629cb8cfbfd9632fcf9c7d4f",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "e7519e95fad7386b30ca598722031d660efe761455aaa28c406da8d94271c0a8"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Posterior talofibular ligament.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "deltoid": {
+      "vertices": 150,
+      "faces": 144,
+      "positions": "798882153dfcb80e4d567e6e41f6b589e42109234ff4909a19dc4948fefbf0e5",
+      "loops": "16f4c98f6367e91e6c04dd9e1364d0f95485076e56e517ccfd72a36cd8e20c4d",
+      "faceLoops": "0e17dafdece2740722ec0170e752be622eae429524d6ea9709bc9767bf1bcf9f",
+      "edges": "908948651b111289fe8e5a9714ca836aba2cbd35634a007197ffbe2afc9c83bb",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "1479a06f9078b25b594cdb5d25f0dbd9d977f01e349819a83ce68d0b7d676858"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Tibionavicular ligament.r",
+        "Tibiocalcaneal ligament.r",
+        "Posterior tibiotalar ligament.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "syndesmosis": {
+      "vertices": 306,
+      "faces": 300,
+      "positions": "822e89a2a7e97baf49358d4b14bc6f2bfd16251822955aedb834aa86762a3769",
+      "loops": "e30362fe6270388746eb8d6d104b1aa81aa55ff88b00f73dbbae5c7edef56584",
+      "faceLoops": "ccee8774d8704f73506dce258a581b11cd290a2c017e9c8d02e75c9bb04a256e",
+      "edges": "09db87d679124f0a7570e12626606504654f656d1a0b2622628156f638e9f078",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "b8634d6cab5de0f2a99efef29029253befb41f0d83a34812fa9104bbbfad687a"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Anterior tibiofibular ligament.r",
+        "Posterior tibiofibular ligament.r",
+        "Transverse tibiofibular ligament.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "common_fibular_nerve": {
+      "vertices": 1020,
+      "faces": 1008,
+      "positions": "20c21484a9b9efa4819c821bc16694f99bdaa8328fa4a2fe12fd31e1076507f2",
+      "loops": "dc8ca7dcef24fa7e04237fc0cf1599194f29fbf4edb77eb9bb3b3104fe9f3a57",
+      "faceLoops": "2f6e862cb00bc2555e4fb03c0f467fbc7b5970070a9bf56d5eac5328242cd9c8",
+      "edges": "6b959374fa09183eecf52677a22cce48adbfeb867dafca8b24902db43b6902b6",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "df920a365bcb9641a5690a63ce7a9e405cdd9f03892dca3bcce353dcd8dbc863"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Common fibular nerve.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "retrocalcaneal_bursa": {
+      "vertices": 274,
+      "faces": 272,
+      "positions": "43da1bfe64dd8fe1942738d00d5981292eae0e81b5e3b59d9f325eb06d0ccf0e",
+      "loops": "ed1ec3172db902f1ade3a85f23954f0aac6daf5aa36c074f15ac5bcde0816667",
+      "faceLoops": "c5874e32a7aa722d79d1ad7f060b1d6fa256c3d13642d9955fb2d578d697a929",
+      "edges": "ddeee15a227a776466359e600b383b09faf0aae399628ddc9f18bc953432de61",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "7ef5ecde246daf9ba169b40cc3f9f72b743337083386df829fe6cd75c8db1a52"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Subtendinous calcaneal bursa.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "cuboid": {
+      "vertices": 501,
+      "faces": 994,
+      "positions": "87459cf815714324eda94cf33335ec2b88d2dac2b9fdd8eb5fec70c5cdb1d89b",
+      "loops": "accb2f69c0c674e838d823523b5223c0bbcba9b420346e1406128f5096ac3b13",
+      "faceLoops": "5db179d846dc684142c0eb8b7216b240f127c9cc019a765554327a952e2bada0",
+      "edges": "9d8b206c1cc5f001a5924ffe28a7c5c611b6eed495f02fb8b8f81dbda7729abf",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "0ef70654f2d11208ba26c4554c98d81b4f3f9634db53b3a5462265242488f693"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Cuboid bone.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "intermediate_cuneiform": {
+      "vertices": 224,
+      "faces": 444,
+      "positions": "89b9af535c518f9d059a4e0f358251481db3fbda13425187dc2357990849c568",
+      "loops": "ca90435d9de7fbd54a339fd163ac420155ae75e70c3f719b23160ac17105e37e",
+      "faceLoops": "2ab758b4a811b945ae84994c239eb718159aeee291bc08c1d842c4e45c405fbe",
+      "edges": "8065133dc5497cfb2f3d4ef84d7bb9c288a48359729e60b4b27722a5131fac18",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "02b0582cf9c3111a5f774b5d87e937a01dcb9997c35a9a41661c1d47a78b2733"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Intermediate cuneiform bone.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "lateral_cuneiform": {
+      "vertices": 321,
+      "faces": 632,
+      "positions": "3e5ef365532548c057a985400fc276abad2e72cfbe14299ab8b123dfbb3fc136",
+      "loops": "a6fd624f0f28e959db0665f6d1d082d0ce4dc23282e477c9cb83c54af398ae66",
+      "faceLoops": "57b36d22178a4e91c6994bf8d71d94b950cf431930a6a24aea041df11b4bd1ad",
+      "edges": "8a82c189d5b28bf3c352e5d996e17873502560d651c2123f54da557264a61e5e",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "ac889b1acfe35901de2b65d931dd1534d1169fb0fd96f4a8fe0cd86044b333a0"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Lateral cuneiform bone.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "metatarsal_2": {
+      "vertices": 347,
+      "faces": 690,
+      "positions": "c1c9cb2a8d51f688bc25820a7a96baee0a9b20b7b502a9a0797c5694af2240ca",
+      "loops": "b13a3b29e18017fde49eb74bcbddbe0b1570e55c8ab15f3ba8a61a7519eaa2dc",
+      "faceLoops": "37648d7f635174ba26b14a5bdeb959249ee773f1d415834db9ecdbc570831351",
+      "edges": "ee1950e25978621a7fc4539453e727b5092598b7b333b4ba463d741d747ac4fb",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "94959cc7efdd764980b2ee42007edb20f6798f8b46b7bde85efc6e5b9eda5590"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Second metatarsal bone.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "metatarsal_3": {
+      "vertices": 409,
+      "faces": 804,
+      "positions": "8094da81892033524419b96ce9d6c199a6003bcdd9346718f78624ce5c8e0fae",
+      "loops": "078e598ac3c45d7ef4588109e1c3701e9851c89d99e24fdc1dd495fb3524f3db",
+      "faceLoops": "1d7494b658826a88831797ed754de5231c25cd0381f5ac2110ece49852334000",
+      "edges": "09b0283303f24fa4afeaa320b0e595948bb8013f87bbbbaeac8cb6a892137870",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "901e5b054ae501ae70e1955b8ec62942a12a17bb0a7f3d5a58f3d524278513d7"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Third metatarsal bone.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "metatarsal_4": {
+      "vertices": 419,
+      "faces": 732,
+      "positions": "7fda5d465587c9feb99442281520b68168abce47bbc3dbf8666e301691c8db63",
+      "loops": "368faa06f1965ff6001c55436f525c0d27647d931fb09f2bad28b528abbe3968",
+      "faceLoops": "315797845ae61a02a807180dfa9a36748dbce5c9f880fec6e06f3d86513a117f",
+      "edges": "c8b6ea6480aca61360c4336dc3b0c4a55babad6bc17a8bef3a27a9efa612034a",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "f490a70dbf2054c287a8b4b9b49da7d67d74c9aa7d93e3f60c12300f56688451"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Fourth metatarsal bone.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "sesamoids": {
+      "vertices": 149,
+      "faces": 290,
+      "positions": "a4fe3be23f15843e02553f581dde75c1c534b52af2a67b5bef1f38254821fa00",
+      "loops": "081ee9d1f7aeeba4daeb61a5ef089bb5359954f8dfcd41c2459cc26668f2243d",
+      "faceLoops": "255f9aab2280495de29c9602786dfa0300549854628dff91cf741b6442faba7e",
+      "edges": "0838567d10f3d7f1489cdb87fbffb08dab9340e35816d234162b1e52c25098f1",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "0754376e4c111187b6c68b2495cbfdfc641c9405097f805e5f9eeb714b412fb9"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Sesamoid bones of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "extensor_digitorum_brevis": {
+      "vertices": 1596,
+      "faces": 3184,
+      "positions": "b0e67a11e960775158c39e7cf4a3b43ef315decdac6156cea02f21a6e9972c2d",
+      "loops": "10fe2569d08c28ff3f81c892b7eb539c6567f9cee1be5bb51316e7f35193107f",
+      "faceLoops": "9c0433470624c06b5dcfc54093376459fb2f30668b3e1a4670433815b0dadc8c",
+      "edges": "e3b20906895a463f9a25904bf5ea802f87e80c73665ac16b0dbe08d5a8b8dab5",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "648c5038b9557d254d95a1e42700d9694b444a69d5adf208a1c206365a76e88b"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Extensor digitorum brevis.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "extensor_hallucis_brevis": {
+      "vertices": 561,
+      "faces": 1118,
+      "positions": "caf6b6ba21ead637b9746a270823f3c629c1810ecede123789e01741928183dc",
+      "loops": "bafbdaedadf661e3cfe87c90c8f81c800e5ab32a742d89aae22c1e124cbe4fc6",
+      "faceLoops": "84c8bd3f2d482e163abc4605bce2835530b58240e31fa6ba2cf0edcb79a012c2",
+      "edges": "ab4914092488310296d1e9c62b9fa4cb5964b8356330fc9554538c9e8da18c63",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "197c5a3d236e4c23fef59e7a479568aa575df75761cca6b7fc5d681c7637f3c4"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Extensor hallucis brevis.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "abductor_hallucis": {
+      "vertices": 844,
+      "faces": 1687,
+      "positions": "9ffb8ba8e96c42b4837cac8501ecb3a348bbfcbb24e290a866070a36f6652313",
+      "loops": "98909182c80b9e6b3877b05ef8d0513ec69e7973e1403a01b2e66461a9f83f28",
+      "faceLoops": "3feefcf3517f786e7aa4c0c7db3fbd53c4bb158037977988ec97b48eb3640a9f",
+      "edges": "d02ec53562cb9f2585d662c7c8e6e3cfbffa25cd6e32366b2993c2747888c5fc",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "03256c958e36d9464d87b07788af3c0e56f9af5404773d774364ca6a37453404"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Abductor hallucis.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "flexor_digitorum_brevis": {
+      "vertices": 1610,
+      "faces": 3224,
+      "positions": "d6cd22284f7c4c6af14b41113a0da0266b326bc5c7c2ceebd323daf525ea5cb6",
+      "loops": "58ad04b36f7d45d7f63ba754b89ff3027ffbcc5ceabc8bee511462620502d798",
+      "faceLoops": "d574006410cb26490be3930ca8ea93c9a5c6e7aeb9ef80a3821239205c2a780a",
+      "edges": "5793ad549c694966425e4276de139e345f1f42d964850db439e61e24a88d186a",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "3e2b371f421d57b573ca69972a6ded60d925895de3ee78d66013149f71b920ee"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Flexor digitorum brevis.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "foot_interossei": {
+      "vertices": 975,
+      "faces": 1946,
+      "positions": "fb7ab9eeb577014d148dc8317834017e1f184891cbe2e58e819b0fde8c34654f",
+      "loops": "1b3f0faa18a5e1179d1a116f614211d323c53a4f4f67fde75faa01fc69059f08",
+      "faceLoops": "e660c0dfb75aabeb2f922da326c90884d03735b7324310b3f1cabb8803bd0239",
+      "edges": "2e6e2ce8e2c54bbf13995cdd34175afabac39512a5e41ecc68ffdc2f44030742",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "424d6f8297e3c3d86b50383a825ec262f23dac06e1293df01e7622e74ee3ab08"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Dorsal interossei muscles of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "foot_lumbricals": {
+      "vertices": 207,
+      "faces": 418,
+      "positions": "b06a6102761309651136580b28d3d9ec738deecde495c875ff948f110d372a3a",
+      "loops": "ea8656bde6e6f3348841757ea0e366b1b9bfe7c55375eb07c0b4312493c39a08",
+      "faceLoops": "ef8efef3cb10e4f5049b7346945f319a534bd3e00019e32a603f16e993731fbb",
+      "edges": "dc027c04216785734fadc65de0c5c2e9c4fe6466ea4de0bcc99b1f1870389e82",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "4e08fe22ce31d7fa0d490dcabb47404174f199a3654a31a7700410d2408bd4b6"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Lumbrical muscles of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "toe_1_proximal": {
+      "vertices": 268,
+      "faces": 517,
+      "positions": "5b5fce7cad626cafff5848bcf3556250e5843ed69aaeb6b5ab1798c44d851c8b",
+      "loops": "bd26aa580f9443037392315302220ce786b068988ec7ebbf2af6c39aa29c7caa",
+      "faceLoops": "6b753af1979a9c8e4531c5f1f676b6740af4c9ffa454f0e8b66e3cfee0c1774c",
+      "edges": "34f59850510bb6250122751b2c396653363f047d41ad8a1644541b09a8ec6520",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "0e8829a7b89ca3a1b2566c590a38d29eb8c321ecb6d8efecade4f6203003143a"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Proximal phalanx of first finger of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "toe_1_distal": {
+      "vertices": 235,
+      "faces": 466,
+      "positions": "a067db5833f6ee1cdcc29d40815893b2c853d1fa5118dc9df64709e16b884dfa",
+      "loops": "4ea7237ccc4057f39d8d6d8e13e23b4043e389c42cdb46a6729474bbff7c3681",
+      "faceLoops": "1e486e8a17b80bf0f76aff4b647b36db87344022fb72336b15aaccdcf154022a",
+      "edges": "35b558b8c9e291eadc57b9c65b013bd3252eac4aff996b68438c861603b008f5",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "5216d057198394ab1f8c5021cbd975c73683a9374ad5c1b5ddb3e3ab9ea82e97"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Distal phalanx of first finger of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "toe_2_proximal": {
+      "vertices": 215,
+      "faces": 424,
+      "positions": "63dc9255aa34f52aa88cacda1f714c84d7cc0f02769a437c07baf8e7b5d64b05",
+      "loops": "94f56d0e8055871b6981a79b5330e5b69735d689a45cb0baf5edba73c9d7cf51",
+      "faceLoops": "b3c27eaf491353b0cc4cf5e5098cf4d6f4e4522a33bcf540aca692f1838d481e",
+      "edges": "7caaa9ba7c55db615312477354814a493fe5d6e68bbf1b8f170ee387dc8cd1e5",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "586220a977601c3a994fd10f1f8951cdd3860e898d681472935cc62156748a7c"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Proximal phalanx of second finger of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "toe_2_middle": {
+      "vertices": 193,
+      "faces": 326,
+      "positions": "c66d12a3730c96df5805f5cc4beb18cd360cfdf97ce61e7edcb15c50c35b96e3",
+      "loops": "6c21211e7274486da3978344c364caa8905d0818f9082e86c152c0e82a6db398",
+      "faceLoops": "948554501559cf33224cfcd2b78f49c91a676a12dbc53f07f5e3977c8fbfeb8c",
+      "edges": "cdf5c8d6eadc64a2627a6dda58c6ac50365ff1012e2aff2401389cbd6d657812",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "98bb882b966e4e609c9fae2aaf799f5fe8235aa59f021fda6060ad9a2c23d0c0"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Middle phalanx of second finger of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "toe_2_distal": {
+      "vertices": 120,
+      "faces": 236,
+      "positions": "102f7664fdbd1e4f819bd71aaf93466411a8e6a2f229bab6bc918c01d8bea364",
+      "loops": "bf6b4a8b536a71d5d94ad689f0c4c56a1a53206ba1c6f5ec9ca3e22259fb2e1b",
+      "faceLoops": "1904b1ea62d2ff759c012a21f863bd1ad55598d26fa123a9bf11e403987a9f58",
+      "edges": "0b26eb9102f863062262ee80475ee96ca1d3b0a5142d3b3bc29ce46418b09fe4",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "b5e366a257ebbfb409f26d2e438ecedebd6a161fa3d053791e2e227cc02c591f"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Distal phalanx of second finger of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "toe_3_proximal": {
+      "vertices": 232,
+      "faces": 458,
+      "positions": "1aae99f91530f561c193b59be7f2b5cc8f7097eae37d78a8aa1f5fc5172d9069",
+      "loops": "7ef6ae2d5b18a4382e165c3fe1ab2f8e6f0616715170c2ecbea04840fc0a307c",
+      "faceLoops": "826c5a0bc43945b5728a7d74e785a51f1726838ec5fcf0f62f795d282c0fac91",
+      "edges": "204a2297a64949ba97e2a15ba61adc7b3bb2b8a562c0372f6168eecf5915a575",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "a441789cb28ff2bf07c90b9b6f151b648b834c89f913c8ad3b8688bfa6204856"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Proximal phalanx of third finger of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "toe_3_middle": {
+      "vertices": 202,
+      "faces": 359,
+      "positions": "44ac05634cd121386858f708f8c9d5a37c4dbc709f977ad2812cbfa4119d7b8a",
+      "loops": "dafe879583d7892a08a5a24feda8db000088cc7d186938dbe9dfedc7b29a4206",
+      "faceLoops": "94fa391024d5443224db63d4522655fd32cfc875858c86a50558bc1796fac6d1",
+      "edges": "76ac14956066e2f4992ba78200545d492379d406648671a9b4e22c00a994c3c9",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "16c642e4e444e9b9ac97793dffd1738ea4499ca1e1e618ba94aee19f8a9e6010"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Middle phalanx of third finger of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "toe_3_distal": {
+      "vertices": 161,
+      "faces": 318,
+      "positions": "764fd9dcee71987e3be7b462aeb930868ee4c00ff8882db33557033903b6eaab",
+      "loops": "c764bfca7c5d3d69589c60e2982f1c2833fa73f4c6f239e4bf11b1f6d3a65114",
+      "faceLoops": "f2638fbd8adaa2469bbf1e36bc487d21feab343b47d9decf6c9000dd45087dcf",
+      "edges": "3fb95b06f7a57a709bdc49a731bde322ffa82000ddf3f2104eab7a24e5659456",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "a1de01f3d3eb3ee5c2cda78c5384dbd8ca1d6988c8ab1b9732c16964f76f7312"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Distal phalanx of third finger of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "toe_4_proximal": {
+      "vertices": 232,
+      "faces": 460,
+      "positions": "ee9d1589c45f489fbbba59594f745bb368ee8850be9ceb3260e48674060b4abe",
+      "loops": "a25e63f0c0f9ea75ab6678b888303bda310030418d2020b23749c13610010105",
+      "faceLoops": "32002ce2e386e7c35b703c0f503c139f0bcc1d32070ca0ffa6e1abc20afe7b07",
+      "edges": "4b84045d1a06d0dd8dd3b49483223743898ec6e67171b6400f16f72dd0b0c009",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "103fa5996fffa3407e7554c77144d2f720750ec54f1e06f961adc17d516b16be"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Proximal phalanx of fourth finger of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "toe_4_middle": {
+      "vertices": 226,
+      "faces": 404,
+      "positions": "1bdb4f8c87c32dd60f057fd0e36b0d82bcdd3679e30a762a02bee1b0f6e53dbd",
+      "loops": "b0b4cf230e74732e6a2f66509ad48ed501a4f0757a489ede445a813adf98c8a6",
+      "faceLoops": "7b2d050d09f6365440304c53c2ec2ff2b00154c7a4121f33a18ba697cfefe205",
+      "edges": "22e852fccdb7e379a50db9d9c00693b86e635a80684e73e9016a632faea88326",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "c8d707d5422a966921823d46e116522d0a3861ca6cf3328572fad449d153bdd7"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Middle phalanx of fourth finger of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "toe_4_distal": {
+      "vertices": 141,
+      "faces": 278,
+      "positions": "e0e2df5f020ef5e55c33abcf6e4c50d17858bc226e3dc98b54fcc072efeedec5",
+      "loops": "2629812c89a7c21ddd478dd2371e0c2e0289c57b5d908c29ea7073f663eea95a",
+      "faceLoops": "0910aa6a347a5e85bd19f20e441e2e4fda3ac3acdf4c629b02d7245902f82fa9",
+      "edges": "ab0370984cbc31fd5c92cac27351b81799238f3156d8890c0a4c032a6a99534c",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "d65e0fb97d30bf0cb695483b2a51629db6922e2e83f83e7675d4a1adaaa9b5e3"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Distal phalanx of fourth finger of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "toe_5_proximal": {
+      "vertices": 260,
+      "faces": 516,
+      "positions": "01380f2e3a2856fc0ae02dafa7e5e28227e28b1fec02dd722b0a0040c1fa8115",
+      "loops": "00b9763b9f3d32aa78a532355f48b6ae3a92c00bce75994fde599267cfb8112f",
+      "faceLoops": "15d6e50918f0667cb0dc4a2e2172618d0dc2087fed1d6d9875353adfebfb00a6",
+      "edges": "e887dcbaf617f5750ba5719f23ebbeb81bd8b7b2fe1497021fb07279d8a50f46",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "62ff6cc5e326294704e9de7f3d7d08b5b617032410c8b7ded9fa6707645379f2"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Proximal phalanx of fifth finger of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "toe_5_middle": {
+      "vertices": 110,
+      "faces": 216,
+      "positions": "0e58e2b96d5bab182db45567cd670cd6bcc3d73b1d68b76ddf9b3b290601c13c",
+      "loops": "ccad70aee88a598ccd6522488bb4101d9b9612197e86edbc6caa4de766b4042b",
+      "faceLoops": "abf93e9f8d9530d506cacbfc6d7fa0c8a017e821df70c673a47669b855c95b08",
+      "edges": "5f07c8aba23457af1b2e2a2643272f1daf6be1f0d5b05ee57061e2d1e2b4ffb9",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "9d9d86a4037eff6fdba29d727c75771a3d0fa1753b081fc20441f2ca905b25b7"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Middle phalanx of fifth finger of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "toe_5_distal": {
+      "vertices": 120,
+      "faces": 222,
+      "positions": "1acdc5821a3ce6994feb55de7c50d51b80368dc87796d07e233fa8825d447156",
+      "loops": "728e67a31b63445a89b4315d2c0683e48fd8539f2971edf7c186c9bd8392e766",
+      "faceLoops": "78d4dc12eec1ed183902ebd9b2f83903a40b9e85025d8d97484f0fc57004a183",
+      "edges": "db68a97cd92830196b411593aa7edd66c9925f3ee1354e8d3028b9b34571fac1",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "56cb26cbaac7a8e5c3301ab346a5562c708bb9d874ff493f2615d1d3e02ed5c2"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Distal phalanx of fifth finger of foot.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "edl_tendon": {
+      "vertices": 2892,
+      "faces": 5638,
+      "positions": "de20f0b377322febdd8df4c21d86c3eb5b7da2738d86ae2992413c67d2616935",
+      "loops": "708f2c38702675c712f9fc3977c2759b8beb43403fee0dfedeaf6e62521e1599",
+      "faceLoops": "bd7212f81617e658fc9ef5dfaa5dec69fbf38c86299453cb4ec6324cb179ffa0",
+      "edges": "5182e6566f219dcbe3ebbbade61fd69ad645cdfad20962f897d53c1347abb12e",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "c0c49bbe112fa960f19d4a1fbee707317f38827a35e7d9a2f3e0324376e4d280"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Extensor digitorum longus.r",
+        "Tendon of extensor digitorum longus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "ehl_tendon": {
+      "vertices": 531,
+      "faces": 1041,
+      "positions": "525176fefe7707185a1a0ccbbdd1d2a66763c2870529e9d8aa0b38f26eddb75c",
+      "loops": "99178344cfedd967b3691fc8e11e4022c41b8c62e8540bf6b82e1f9efd17ed1e",
+      "faceLoops": "9319e795f2c335435d48d4b306d41440396a94369f1ffdc89b97d7fc676c2f81",
+      "edges": "37baf065561a6bd7773025d288a16946e64d173e3d7f0956c98874ab491c016a",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "21437505ebe98ba3639c3ae923e4b4f8dfb9c2985145856244ee3bf6ab55abad"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Extensor hallucis longus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "fhl_tendon": {
+      "vertices": 1081,
+      "faces": 2124,
+      "positions": "452d5ad6435a1136622b021098f91c286511bdf8b1b1938b0870b05de331a062",
+      "loops": "64f0dbdc87f670d99bf6028a5604cbf5e5d4cd682f77e2da79e6cf45a41d9f9d",
+      "faceLoops": "9fba1c1f4a1a12a98fc3e9d4259b01169b84f3bcb0700544056ad0e2eecbafec",
+      "edges": "f6b472d080e5b4ac2c52418b3644e8df7530c470b2918137bd011bc4cd440e7e",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "41c44f98a03e431ffff0d88e4e63ac717760707497a04f36656e2373d568c0a2"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Flexor hallucis longus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "fdl_tendon": {
+      "vertices": 1979,
+      "faces": 3922,
+      "positions": "0f87ac52f234032ea785b40686e64432927054675caa547b6284e36e03bd4a3d",
+      "loops": "fa80b319b5df9ce16f4a08bbd65d0c4dc65fe793ac75010d057ed1370e5407d6",
+      "faceLoops": "8b9c998aaa53a39bac5f1a9c7536c93f3c88eb082967d68d15984c1e05c6ea07",
+      "edges": "d00776bee705b64a7451e6d2f4f4637714eef6cd0c1a95e8f8d60ebf78dbb562",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "c04c0f054bfc1d5e4d2872717608b2819ad76c689a5332b34bee8bd09d495d76"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Flexor digitorum longus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "plantaris_tendon": {
+      "vertices": 1279,
+      "faces": 2525,
+      "positions": "fe71dec9311317a4661e1d598a66468bb7db188268d41860d75873bfbdf888d1",
+      "loops": "75b1dc788d3f37e18a55be28f3d306a7bcd3dda42d87394e21d002e013c7ab6c",
+      "faceLoops": "9916fca2565e8236262f8727c9eb3b784c17b9e6f4abbdfbf27b7a8f49191ae5",
+      "edges": "68366c882c9d888a76539340cdbe2467ecfc0669040cb9ad7cbd591145bb4c5d",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "c7868400407078948239a93751cf0cd28fdf569e71e0c343d53afdc46df34677"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Plantaris muscle.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "interosseous_membrane": {
+      "vertices": 6321,
+      "faces": 12642,
+      "positions": "83ce2d4dc9f854456fe7239ff35ffe978f3ce3af14e7fa7f301dcf4dcc7097c6",
+      "loops": "9d719e7cc2ae2caff4efb2971a1894a182a7e3e368aa78b907d0d17d3d21eb0c",
+      "faceLoops": "f0f76fa2f2eb0387d1b42eb253c16d20da61bb64404ee925c6e8b582458fd48e",
+      "edges": "4a0859312694d7302a1f463abf27b93c22717e2ae37449cd941b63b2cfd627d3",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "8deb01950bc5bc41f8eb304d6cc7c6e447a8df821ee7a0b39e7cd355c2ce16c8"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Interosseous membrane of leg.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "plantar_aponeurosis": {
+      "vertices": 240,
+      "faces": 211,
+      "positions": "62009137175194dab9864fd8feb6b88713d87c6537443ce3f83cc6fd4a3f68f5",
+      "loops": "eab1ea68840ed972e05cfe63976fc4a927b8d58a0472d7aa24eb7f7d35cd7aaa",
+      "faceLoops": "ebf3eefddd565a3dc97a52eb399e5788a85cd35375349a5627c17a2cc067fd6a",
+      "edges": "87c87e000fc3848ebcbf1c1ca619460669c4b118899d88aafe1618dd53917bd3",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "f16c3b4dea0f70fc3f37b378acfde6996122f5c38250657a08e5c87a189ec787"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Plantar aponeurosis.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "crural_fascia": {
+      "vertices": 5607,
+      "faces": 5523,
+      "positions": "90df2feb5c5ab2c9e00820d46e8c17cfc15f3ab9d46f73f321c6e8a6c6f1d3b5",
+      "loops": "0c0e6b1ed8d78e2d704a80634a4d52d66af5910843964cc63de7dd5b41d2bf21",
+      "faceLoops": "c2c4103492b3cdeea8c2c723e3ac9de3e297f03a4f31a015b52f613053c801cc",
+      "edges": "4c89c5902eb44f73cb0a9cd27a230f8a19c970112c51a559d54ed6a4d33c1d7a",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "633667cd4846d3a30d512fece0516dc51032b6ad0630919d2c6cebbf854b8244"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Crural fascia.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "anterior_septum": {
+      "vertices": 147,
+      "faces": 208,
+      "positions": "eea8f58df2a1e3c11e465405bda5ef69ff28de63669719ad9c20e572f368db8f",
+      "loops": "ff822da8b2e49f44d4f6ddfc036bd3b48305db925c6abdc10d0cb412c450d5c2",
+      "faceLoops": "aea03d90c89efc9d4e4e9f871da5923972f39ef93848133d3dc94f9ae590eb65",
+      "edges": "333f39f39ae3889fed10ad32cf76e5c83b75caea1a3538a821c7129a89edf4f9",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "c4d1694c54ab691fd94cf0917216a40b88797dd56b09de2f4d7f06ac4801a067"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Anterior intermuscular septum of leg.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "posterior_septum": {
+      "vertices": 179,
+      "faces": 265,
+      "positions": "ffcdbaa26ebf51084f4c4138bb152b3bd0dc6a1a37bca4d02efacc8d4385fc7e",
+      "loops": "856d6a6b03434c88b48ca1d34a2570deccadc608481fb8b98ff5f0192997973a",
+      "faceLoops": "2ad4f09ae40bd652b0114f568bdafc3bf45f34ad788841c8d1121954d9da6507",
+      "edges": "4d528f948a4d40d43162feb054105cc81a23c8cca9702a51bc49be63490d65c4",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "038e5ed58a2b65df8ece4e0bc018f9e0d5d20bbab6090830a0da4bda6b050e78"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Posterior intermuscular septum of leg.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "transverse_septum": {
+      "vertices": 301,
+      "faces": 492,
+      "positions": "ea3d9caa7f0a6e7c82bb0bdcc18ce8719e9c51e669d565d47d76132433d23773",
+      "loops": "662914f7d9b07ea6be8647b5fbd05cc1db8fea9c4ac39d583c6d36681bcba5b7",
+      "faceLoops": "47070ec1f7b440c22744df4381ab46211c8967d08232a6ec86ff501fd40aa466",
+      "edges": "6ab67fe415cbac03f5d94441d30af7e9691cb5a7b404878b3d964da8aa57936f",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "85b0963495db68f0a50fe1ea37c20e72bd221ca00580fb873b494065cc0df17b"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Transverse intermuscular septum of leg.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "ta_sheath": {
+      "vertices": 122,
+      "faces": 120,
+      "positions": "1d49a0ee46969376890763ac592a578de7cb7ce680d7572d4aa871322d91488b",
+      "loops": "db8c522e9ceedd6ea1cb9d0a2794d5eaec7b5ef11be76f2f11d9d0207063fe72",
+      "faceLoops": "c2be4ca688a13000ced1015fe085f1f9b7f2f3909bd452285467b108585143be",
+      "edges": "18e7bfb748cf8d52f24c008f75fd5515ed1c41e45f667f3223f3a09bc7e0cfe8",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "00d607033a8ca8153c7fdc031448c31830eb0e134fb662e4db5afbc85f556928"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Tendon sheath of tibialis anterior.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "ehl_sheath": {
+      "vertices": 298,
+      "faces": 296,
+      "positions": "d03de63d479534552f845f2a3ca78741858336c5a0cbb566d7bffc531cee6794",
+      "loops": "c0887d58a55d7bfa9d364c2beb8e74a2a6ae52bc26ad399d87694b2873690407",
+      "faceLoops": "c67ae7396daf63ffcef88b0a9efd749b1914c5c994a789c9848579ee13894f10",
+      "edges": "c28554447215ace5c45460ec45b9a7762b03454325c0fe4443f3d12a8fc963e6",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "ebcbd070f1f045a9922611c3c83f2dc2596c8996929d212ac8a22cb39c39c723"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Tendon sheath of extensor hallucis longus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "edl_sheath": {
+      "vertices": 1034,
+      "faces": 1032,
+      "positions": "2eaf2a9ecc9acc1e276f3e6aa225f0aae155185bc40ba6a21b044dde1546e263",
+      "loops": "21dfa22d0718258ceb1a42f4e2296bbb600381f63fb8fa68bd27d4da11a1c259",
+      "faceLoops": "4e16d8f67e4ba17dd8eb2f7fa74494dfa8d692acc4d9ce3e9e2dad6c6f9049fe",
+      "edges": "3719b52b4f7de9121bff7b4c4fd369a44e4f6d28e84b1bd57d413f3253c3a93b",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "092c09c3cc9b59b0f96156b7a8ca16b20ebc709655f6bd99ef5b3fb9cfa75cb2"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Tendon sheath of extensor digitorum longus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "tp_sheath": {
+      "vertices": 145,
+      "faces": 150,
+      "positions": "ea0469609ae0e00a63eba00f3382d59a3b85eeaaa47e9867e6c1405c312b6165",
+      "loops": "7f98be9faa8968ccc0d74fa0c7d626e96f7f54ee4e7834a92303e5279cf4a163",
+      "faceLoops": "07a9dca201f1fd1ba1a8370137ce49a45976b756101ab1e3da9e6c9aaeed65f4",
+      "edges": "69aa56cfc0bbc095f47982bab54db73859c1e599df2aa9120a2a5be25115ddae",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "5d578634c8133fa5e9de0753c35d43b2c08facc1c21f257b38af2666abad98f5"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Tendon sheath of tibialis posterior muscle.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "fdl_sheath": {
+      "vertices": 130,
+      "faces": 128,
+      "positions": "1cc6b016f9b6de323030c4edee135320bcac0fad5bf4f694d501b9d16a76f2bc",
+      "loops": "319d304721a1bd555affa2efb46176464bed43243c93be439ad2e9616e34d6ce",
+      "faceLoops": "c455d8f1a3d9586aa92a009b6af6989b58f0dbd35fb2d75539c461583139a6cc",
+      "edges": "58773411f3fe74fa3951ee7bd393633eca88a10ef70204a48eed0eee677a2d3c",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "71216b355108db1f6f72c999771e40edc5ab01479cc5cd4ae0b4b215636dc24a"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Tendon sheath of flexor digitorum longus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "fhl_sheath": {
+      "vertices": 866,
+      "faces": 864,
+      "positions": "9d48df5be35ed4d58d89df4233610d0f27e9a409665480da6f74c06555a1baa5",
+      "loops": "b6b6a79a723efb178eedeedb58d40e38547910c5eea81d23d0924818ef78c04d",
+      "faceLoops": "3dad17fe246ac2bc9c383fa621d15e85b9887f0a8e2fc5a217e4456d680b2a7a",
+      "edges": "7f2bd270743fdefc64b33ff3a05f4a46658c502a85f436c86cb89f90513879c5",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "90e5f8119c80f137845a649136512e361dc77d1f80901644cc15cb91f1c0f8b7"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Tendon sheath of flexor hallucis longus.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "fibular_sheath": {
+      "vertices": 770,
+      "faces": 768,
+      "positions": "c944cc3e8a5da6541b418726944fabd6c478c2c21a18df6296be27b29c5de53d",
+      "loops": "1039859a518a9e135cf653b8362ff857b4d8881432fe5af627753c038ab554fd",
+      "faceLoops": "76cce228443fab451ae6c1cbee7b59678b759802e5a16008735f0042bacf2e9b",
+      "edges": "fd11f2ebf346a30f7267561b94b6232c17ff26c2e97f1d2d15126946eb711c0d",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "10680527d966564493a9668416d923d7bfd00508443419df532329659d1a622a"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Common tendon sheath of fibularis muscles.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "plantar_fl_sheath": {
+      "vertices": 322,
+      "faces": 320,
+      "positions": "572f8fbddc75d9dc53a86736ba2fda728bbdb86ce7d981750c26e3b01c0867cd",
+      "loops": "5610d08bc5596fbaece37c3ca0145f19eace1425fdfb20d2deda2260824030c6",
+      "faceLoops": "85026733dd62708fb342f62f8a250d43bf869e588022724593b3abbfb0abce6f",
+      "edges": "31a53b1cc0e0d8e6c582963a35fe08763ee2d13dbb0dcd524f39de3bf74e059a",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "97946807d870a61ef2c6e499600b2d2dc10ecaa38f123f7fed16296cabb0dee3"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Plantar tendon sheath of fibularis longus muscle.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "deep_anterior_tibiotalar": {
+      "vertices": 30,
+      "faces": 28,
+      "positions": "ce9c586bc4a6c849159596a87ca4bedf8f86276a935371fbcf8073ff3d751a2e",
+      "loops": "cda5decd89f935813da50670789ddda339b2c4f7eed6650137975b847f768ed6",
+      "faceLoops": "66cf8e0b18a3c4274ce52a1c417209aa8267e09814b0ad70c0cde5d7e3017ce1",
+      "edges": "4bc59a5300de7d6f381962b747f9d65734e23473728bb055ba9e3ed83c50d1dc",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "55ae755fb0a493382ec3021d89c78ec25b6af996a316b05d837ba9089ecca77d"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Tibionavicular ligament.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D; interpreted component of Tibionavicular ligament.r",
+      "representation": "source_partition",
+      "hideViewport": false,
+      "hideRender": false
+    },
+    "superior_fibular_retinaculum": {
+      "vertices": 328,
+      "faces": 348,
+      "positions": "cd099db68c35c6772ad7383c197122fc74b3996ee22b05144cc509f1d49235c2",
+      "loops": "1c16beb7b8a791db5dc814bf41769e492525a0bf175f50133e0ea99f382261eb",
+      "faceLoops": "a2794ad23b642e8ae826f1184401b615d19cf6e54dcc5b4109679c4da787834a",
+      "edges": "221730b21eec702c53d0f2131267fde06df5ac02a05200f7dcf1b016a33ca053",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "683fc399ebc21286019abf3cb23fe4ffd8164629415d2b52b4d7f70a5f87353f"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "Superior fibular retinaculum.r"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "source_mesh",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "anterior_compartment": {
+      "vertices": 101,
+      "faces": 198,
+      "positions": "9e53dbbb9f369c32e624bf7d59ac6394ddc22fc085051b61542da992a7fc3afc",
+      "loops": "2e7cf6686ecedc7577fec554850bf30e774c8ed6a23dcb07669450efa14079dc",
+      "faceLoops": "1fb3599dd76e2e7afae48b8e406f0f683fbedaceb93a9d87909a283adad1d455",
+      "edges": "d57463d64918dc10270f2c85a8a7e941c32db71c45e559e247e732b032985a6b",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "ddf3676424c2ee98c78e94dfe68ff389764c1a4d82a971ee67495e0fd26e034c"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "accepted pre-partition compartment envelope"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "derived_illustration",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "lateral_compartment": {
+      "vertices": 128,
+      "faces": 252,
+      "positions": "93bb3eb3ef962912179b3a1197220e47f048aba9fd79e25688f0c39fb06d7218",
+      "loops": "d209e33c2b8d88614b32286ca89173afe80e3b502c75de0bd8244d4ae45070dd",
+      "faceLoops": "d8fc1008cdb7d74c29cdf4cbf40d3f826b9e9a215a023814ebc89c63c318c19d",
+      "edges": "a9e9a34b870dd7c0dacde7d51b6d46b7f2efe395edfcfd695f9b9980e9a615f6",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "55b575e902d1b40fbc70551eac256eba36a8089371c76d9a34e50866bf972e7b"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "accepted pre-partition compartment envelope"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "derived_illustration",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "superficial_posterior_compartment": {
+      "vertices": 223,
+      "faces": 442,
+      "positions": "a9a442ccc5f7a3e341cb0d3c0947d54ae253de308725839ca16b3fad6f657181",
+      "loops": "260d0ffdff853781eae94f096c70d4f3d134ce8db11e859c34ccc703ed12480c",
+      "faceLoops": "d50b0aea5ed50a2705cd727453a87c71c7533af230bc4d50193920049ca14c65",
+      "edges": "6b4cfb3739cda3ada31284464f69843602c3aa3b2e73b86c0c65461a2b9a0a17",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "fa3bc5c90c5f8dd8fa81b2e51affd10c45abf3f11309598a0716f35353770f53"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "accepted pre-partition compartment envelope"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "derived_illustration",
+      "hideViewport": true,
+      "hideRender": true
+    },
+    "deep_posterior_compartment": {
+      "vertices": 110,
+      "faces": 216,
+      "positions": "0588f309468e6f5e286524c97a10d525e7d1a30fcb5bd282c9f7b541035ca64d",
+      "loops": "0f6e027734b09714e1b20a87cd9a88acbe9f4b3fbb4e5c95bcd458c237df9e7c",
+      "faceLoops": "abf93e9f8d9530d506cacbfc6d7fa0c8a017e821df70c673a47669b855c95b08",
+      "edges": "09ec209920bc75e2eaed0fcaf651707ea90a93819a52f27d67c5d1c2e6edfe65",
+      "colours": {
+        "Color": {
+          "domain": "CORNER",
+          "type": "FLOAT_COLOR",
+          "hash": "1bd7445787c61fd90bb493858c98544a887b1c64fccf2e2b35b790850f3b7961"
+        }
+      },
+      "matrix": "5998e9d1dd9bf48af6af87a1ef8c7783b818ac8329637ada08cc5fb329042376",
+      "sourceObjects": [
+        "accepted pre-partition compartment envelope"
+      ],
+      "source": "Z-Anatomy / BodyParts3D",
+      "representation": "derived_illustration",
+      "hideViewport": true,
+      "hideRender": true
+    }
+  }
+}

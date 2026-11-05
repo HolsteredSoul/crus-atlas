@@ -1,0 +1,17 @@
+const fs=require('node:fs');
+const path=require('node:path');
+const crypto=require('node:crypto');
+const root=path.resolve(__dirname,'../../../../..');
+const sourceLog='output/pillars/anatomy/batch2-tests.log';
+const logStat=fs.statSync(path.join(root,sourceLog));
+const log=fs.readFileSync(path.join(root,sourceLog),'utf8');
+const count=label=>Number(log.match(new RegExp('\\b'+label+'\\s+(\\d+)'))?.[1]??NaN);
+const result={tests:count('tests'),passed:count('pass'),failed:count('fail')};
+if(!(result.tests>0&&result.passed===result.tests&&result.failed===0))throw new Error('No completed passing test result');
+const inputs=['tests/atlas.test.ts','src/catalogue.ts','src/conditions.ts','src/layers.ts','src/layout.ts','src/model.ts','src/tissue-palette.json','assets/required-parts.json','assets/supplements.json','assets/review/foot-clinical-registration.json','public/models/right-lower-leg.glb','public/models/manifest.json','public/models/partition-audit.json','package.json','package-lock.json'];
+const files=Object.fromEntries(inputs.map(file=>{const full=path.join(root,file),stat=fs.statSync(full);return [file,{sha256:crypto.createHash('sha256').update(fs.readFileSync(full)).digest('hex'),modifiedUtc:stat.mtime.toISOString(),predatesTestLog:stat.mtimeMs<logStat.birthtimeMs}];}));
+const metadata=JSON.parse(fs.readFileSync(path.join(root,'docs/pillars/evidence/anatomy/batch2-metadata-stage.json')));
+const proof={recordedUtc:new Date().toISOString(),testRunOwner:'Anatomy',command:'npm test',sourceLog,sourceLogCreatedUtc:logStat.birthtime.toISOString(),sourceLogCompletedUtc:logStat.mtime.toISOString(),logSha256:crypto.createHash('sha256').update(fs.readFileSync(path.join(root,sourceLog))).digest('hex'),result,allInputsPredateTestLog:Object.values(files).every(f=>f.predatesTestLog),matchesExportEvidence:{catalogue:files['src/catalogue.ts'].sha256===metadata.catalogueSha256,glb:files['public/models/right-lower-leg.glb'].sha256===metadata.stagedSha256},files};
+if(!proof.allInputsPredateTestLog||!Object.values(proof.matchesExportEvidence).every(Boolean))throw new Error('Final inputs do not match reusable test evidence');
+fs.writeFileSync(path.join(__dirname,'validation-fingerprints.json'),JSON.stringify(proof,null,2)+'\n');
+console.log(JSON.stringify({allInputsPredateTestLog:proof.allInputsPredateTestLog,matchesExportEvidence:proof.matchesExportEvidence}));

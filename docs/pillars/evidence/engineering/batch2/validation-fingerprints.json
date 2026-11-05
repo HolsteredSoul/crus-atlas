@@ -1,0 +1,96 @@
+{
+  "recordedUtc": "2026-11-05T13:50:44.046Z",
+  "testRunOwner": "Anatomy",
+  "command": "npm test",
+  "sourceLog": "output/pillars/anatomy/batch2-tests.log",
+  "sourceLogCreatedUtc": "2026-11-05T13:42:57.111Z",
+  "sourceLogCompletedUtc": "2026-11-05T13:43:04.724Z",
+  "logSha256": "6c1b264249dce688ff44572d976eb64772b997edbbfaf02b310860ee17f16cde",
+  "result": {
+    "tests": 11,
+    "passed": 11,
+    "failed": 0
+  },
+  "allInputsPredateTestLog": true,
+  "matchesExportEvidence": {
+    "catalogue": true,
+    "glb": true
+  },
+  "files": {
+    "tests/atlas.test.ts": {
+      "sha256": "a81475ee49b6b35e51824145684619381d27124b1c5772b9befdcfb237e74c1a",
+      "modifiedUtc": "2026-11-05T13:32:46.141Z",
+      "predatesTestLog": true
+    },
+    "src/catalogue.ts": {
+      "sha256": "60828aae7ace97d77e3e07e2665bca373159e307a32dac9d21586acd242e3557",
+      "modifiedUtc": "2026-11-05T13:25:53.645Z",
+      "predatesTestLog": true
+    },
+    "src/conditions.ts": {
+      "sha256": "fa8df6288bbbcb343432ef120c27f794b0496b5fbe1ecd43dddb0cd539f5e399",
+      "modifiedUtc": "2026-09-07T11:20:25.851Z",
+      "predatesTestLog": true
+    },
+    "src/layers.ts": {
+      "sha256": "066d78e818ed134c25014ec691a5334dd9469954237761ca45d6e9d659662298",
+      "modifiedUtc": "2026-09-07T11:12:09.711Z",
+      "predatesTestLog": true
+    },
+    "src/layout.ts": {
+      "sha256": "7b491eebbaf850fde0e629b85c23a3a6df306eae73c618e69509e30d1c9744b6",
+      "modifiedUtc": "2026-09-07T01:00:33.687Z",
+      "predatesTestLog": true
+    },
+    "src/model.ts": {
+      "sha256": "a8b4961e26fa13ebd0773a4dcbd639ba827bdf0927ed176c9605e51c087015d6",
+      "modifiedUtc": "2026-09-07T11:14:50.651Z",
+      "predatesTestLog": true
+    },
+    "src/tissue-palette.json": {
+      "sha256": "5d2b2b6ff71cea1b07ca5124aab6a185df81b0e6c1459ef78bb0f0331092bf8e",
+      "modifiedUtc": "2026-09-07T01:00:33.678Z",
+      "predatesTestLog": true
+    },
+    "assets/required-parts.json": {
+      "sha256": "61bf430964f5f29a790f37dc15fe73901cb06b48ed3d80c9bd190f4fbf9144e1",
+      "modifiedUtc": "2026-09-07T01:07:36.821Z",
+      "predatesTestLog": true
+    },
+    "assets/supplements.json": {
+      "sha256": "c36acafcf2601b8a419387dfcbb2171d89e26be5d0c15b3331df7d0795123a3c",
+      "modifiedUtc": "2026-09-07T10:39:11.279Z",
+      "predatesTestLog": true
+    },
+    "assets/review/foot-clinical-registration.json": {
+      "sha256": "b7d013a88ef7ca8c0c3679d9dc513835a1fdb654bb5786ac53d91cb6f7180f8f",
+      "modifiedUtc": "2026-11-05T13:42:25.725Z",
+      "predatesTestLog": true
+    },
+    "public/models/right-lower-leg.glb": {
+      "sha256": "a3c9e29de8ead82340152bd29967587875238e44ca315af702249bc95033bbda",
+      "modifiedUtc": "2026-11-05T13:39:48.537Z",
+      "predatesTestLog": true
+    },
+    "public/models/manifest.json": {
+      "sha256": "cf219ba7ac2783bb1557906da7f70b67e7cae0b09aa9a9774897055d5646de2b",
+      "modifiedUtc": "2026-09-07T10:39:55.319Z",
+      "predatesTestLog": true
+    },
+    "public/models/partition-audit.json": {
+      "sha256": "8c9342b5f9abaa36230a4d5a59ddeaeafef28e0c6304fc2148b8848a6430d51d",
+      "modifiedUtc": "2026-09-07T10:39:51.009Z",
+      "predatesTestLog": true
+    },
+    "package.json": {
+      "sha256": "5e1de4e7a1f4baac0f1369c14eb03362e3e6c50c2c88e997b1b68c1129a92a89",
+      "modifiedUtc": "2026-09-06T14:04:51.676Z",
+      "predatesTestLog": true
+    },
+    "package-lock.json": {
+      "sha256": "c408b43e96448375a6deab872555fc6fde9348d288b71face79a55a3a550d83a",
+      "modifiedUtc": "2026-09-06T14:25:28.840Z",
+      "predatesTestLog": true
+    }
+  }
+}
