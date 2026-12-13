@@ -1,7 +1,7 @@
 # CRUS
 
 ## Mission
-Build a static, interactive educational atlas with separate right lower leg and right forearm models. Both have searchable anatomy layers. The leg includes clinical landmarks. The app is not a medical device or diagnostic/surgical tool.
+Build a static, interactive educational atlas with separate right lower leg and right forearm models. Both have searchable anatomy layers and clinical landmarks. The app is not a medical device or diagnostic/surgical tool.
 
 ## Definition of done
 The requested structures are independently selectable under a stable metadata contract; layer controls, focus/presets, three explode modes and all requested clinical topics are implemented. A runnable Vite app, catalogue, conditions, model attribution and GLB replacement instructions are delivered. The user rejected the initial procedural stand-in; acceptance now requires source-derived anatomy and visual review.
@@ -14,9 +14,9 @@ The requested structures are independently selectable under a stable metadata co
 
 ## Status — where we are
 - **Phase:** 2 — Supplemented source atlas delivered; explicit anatomical gaps remain.
-- **Last done:** On 2026-12-13, added a separate 54-entry right forearm at `?model=forearm`, preserving the default 94-entry leg, its geometry checksum and 20 clinical cards. Verified the Blender collection, 14 tests, production builds and desktop/mobile browser flows. See [the session plan and evidence](docs/FOREARM-PLAN.md). Local only. GitHub Pages and the owner-only CRUS Site v1 (Site source bd0bc15) still serve the prior release.
-- **Next action:** User visual review of the local forearm. Pause before further work or publishing. The signed-in review of the private Site, physical-device testing, accessibility/lifecycle, performance and independent anatomical validation remain open. The plantar-interossei and FHB exclusions still apply.
-- **Synced to:** f541bb6 — separate right forearm model and atlas selector.
+- **Last done:** On 2026-12-13, added 20 clinical cards with 21 surface markers to the 54-entry right forearm at `?model=forearm`. The [accuracy review](docs/reviews/FOREARM-ACCURACY.md) found muscle–bone overlap, incomplete extensor paths and wrist attachment gaps. Updated the affected structure notes without changing geometry. Verified the Blender collection, 16 tests, two production builds and [desktop and mobile browser flows](docs/FOREARM-PLAN.md#clinical-follow-up), including the leg explorer. Local only. No deployment to GitHub Pages or the owner-only CRUS Site.
+- **Next action:** User review of the forearm overlays and accuracy findings. Pause before geometry changes, additional layers or publishing. Independent anatomical validation, physical-device testing, accessibility/lifecycle, performance and signed-in private Site review remain open. The plantar-interossei and FHB exclusions still apply.
+- **Synced to:** 52445af — forearm clinical overlays and source anatomy audit.
 
 ## Slips
 - Treated procedural fallback permission as acceptable final anatomical quality; pursued publishing before visually verifying the model. User screenshots exposed the failure.
