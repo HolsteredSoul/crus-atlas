@@ -1,8 +1,11 @@
 import sourceLandmarks from './landmarks.json';
-export type OverlayKind = 'tendinopathy'|'partial'|'rupture'|'stress'|'sprain'|'fluid'|'pressure'|'landmark';
-export const overlayColors: Record<OverlayKind,string> = {tendinopathy:'#e5af55',partial:'#f68a47',rupture:'#f45962',stress:'#eb77c8',sprain:'#e5d762',fluid:'#67b9f6',pressure:'#52cbb8',landmark:'#d7bf78'};
+import forearmLandmarks from './forearm-landmarks.json';
+import { proximalCards } from './forearm-proximal';
+import { distalCards } from './forearm-distal';
+export type OverlayKind = 'tendinopathy'|'partial'|'rupture'|'stress'|'sprain'|'fluid'|'pressure'|'landmark'|'fracture';
+export const overlayColors: Record<OverlayKind,string> = {tendinopathy:'#e5af55',partial:'#f68a47',rupture:'#f45962',stress:'#eb77c8',sprain:'#e5d762',fluid:'#67b9f6',pressure:'#52cbb8',landmark:'#d7bf78',fracture:'#ff90a1'};
 export interface Marker {partId:string; position:[number,number,number]; scale:[number,number,number]; kind:OverlayKind;}
-export interface Condition {id:string; title:string; shortName:string; region:string; kind:OverlayKind; parts:string[]; mechanism:string; landmark:string; ultrasound:string; mri:string; lookAlikes:string; markers:Marker[]; sources:{title:string;url:string}[]; view:'Posterior'|'Medial'|'Lateral'|'Anterior'|'Foot'|'Sole'; area?:'foot_ankle'|'calf_knee'; landmarkLabel?:string; illustration?:string; transparentParts?:string[];}
+export interface Condition {id:string; title:string; shortName:string; region:string; kind:OverlayKind; parts:string[]; mechanism:string; landmark:string; ultrasound:string; mri:string; lookAlikes:string; markers:Marker[]; sources:{title:string;url:string}[]; view:'Posterior'|'Medial'|'Lateral'|'Anterior'|'Foot'|'Sole'; area?:'foot_ankle'|'calf_knee'|'elbow'|'forearm'|'wrist_hand'; landmarkLabel?:string; illustration?:string; transparentParts?:string[];}
 const source = {
  achilles:{title:'AAOS · Achilles tendinitis',url:'https://www.orthoinfo.org/diseases--conditions/achilles-tendinitis/'},
  rupture:{title:'AAOS · Achilles tendon rupture',url:'https://www.orthoinfo.org/diseases--conditions/achilles-tendon-rupture-tear/'},
@@ -49,12 +52,18 @@ export const conditions:Condition[] = [
  {id:'talar_osteochondral',title:'Osteochondral lesion of the talus',shortName:'Talar-dome lesion',area:'foot_ankle',region:'Ankle joint · talar dome',kind:'stress',parts:['talus','talocrural'],view:'Foot',landmarkLabel:'Deep joint landmark',mechanism:'An ankle injury or repeated trauma can damage talar-dome cartilage and its underlying bone.',landmark:'Example site on the superior talar dome beneath the tibial plafond; it is deep inside the ankle and cannot be directly palpated.',ultrasound:'Is not routinely used to assess talar osteochondral lesions because access to the articular surface is limited.',mri:'Assesses cartilage, underlying bone and associated abnormalities; CT provides additional bony detail.',lookAlikes:'Persistent ligament injury or instability, impingement, synovitis, arthritis and tendon pathology.',illustration:'Magenta marks a schematic cartilage–bone site, not a graded defect. Lesions can occur elsewhere on the dome; surrounding structures fade to expose this deep location.',markers:[m('talus',[10,85,-7],[8,4,8],'stress')],sources:[source.talar,source.ankleImaging]}
 
 ];
-for(const condition of conditions){
- condition.area??=['tennis_leg','soleus_strain','cecs_anterior','cecs_deep','mtss','stress_fracture','fibular_neck'].includes(condition.id)?'calf_knee':'foot_ankle';
- const markers=sourceLandmarks[condition.id as keyof typeof sourceLandmarks];
- if(!markers)throw new Error(`Missing source landmarks: ${condition.id}`);
- condition.markers=markers.map(marker=>{
-  if(marker.position.length!==3||marker.scale.length!==3||!Object.hasOwn(overlayColors,marker.kind))throw new Error(`Invalid source landmark: ${condition.id}`);
+function registeredMarkers(id:string, registry:Record<string,{partId:string;position:number[];scale:number[];kind:string}[]>):Marker[]{
+ const markers=registry[id];
+ if(!markers?.length)throw new Error(`Missing source landmarks: ${id}`);
+ return markers.map(marker=>{
+  if(marker.position.length!==3||marker.scale.length!==3||!Object.hasOwn(overlayColors,marker.kind))throw new Error(`Invalid source landmark: ${id}`);
   return {...marker,position:marker.position as Marker['position'],scale:marker.scale as Marker['scale'],kind:marker.kind as OverlayKind};
  });
 }
+for(const condition of conditions){
+ condition.area??=['tennis_leg','soleus_strain','cecs_anterior','cecs_deep','mtss','stress_fracture','fibular_neck'].includes(condition.id)?'calf_knee':'foot_ankle';
+ condition.markers=registeredMarkers(condition.id,sourceLandmarks);
+}
+export const forearmConditions:Condition[]=[...proximalCards,...distalCards].map(card=>({
+ ...card,markers:registeredMarkers(card.id,forearmLandmarks)
+}));

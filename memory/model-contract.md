@@ -12,6 +12,8 @@ The atlas loads one of two Z-Anatomy Draco GLBs. The default is the 94-entry rig
 
 Keep `src/forearm.ts` and `assets/forearm.json` separate from the leg registries. Each model validates its own membership. The leg keeps its registered clinical markers and `VITE_ATLAS_GLB_URL`. The forearm uses its own GLB, manifest, camera presets and editable collection. Blender scripts take `-- forearm` for these outputs. See [the session plan and evidence](../docs/FOREARM-PLAN.md).
 
+Both models use the clinical explorer. Keep the 20 forearm cards in `src/forearm-proximal.ts` and `src/forearm-distal.ts` with their own 21 markers in `src/forearm-landmarks.json`. After an arm export, run `scripts/register-forearm-clinical.py` then `scripts/audit-forearm.py` in Blender and review the results. The [accuracy review](../docs/reviews/FOREARM-ACCURACY.md) records muscle–bone overlap, incomplete distal tendon paths, wrist attachment gaps and omitted layers. Keep the limits visible on cards that use a nearby surface for an absent structure.
+
 The user requested underside access on 2026-09-07, superseding the original above-floor-only orbit restriction. Keep the Sole preset, below-foot orbiting and focus direction preservation.
 
 The 2026-09-07 supplement review accepted source partitions/meshes through A–F;

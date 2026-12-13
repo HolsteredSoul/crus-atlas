@@ -34,9 +34,11 @@
 .model-switch a{display:flex;align-items:center;justify-content:center;min-height:32px;min-width:96px;padding:6px 13px;border:1px solid transparent;border-radius:6px;font-size:13px;font-weight:550;white-space:nowrap;color:#b3c6c7}
 .model-switch a:hover{background:#253238;color:#fff}
 .model-switch a[aria-current]{color:var(--mint);background:#263e38;border-color:#405f56}
-.inspector-heading{display:flex;align-items:center;height:58px;padding:0 22px;border-bottom:1px solid var(--line);flex-shrink:0;text-transform:uppercase}
 .provenance-note,.structure-id code,.detail-content h2{overflow-wrap:anywhere}
 .provenance-note+.selection-actions{margin-top:12px}
+/* Keep the selected structure name clear of the focused clinical site. */
+.viewport:has(.clinical-label:not([hidden])) .canvas-hint{display:none}
+.viewport .clinical-label{inset:auto 14px 36px auto!important;transform:none;max-width:calc(100% - 110px)}
 @media(max-width:700px){
  .model-switch{gap:1px;padding:2px}
  .model-switch a{font-size:12px;min-width:72px;padding-inline:8px}

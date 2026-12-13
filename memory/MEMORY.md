@@ -23,6 +23,6 @@ doesn't already cover it: update rather than duplicate; delete rulings that turn
 
 ## Rulings
 - [rejected-approaches](rejected-approaches.md) — what we will NOT do, each with its why and revival condition
-- [model-contract](model-contract.md) — separate leg and forearm GLBs, stable IDs and spatial-registration requirements
+- [model-contract](model-contract.md) — separate leg and forearm GLBs, clinical registrations and forearm accuracy limits
 - [anatomical-source-review](anatomical-source-review.md) — rejected screenshots, verified Blender tools and downloaded real Z-Anatomy source audit
 - [improvement-programme](improvement-programme.md) — four pillar chats, coordinated ownership and evidence gates for the next improvement cycle

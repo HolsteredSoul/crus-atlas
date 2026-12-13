@@ -149,6 +149,7 @@ export class AtlasViewer {
   for(const id of this.conditionRevealed)this.hidden.add(id);
   this.conditionRevealed.clear();
   this.condition=condition;this.clearGroup(this.overlays);
+  this.label.classList.toggle('clinical-label',!!condition);
   if(condition){this.isolated=null;condition.parts.forEach(id=>{if(this.hidden.has(id))this.conditionRevealed.add(id);this.hidden.delete(id);});
    for(const marker of condition.markers){
     let geometry:THREE.BufferGeometry;

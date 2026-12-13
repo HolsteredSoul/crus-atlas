@@ -1,0 +1,382 @@
+{
+  "glbSha256": "e9f89a6bf8d4c985350d7c5dc3d329ad6d31c9458dda617a3bb0cc7de970c8ac",
+  "coordinates": "+X medial, +Y proximal, +Z anterior, mm",
+  "regions": {
+    "tennis_elbow": [
+      {
+        "partId": "extensor_carpi_radialis_brevis",
+        "tissue": "tendon",
+        "target": [
+          6,
+          410,
+          -50
+        ],
+        "sourceFace": 2861,
+        "position": [
+          4.664,
+          410.099,
+          -51.072
+        ],
+        "targetDistanceMm": 1.7158
+      }
+    ],
+    "golfers_elbow": [
+      {
+        "partId": "flexor_carpi_radialis",
+        "tissue": "tendon",
+        "target": [
+          59,
+          410,
+          -27
+        ],
+        "sourceFace": 1601,
+        "position": [
+          59.072,
+          410.021,
+          -27.921
+        ],
+        "targetDistanceMm": 0.924
+      }
+    ],
+    "cubital_tunnel": [
+      {
+        "partId": "humerus_distal",
+        "tissue": "bone",
+        "target": [
+          66,
+          405,
+          -43
+        ],
+        "sourceFace": 1503,
+        "position": [
+          65.172,
+          405.625,
+          -40.909
+        ],
+        "targetDistanceMm": 2.334
+      }
+    ],
+    "radial_head_fracture": [
+      {
+        "partId": "radius",
+        "tissue": "cartilage",
+        "target": [
+          3,
+          389,
+          -31
+        ],
+        "sourceFace": 551,
+        "position": [
+          2.39,
+          389.073,
+          -30.973
+        ],
+        "targetDistanceMm": 0.6148
+      }
+    ],
+    "olecranon_bursitis": [
+      {
+        "partId": "ulna",
+        "tissue": "bone",
+        "target": [
+          38,
+          401,
+          -60
+        ],
+        "sourceFace": 132,
+        "position": [
+          38.031,
+          400.665,
+          -59.342
+        ],
+        "targetDistanceMm": 0.7388
+      }
+    ],
+    "radial_tunnel": [
+      {
+        "partId": "supinator",
+        "tissue": "muscle",
+        "target": [
+          2,
+          372,
+          -24
+        ],
+        "sourceFace": 578,
+        "position": [
+          -0.054,
+          372.642,
+          -22.851
+        ],
+        "targetDistanceMm": 2.4396
+      }
+    ],
+    "intersection_syndrome": [
+      {
+        "partId": "extensor_carpi_radialis_longus",
+        "tissue": "tendon",
+        "target": [
+          -26,
+          196,
+          0
+        ],
+        "sourceFace": 407,
+        "position": [
+          -26.002,
+          196.017,
+          0.124
+        ],
+        "targetDistanceMm": 0.1254
+      }
+    ],
+    "ulnar_stress": [
+      {
+        "partId": "ulna",
+        "tissue": "bone",
+        "target": [
+          25,
+          275,
+          -20
+        ],
+        "sourceFace": 171,
+        "position": [
+          24.187,
+          275.12,
+          -19.78
+        ],
+        "targetDistanceMm": 0.8505
+      }
+    ],
+    "essex_lopresti": [
+      {
+        "partId": "forearm_interosseous_membrane",
+        "tissue": "fascia",
+        "target": [
+          5,
+          262,
+          -9
+        ],
+        "sourceFace": 1400,
+        "position": [
+          4.978,
+          262.12,
+          -8.384
+        ],
+        "targetDistanceMm": 0.6281
+      }
+    ],
+    "pronator_syndrome": [
+      {
+        "partId": "pronator_teres",
+        "tissue": "muscle",
+        "target": [
+          30,
+          378,
+          -12
+        ],
+        "sourceFace": 1933,
+        "position": [
+          30.383,
+          376.856,
+          -14.553
+        ],
+        "targetDistanceMm": 2.8233
+      }
+    ],
+    "de_quervain": [
+      {
+        "partId": "abductor_pollicis_longus",
+        "tissue": "tendon",
+        "target": [
+          -37,
+          163,
+          13
+        ],
+        "sourceFace": 255,
+        "position": [
+          -37.488,
+          162.999,
+          12.45
+        ],
+        "targetDistanceMm": 0.7352
+      },
+      {
+        "partId": "extensor_pollicis_brevis",
+        "tissue": "tendon",
+        "target": [
+          -35,
+          163,
+          9
+        ],
+        "sourceFace": 309,
+        "position": [
+          -34.986,
+          163.109,
+          9.147
+        ],
+        "targetDistanceMm": 0.1838
+      }
+    ],
+    "carpal_tunnel": [
+      {
+        "partId": "flexor_retinaculum",
+        "tissue": "retinaculum",
+        "target": [
+          -9,
+          156,
+          40
+        ],
+        "sourceFace": 59,
+        "position": [
+          -8.996,
+          155.97,
+          39.905
+        ],
+        "targetDistanceMm": 0.0994
+      }
+    ],
+    "distal_radius_fracture": [
+      {
+        "partId": "radius",
+        "tissue": "bone",
+        "target": [
+          -19,
+          180,
+          4
+        ],
+        "sourceFace": 87,
+        "position": [
+          -17.403,
+          179.225,
+          1.414
+        ],
+        "targetDistanceMm": 3.1365
+      }
+    ],
+    "scaphoid_fracture": [
+      {
+        "partId": "scaphoid",
+        "tissue": "bone",
+        "target": [
+          -18,
+          157,
+          12
+        ],
+        "sourceFace": 361,
+        "position": [
+          -17.243,
+          153.405,
+          13.092
+        ],
+        "targetDistanceMm": 3.8325
+      }
+    ],
+    "thumb_cmc": [
+      {
+        "partId": "metacarpal_1",
+        "tissue": "cartilage",
+        "target": [
+          -38,
+          149,
+          29
+        ],
+        "sourceFace": 435,
+        "position": [
+          -37.908,
+          149.145,
+          29.014
+        ],
+        "targetDistanceMm": 0.1722
+      }
+    ],
+    "epl_rupture": [
+      {
+        "partId": "extensor_pollicis_longus",
+        "tissue": "tendon",
+        "target": [
+          -18,
+          168,
+          0
+        ],
+        "sourceFace": 584,
+        "position": [
+          -17.894,
+          167.678,
+          -0.81
+        ],
+        "targetDistanceMm": 0.8777
+      }
+    ],
+    "fcr_tendinopathy": [
+      {
+        "partId": "flexor_carpi_radialis",
+        "tissue": "tendon",
+        "target": [
+          -20,
+          151,
+          34
+        ],
+        "sourceFace": 66,
+        "position": [
+          -20.532,
+          151.16,
+          34.461
+        ],
+        "targetDistanceMm": 0.7216
+      }
+    ],
+    "jersey_finger": [
+      {
+        "partId": "finger_4_distal",
+        "tissue": "bone",
+        "target": [
+          -5,
+          21,
+          85
+        ],
+        "sourceFace": 124,
+        "position": [
+          -5.017,
+          21.084,
+          85.068
+        ],
+        "targetDistanceMm": 0.1095
+      }
+    ],
+    "hamate_hook": [
+      {
+        "partId": "hamate",
+        "tissue": "bone",
+        "target": [
+          -2,
+          142,
+          33
+        ],
+        "sourceFace": 188,
+        "position": [
+          -1.846,
+          141.903,
+          33.336
+        ],
+        "targetDistanceMm": 0.382
+      }
+    ],
+    "trigger_finger": [
+      {
+        "partId": "metacarpal_3",
+        "tissue": "cartilage",
+        "target": [
+          -22,
+          77,
+          43
+        ],
+        "sourceFace": 162,
+        "position": [
+          -21.985,
+          76.917,
+          42.618
+        ],
+        "targetDistanceMm": 0.3915
+      }
+    ]
+  }
+}

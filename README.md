@@ -1,6 +1,6 @@
 # CRUS — lower leg and forearm anatomy atlas
 
-A static Vite + TypeScript + Three.js atlas with two separately loaded right-side models. Choose **Lower leg** (default, 94 entries and 20 clinical cards) or **Forearm** (54 entries) in the header. Both support search, layers, focus, isolation, clipping, camera presets and three explode modes. A model change opens its own URL with fresh viewer state.
+A static Vite + TypeScript + Three.js atlas with two separately loaded right-side models. Choose **Lower leg** (default, 94 entries) or **Forearm** (54 entries) in the header. Each model has 20 clinical cards, search, layers, focus, isolation, clipping, camera presets and three explode modes. A model change opens its own URL with fresh viewer state.
 
 Public repository: [HolsteredSoul/crus-atlas](https://github.com/HolsteredSoul/crus-atlas). Original application code/scripts are MIT; anatomical derivatives remain CC BY-SA 4.0. See [LICENSE.md](LICENSE.md).
 
@@ -49,9 +49,16 @@ bones), 20 muscles, the interosseous membrane, the annular ligament of the radiu
 and both wrist retinacula. The membrane starts hidden. Tendon and cartilage
 regions remain coloured within their parent selections. The model omits
 intrinsic hand muscles, nerves, vessels, most ligaments and tendon sheaths.
-The forearm has no clinical overlays. The little-finger extensor has limited
-distal coverage and a material label on the ulnar wrist extensor is disputed.
-See the [delivery plan, reviews and limitations](docs/FOREARM-PLAN.md).
+Some muscle surfaces overlap bones and some distal tendon paths are incomplete.
+See the [accuracy and coverage review](docs/reviews/FOREARM-ACCURACY.md).
+
+In **Clinical explorer**, filter by **Elbow** (6 cards), **Forearm** (4) or
+**Wrist & hand** (10). Choose a card to frame its landmark and open the clinical
+notes. On a phone, use **Locate on model** and **Back to clinical notes**.
+The 21 markers show teaching regions on the available surfaces. De Quervain
+has two tendon markers. Carpal tunnel syndrome highlights the roof because
+the median nerve is absent. Each card explains what the model can show.
+See the [delivery plan and browser checks](docs/FOREARM-PLAN.md).
 
 ## Explore the right lower leg
 
@@ -92,7 +99,7 @@ Third-party runtime components: Three.js (MIT), Lucide (ISC), GSAP (Standard No 
 
 ## Replace the lower leg GLB
 
-The interface and clinical data use `src/catalogue.ts` IDs, not display names or mesh ordering. The bundled model loads by default. The optional `VITE_ATLAS_GLB_URL` override applies only to the leg. Each loader validates the selected catalogue and displays an error for incompatible files. There is no primitive fallback.
+The interface and clinical data use stable IDs from `src/catalogue.ts` for the leg and `src/forearm.ts` for the arm. The bundled model loads by default. The optional `VITE_ATLAS_GLB_URL` override applies only to the leg. Each loader validates the selected catalogue and displays an error for incompatible files. There is no primitive fallback.
 
 1. Obtain a licensed right-leg model and document the source URL, creator, licence, modifications and required attribution. Do not assume an asset aggregator owns every uploaded mesh.
 2. Crop the femur below mid-femur, preserving the condyles and relevant origins. Keep the ankle and required insertion landmarks. Do not mirror a left leg without correcting metadata and geometry.
@@ -144,7 +151,9 @@ The Sole preset frames the plantar surface. Orbiting can pass beneath the foot; 
 
 Cards provide a one-sentence mechanism, illustrative palpation region, US/MRI considerations and look-alikes. They contain no treatment protocols. The tennis-leg, Achilles-rupture and soleus cards explicitly include DVT as a look-alike; an atlas or an identified muscle injury cannot exclude a vascular cause.
 
-Primary/professional references (linked on the corresponding cards):
+Forearm references are linked on every card and listed in the [elbow and forearm cards](src/forearm-proximal.ts) and [wrist and hand cards](src/forearm-distal.ts).
+
+Selected references for the leg include the following.
 
 - [AAOS: Achilles tendinitis](https://www.orthoinfo.org/diseases--conditions/achilles-tendinitis/) and [Achilles rupture](https://www.orthoinfo.org/diseases--conditions/achilles-tendon-rupture-tear/).
 - [ESSR: Ankle ultrasound technical guidelines](https://www.essr.org/content-essr/uploads/2016/10/ankle.pdf).
@@ -159,7 +168,7 @@ Primary/professional references (linked on the corresponding cards):
 
 - `src/catalogue.ts` — leg catalogue, shared types and material colours.
 - `src/forearm.ts` and `assets/forearm.json` — forearm teaching catalogue and right-side source bindings.
-- `src/conditions.ts` — clinical cards, references, spatial markers and overlay colour language.
+- `src/conditions.ts` — leg cards, shared marker loading and overlay colours. The forearm uses `src/forearm-proximal.ts`, `src/forearm-distal.ts` and `src/forearm-landmarks.json`.
 - `src/model.ts` — source materials and validated GLB loading.
 - `src/layout.ts` — pure explode layout and non-overlapping inventory packing.
 - `src/viewer.ts` — Three.js lifecycle, picking, camera, rendering, clipping and overlays.
@@ -186,11 +195,17 @@ node --import tsx scripts/prepare-export.ts
 
 Use the same pinned source and metadata preparation above. Run these commands
 from the project root with Blender on the path (verified with Blender 5.3.0).
-Keep `-- forearm` at the end of each command. Omitting it selects the leg.
+Keep `-- forearm` at the end of the first two commands. Omitting it selects the leg.
+Run the two forearm review scripts after export, then check the registrations
+and measurements against the [review](docs/reviews/FOREARM-ACCURACY.md).
 
 ```sh
 blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python scripts/build-atlas.py --python scripts/save-editable-assets.py -- forearm
 blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python scripts/verify-editable-assets.py -- forearm
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python scripts/register-forearm-clinical.py
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python scripts/audit-forearm.py
+npm test
+npm run build
 ```
 
 Outputs are `public/models/right-forearm.glb`, `public/models/forearm-manifest.json`

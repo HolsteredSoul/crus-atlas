@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { Box3, Group, Mesh, Vector3 } from 'three';
 import registry from '../assets/forearm.json';
 import source from '../assets/source.json';
@@ -8,6 +9,10 @@ import { byId as legById, type Part } from '../src/catalogue.ts';
 import { forearmCatalogue } from '../src/forearm.ts';
 import { explodeOffsets } from '../src/layout.ts';
 import { validateModel } from '../src/model.ts';
+import { conditions, forearmConditions } from '../src/conditions.ts';
+import audit from '../assets/review/forearm-accuracy.json';
+import registration from '../assets/review/forearm-clinical-registration.json';
+import landmarks from '../src/forearm-landmarks.json';
 
 function readModel(file:string) {
  const bytes=readFileSync(new URL(`../public/models/${file}`,import.meta.url));
@@ -92,4 +97,49 @@ test('right forearm keeps its lateral radius and separates flexors from extensor
  assert.ok(offsets.get('flexor_carpi_radialis')!.z>0);
  assert.ok(offsets.get('extensor_digitorum')!.z<0);
  for(const p of items.filter(p=>p.type==='bone')) assert.equal(offsets.get(p.id)!.length(),0,p.id);
+});
+
+test('both clinical explorers have separate, sourced cards and selectable related structures',()=>{
+ const ids=new Set(forearmConditions.map(c=>c.id));
+ assert.equal(ids.size,forearmConditions.length);
+ assert.deepEqual(ids,new Set(Object.keys(landmarks)));
+ assert.ok(conditions.every(c=>!ids.has(c.id)));
+ assert.deepEqual(Object.fromEntries(['elbow','forearm','wrist_hand'].map(area=>
+  [area,forearmConditions.filter(c=>c.area===area).length])),{elbow:6,forearm:4,wrist_hand:10});
+ const parts=new Set(forearmCatalogue.map(p=>p.id));
+ for(const c of forearmConditions){
+  assert.ok(['Anterior','Posterior','Medial','Lateral'].includes(c.view),c.id);
+  assert.ok([c.shortName,c.title,c.region,c.mechanism,c.landmarkLabel,c.landmark,c.illustration,c.ultrasound,c.mri,c.lookAlikes].every(s=>s?.trim()),c.id);
+  assert.ok(c.sources.length && c.sources.every(s=>s.title.trim()&&new URL(s.url).protocol==='https:'),c.id);
+  assert.ok(c.parts.every(id=>parts.has(id)),c.id);
+  assert.ok(c.transparentParts?.every(id=>c.parts.includes(id))??true,c.id);
+  assert.equal(c.parts[0],c.markers[0].partId,c.id);
+  assert.ok(c.markers.every(m=>m.kind===c.kind&&c.parts.includes(m.partId)),c.id);
+ }
+ assert.match(forearmConditions.find(c=>c.id==='carpal_tunnel')!.illustration!,/roof.*median nerve is absent/i);
+ assert.equal(forearmConditions.find(c=>c.id==='de_quervain')!.markers.length,2);
+});
+
+test('forearm clinical markers match reviewed source faces and the audited GLB',()=>{
+ const glb=readFileSync(new URL('../public/models/right-forearm.glb',import.meta.url));
+ const digest=(bytes:Buffer)=>createHash('sha256').update(bytes).digest('hex');
+ assert.equal(digest(glb),registration.glbSha256);
+ assert.equal(digest(glb.subarray(28+glb.readUInt32LE(12))),audit.glbBinSHA256);
+ assert.equal(audit.sourceSHA256,source.sha256);
+ assert.deepEqual(new Set(Object.keys(registration.regions)),new Set(forearmConditions.map(c=>c.id)));
+ for(const card of forearmConditions){
+  const faces=registration.regions[card.id as keyof typeof registration.regions];
+  assert.equal(card.markers.length,faces.length,card.id);
+  card.markers.forEach((m,i)=>{
+   const face=faces[i],part=manifest.parts[m.partId];
+   assert.equal(m.partId,face.partId,card.id);
+   assert.deepEqual(m.position,face.position,card.id);
+   assert.ok(m.scale.every(n=>n>0&&Number.isFinite(n)),card.id);
+   assert.ok(m.position.every((n,k)=>n>=part.min[k]-.001&&n<=part.max[k]+.001),card.id);
+   assert.ok(Number.isInteger(face.sourceFace)&&face.sourceFace>=0&&face.sourceFace<part.polygons,card.id);
+   const distance=new Vector3(...m.position).distanceTo(new Vector3(...face.target));
+   assert.ok(Math.abs(distance-face.targetDistanceMm)<.001&&distance<=5,card.id);
+   if(m.kind==='tendinopathy'||m.kind==='rupture'||card.id==='de_quervain')assert.equal(face.tissue,'tendon',card.id);
+  });
+ }
 });

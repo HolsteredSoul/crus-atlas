@@ -1,0 +1,336 @@
+{
+  "tennis_elbow": [
+    {
+      "partId": "extensor_carpi_radialis_brevis",
+      "position": [
+        4.664,
+        410.099,
+        -51.072
+      ],
+      "scale": [
+        5,
+        9,
+        5
+      ],
+      "kind": "tendinopathy"
+    }
+  ],
+  "golfers_elbow": [
+    {
+      "partId": "flexor_carpi_radialis",
+      "position": [
+        59.072,
+        410.021,
+        -27.921
+      ],
+      "scale": [
+        5,
+        8,
+        5
+      ],
+      "kind": "tendinopathy"
+    }
+  ],
+  "cubital_tunnel": [
+    {
+      "partId": "humerus_distal",
+      "position": [
+        65.172,
+        405.625,
+        -40.909
+      ],
+      "scale": [
+        6,
+        8,
+        5
+      ],
+      "kind": "landmark"
+    }
+  ],
+  "radial_head_fracture": [
+    {
+      "partId": "radius",
+      "position": [
+        2.39,
+        389.073,
+        -30.973
+      ],
+      "scale": [
+        5,
+        5,
+        7
+      ],
+      "kind": "fracture"
+    }
+  ],
+  "olecranon_bursitis": [
+    {
+      "partId": "ulna",
+      "position": [
+        38.031,
+        400.665,
+        -59.342
+      ],
+      "scale": [
+        10,
+        10,
+        5
+      ],
+      "kind": "fluid"
+    }
+  ],
+  "radial_tunnel": [
+    {
+      "partId": "supinator",
+      "position": [
+        -0.054,
+        372.642,
+        -22.851
+      ],
+      "scale": [
+        5,
+        8,
+        6
+      ],
+      "kind": "landmark"
+    }
+  ],
+  "intersection_syndrome": [
+    {
+      "partId": "extensor_carpi_radialis_longus",
+      "position": [
+        -26.002,
+        196.017,
+        0.124
+      ],
+      "scale": [
+        6,
+        9,
+        5
+      ],
+      "kind": "fluid"
+    }
+  ],
+  "ulnar_stress": [
+    {
+      "partId": "ulna",
+      "position": [
+        24.187,
+        275.12,
+        -19.78
+      ],
+      "scale": [
+        6,
+        13,
+        6
+      ],
+      "kind": "stress"
+    }
+  ],
+  "essex_lopresti": [
+    {
+      "partId": "forearm_interosseous_membrane",
+      "position": [
+        4.978,
+        262.12,
+        -8.384
+      ],
+      "scale": [
+        6,
+        13,
+        4
+      ],
+      "kind": "landmark"
+    }
+  ],
+  "pronator_syndrome": [
+    {
+      "partId": "pronator_teres",
+      "position": [
+        30.383,
+        376.856,
+        -14.553
+      ],
+      "scale": [
+        8,
+        9,
+        5
+      ],
+      "kind": "landmark"
+    }
+  ],
+  "de_quervain": [
+    {
+      "partId": "abductor_pollicis_longus",
+      "position": [
+        -37.488,
+        162.999,
+        12.45
+      ],
+      "scale": [
+        4,
+        8,
+        4
+      ],
+      "kind": "fluid"
+    },
+    {
+      "partId": "extensor_pollicis_brevis",
+      "position": [
+        -34.986,
+        163.109,
+        9.147
+      ],
+      "scale": [
+        4,
+        8,
+        4
+      ],
+      "kind": "fluid"
+    }
+  ],
+  "carpal_tunnel": [
+    {
+      "partId": "flexor_retinaculum",
+      "position": [
+        -8.996,
+        155.97,
+        39.905
+      ],
+      "scale": [
+        9,
+        6,
+        4
+      ],
+      "kind": "landmark"
+    }
+  ],
+  "distal_radius_fracture": [
+    {
+      "partId": "radius",
+      "position": [
+        -17.403,
+        179.225,
+        1.414
+      ],
+      "scale": [
+        13,
+        5,
+        6
+      ],
+      "kind": "fracture"
+    }
+  ],
+  "scaphoid_fracture": [
+    {
+      "partId": "scaphoid",
+      "position": [
+        -17.243,
+        153.405,
+        13.092
+      ],
+      "scale": [
+        4,
+        5,
+        4
+      ],
+      "kind": "fracture"
+    }
+  ],
+  "thumb_cmc": [
+    {
+      "partId": "metacarpal_1",
+      "position": [
+        -37.908,
+        149.145,
+        29.014
+      ],
+      "scale": [
+        6,
+        5,
+        6
+      ],
+      "kind": "landmark"
+    }
+  ],
+  "epl_rupture": [
+    {
+      "partId": "extensor_pollicis_longus",
+      "position": [
+        -17.894,
+        167.678,
+        -0.81
+      ],
+      "scale": [
+        5,
+        5,
+        4
+      ],
+      "kind": "rupture"
+    }
+  ],
+  "fcr_tendinopathy": [
+    {
+      "partId": "flexor_carpi_radialis",
+      "position": [
+        -20.532,
+        151.16,
+        34.461
+      ],
+      "scale": [
+        4,
+        8,
+        4
+      ],
+      "kind": "tendinopathy"
+    }
+  ],
+  "jersey_finger": [
+    {
+      "partId": "finger_4_distal",
+      "position": [
+        -5.017,
+        21.084,
+        85.068
+      ],
+      "scale": [
+        3,
+        3,
+        3
+      ],
+      "kind": "landmark"
+    }
+  ],
+  "hamate_hook": [
+    {
+      "partId": "hamate",
+      "position": [
+        -1.846,
+        141.903,
+        33.336
+      ],
+      "scale": [
+        4,
+        5,
+        4
+      ],
+      "kind": "fracture"
+    }
+  ],
+  "trigger_finger": [
+    {
+      "partId": "metacarpal_3",
+      "position": [
+        -21.985,
+        76.917,
+        42.618
+      ],
+      "scale": [
+        5,
+        6,
+        5
+      ],
+      "kind": "landmark"
+    }
+  ]
+}
