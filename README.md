@@ -1,6 +1,6 @@
 # CRUS — lower leg and forearm anatomy atlas
 
-A static Vite + TypeScript + Three.js atlas with two separately loaded right-side models. Choose **Lower leg** (default, 94 entries) or **Forearm** (54 entries) in the header. Each model has 20 clinical cards, search, layers, focus, isolation, clipping, camera presets and three explode modes. A model change opens its own URL with fresh viewer state.
+A static Vite + TypeScript + Three.js atlas with two separately loaded right-side models. Choose **Lower leg** (default, 94 entries) or **Forearm** (148 entries) in the header. Each model has 20 clinical cards, search, layers, focus, isolation, clipping, camera presets and three explode modes. A model change opens its own URL with fresh viewer state.
 
 Public repository: [HolsteredSoul/crus-atlas](https://github.com/HolsteredSoul/crus-atlas). Original application code/scripts are MIT; anatomical derivatives remain CC BY-SA 4.0. See [LICENSE.md](LICENSE.md).
 
@@ -44,20 +44,25 @@ the radius**. Hide the muscle layer to compare the two forearm bones. Choose
 muscle groups separate in opposite directions in Compartment mode. Each
 structure includes linked anatomy references and a model coverage note.
 
-The model includes 30 bone selections (radius, ulna, distal humerus and 27 hand
-bones), 20 muscles, the interosseous membrane, the annular ligament of the radius
-and both wrist retinacula. The membrane starts hidden. Tendon and cartilage
-regions remain coloured within their parent selections. The model omits
-intrinsic hand muscles, nerves, vessels, most ligaments and tendon sheaths.
-Some muscle surfaces overlap bones and some distal tendon paths are incomplete.
-See the [accuracy and coverage review](docs/reviews/FOREARM-ACCURACY.md).
+The 148 selections include 30 bones, 33 muscle selections, 18 nerve selections,
+20 vascular selections, 11 sheath groups, 22 ligaments, four fascia selections,
+two retinacula, two bursae, five capsule selections and one articular disc.
+Use **Solo** for Nerves or Vessels, or under Muscles for **Hand**. Fascia,
+capsules and sheaths start hidden. The disputed interosseous artery course
+also starts hidden. Tendons and most cartilage stay with their parent structures.
+
+The [repair plan and review](docs/FOREARM-REPAIR-PLAN.md) identify the edited
+surfaces, source gaps and residual overlaps. The wrist attachments and
+reconstructed finger extensor paths are approximate. Some intrinsic muscles,
+ligaments, branches and fine insertions remain incomplete.
 
 In **Clinical explorer**, filter by **Elbow** (6 cards), **Forearm** (4) or
 **Wrist & hand** (10). Choose a card to frame its landmark and open the clinical
 notes. On a phone, use **Locate on model** and **Back to clinical notes**.
 The 21 markers show teaching regions on the available surfaces. De Quervain
-has two tendon markers. Carpal tunnel syndrome highlights the roof because
-the median nerve is absent. Each card explains what the model can show.
+has two tendon markers. Carpal tunnel and pronator syndrome highlight the
+median nerve. Cubital tunnel highlights the ulnar nerve and radial tunnel
+highlights the deep radial branch. Each card explains what the model can show.
 See the [delivery plan and browser checks](docs/FOREARM-PLAN.md).
 
 ## Explore the right lower leg
@@ -167,7 +172,8 @@ Selected references for the leg include the following.
 ## Code map and validation
 
 - `src/catalogue.ts` — leg catalogue, shared types and material colours.
-- `src/forearm.ts` and `assets/forearm.json` — forearm teaching catalogue and right-side source bindings.
+- `src/forearm.ts`, `src/forearm-soft.ts` and `src/forearm-neurovascular.ts` — teaching catalogue. Matching JSON files in `assets/` bind the right-side sources.
+- `scripts/forearm_contacts.py` and `scripts/forearm_repairs.py` — bone contact adjustments, wrist attachment fits, duplicate removal and finger extensor reconstruction.
 - `src/conditions.ts` — leg cards, shared marker loading and overlay colours. The forearm uses `src/forearm-proximal.ts`, `src/forearm-distal.ts` and `src/forearm-landmarks.json`.
 - `src/model.ts` — source materials and validated GLB loading.
 - `src/layout.ts` — pure explode layout and non-overlapping inventory packing.
@@ -197,7 +203,9 @@ Use the same pinned source and metadata preparation above. Run these commands
 from the project root with Blender on the path (verified with Blender 5.3.0).
 Keep `-- forearm` at the end of the first two commands. Omitting it selects the leg.
 Run the two forearm review scripts after export, then check the registrations
-and measurements against the [review](docs/reviews/FOREARM-ACCURACY.md).
+and measurements against the [review](docs/FOREARM-REPAIR-PLAN.md). The audit
+reimports the compressed GLB with Blender's Draco decoder. The repair parameters
+use the pinned source and its vertex order. Recheck them if the source changes.
 
 ```sh
 blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python scripts/build-atlas.py --python scripts/save-editable-assets.py -- forearm

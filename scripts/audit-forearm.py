@@ -15,6 +15,12 @@ SOURCE = ROOT / 'output/review/source/Z-Anatomy.blend'
 pin = json.loads((ROOT / 'assets/source.json').read_text())
 assert sha256(SOURCE.read_bytes()).hexdigest() == pin['sha256']
 registry = json.loads((ROOT / 'assets/forearm.json').read_text())
+core_ids = {row['id'] for row in registry}
+for file in ['forearm-soft', 'forearm-neurovascular']:
+    registry.extend(json.loads((ROOT/f'assets/{file}.json').read_text()))
+repairs = json.loads((ROOT/'assets/review/forearm-repairs.json').read_text())
+edited = set(repairs['contacts']) | {'flexor_retinaculum', 'extensor_retinaculum',
+                                    'extensor_digitorum', 'adductor_pollicis'}
 bindings = {p['id']: p['sources'] for p in registry}
 names = [name for group in bindings.values() for name in group]
 assert len(bindings) == len(registry) and len(set(names)) == len(names)
@@ -36,7 +42,7 @@ assert glb[end+4:end+8] == b'BIN\0'
 report = {'sourceSHA256': pin['sha256'], 'glbBinSHA256': sha256(glb[end+8:]).hexdigest(),
           'selectionCounts': dict(Counter(parts[key]['type'] for key in bindings))}
 
-# These upstream objects are audit samples, never additions to the atlas.
+# Keep the original sample set. Resolve new selections and record remaining omissions.
 samples = [
     'Median nerve', 'Ulnar nerve', 'Radial nerve', 'Deep branch of radial nerve',
     'Superficial branch of radial nerve', 'Anterior interosseous nerve of forearm',
@@ -52,8 +58,11 @@ samples = [
     'Tendon sheath of extensor digiti minimi manus', 'Tendon sheath of extensor carpi ulnaris',
     'Lumbrical muscles of hand', 'Dorsal interossei muscles of hand',
 ]
-extras = [s + '.r' for s in samples]
-assert not set(names).intersection(extras)
+lookup = {name: key for key, group in bindings.items() for name in group}
+extras = [s + '.r' for s in samples if s + '.r' not in lookup]
+report['recoveredSamples'] = {s: lookup[s + '.r'] for s in samples if s + '.r' in lookup}
+report['editedFaces'] = {}
+report['cropped'] = []
 with bpy.data.libraries.load(str(SOURCE)) as (src, dst):
     assert set(names + extras) <= set(src.objects)
     dst.objects = names + extras
@@ -116,25 +125,28 @@ for key, group in bindings.items():
                    'extensor_digitorum', 'palmaris_longus'):
             materials[name] = dict(Counter(raw.materials[f.material_index].name for f in raw.polygons))
         bpy.data.meshes.remove(raw)
-    if key == 'humerus_distal':
-        assert max(p.y for p in pts) == 535
+    assert max(p.y for p in pts) <= 535.001, key
+    if max(p[1] for face in expected for p in face) > 535:
+        assert abs(max(p.y for p in pts) - 535) < .001, key
+        report['cropped'].append(key)
         # Faces crossing the cut and the added cap have no one-to-one counterpart.
         saved = [f for f in saved if max(p[1] for p in f) < 535]
         expected = [f for f in expected if max(p[1] for p in f) < 535]
-    # The exporter's Mesh.validate() discards a coincident reverse-wound
-    # triangle. Require an isolated source pair and exactly one saved copy.
-    seen = Counter(expected)
-    if len(seen) != len(expected):
-        duplicate, = [f for f, count in seen.items() if count == 2]
-        assert len(seen) + 1 == len(expected)
-        assert all(not set(f).intersection(duplicate) for f in seen if f != duplicate)
-        a, b, c = map(Vector, duplicate)
-        duplicates[key] = {'areaMM2': round((a-b).cross(a-c).length * .5, 5),
-                           'pointsMM': [rounded(p) for p in duplicate]}
-    assert saved == sorted(seen), key
-    matched += len(saved)
+    expected = Counter(expected)
+    actual = Counter(saved)
+    if len(expected) != sum(expected.values()):
+        duplicates[key] = sum(expected.values()) - len(expected)
+    # Allow each upstream surface once, including coincident ulnar branches.
+    expected = Counter(expected.keys())
+    assert len(saved) == len(actual), key
+    if key in edited:
+        report['editedFaces'][key] = {'removedOrMoved': sum((expected-actual).values()),
+                                      'addedOrMoved': sum((actual-expected).values())}
+    else:
+        assert actual == expected, (key, len(actual-expected), len(expected-actual))
+    matched += sum((actual & expected).values())
 report.update(geometrySHA256=signature.hexdigest(), matchedSourceFaces=matched,
-              discardedIsolatedDuplicates=duplicates, openEdgeVerticesMM=open_edges,
+              repeatedSourceFaces=duplicates, openEdgeVerticesMM=open_edges,
               sourceFaceMaterials=materials)
 
 # Whole-target screens, not footprint annotations. ED, EDM and EI use phalanges
@@ -157,11 +169,20 @@ targets = {
     'flexor_retinaculum': ['scaphoid', 'trapezium', 'pisiform', 'hamate', 'extensor_retinaculum'],
     'extensor_retinaculum': [r, u, 'triquetrum', 'pisiform'], m: [r, u], 'annular_ligament': [r, u],
 }
-assert set(targets) == {key for key, obj in parts.items() if obj['type'] != 'bone'}
+assert set(targets) == {key for key in core_ids if parts[key]['type'] != 'bone'}
 for key in targets:
     if parts[key]['type'] == 'muscle':
         assert parts[key]['compartment'] == ('anterior' if key.startswith(('flexor_', 'pronator_', 'palmaris_')) else 'posterior')
 
+targets.update({
+    'hand_lumbricals': ['flexor_digitorum_profundus','extensor_digitorum'],
+    'hand_dorsal_interossei': [f'metacarpal_{i}' for i in range(1,6)],
+    'hand_palmar_interossei': ['metacarpal_5','finger_5_proximal'],
+    'extensor_indicis': [u, m, middle[0], distal[0], 'extensor_digitorum'],
+    'median_nerve': ['flexor_retinaculum','pronator_teres'],
+    'ulnar_nerve': [h, u, 'flexor_carpi_ulnaris'],
+    'deep_radial_nerve': ['supinator'],
+})
 # Opposing sides of the forearm and hand should retain the atlas orientation.
 def center(key):
     return [round((min(row) + max(row)) / 2, 2) for row in zip(*points[key])]
@@ -208,8 +229,8 @@ for bone, obj in parts.items():
         continue
     assert bone not in open_edges
     low, high = [[fn(row) for row in zip(*points[bone])] for fn in (min, max)]
-    for muscle in targets:
-        if parts[muscle]['type'] != 'muscle':
+    for muscle in parts:
+        if parts[muscle]['type'] not in ('muscle', 'nerve', 'vessel', 'retinaculum'):
             continue
         samples_inside = []
         for p in points[muscle]:
@@ -222,7 +243,16 @@ for bone, obj in parts.items():
             depth, where = max(samples_inside)
             inside.append([round(depth,3), muscle, bone, where, len(samples_inside)])
 report['insideColumns'] = ['maximum sampled depth (mm)', 'muscle', 'bone', 'point (mm)', 'vertices >0.01 mm inside']
-report['deepestSamples'] = sorted(inside, reverse=True)[:12]
+report['deepestSamples'] = sorted(inside, reverse=True)
+assert not any(row[1] in repairs['contacts'] for row in inside)
+for key in repairs['contacts']:
+    assert all((key,b) not in crossings for b, obj in parts.items() if obj['type']=='bone'), key
+for band in ['extensor_retinaculum', 'flexor_retinaculum']:
+    assert all(distance < .15 and not count for distance, count in list(report['targets'][band].values())[:4])
+assert ('extensor_retinaculum', 'flexor_retinaculum') not in crossings
+for phalanx in distal[1:]:
+    distance, count = report['targets']['extensor_digitorum'][phalanx]
+    assert distance < .6 and count == 0, phalanx
 report['upstreamColumns'] = ['evaluated polygons', 'minimum Y (mm)', 'maximum Y (mm)']
 report['notSelected'] = {}
 for name in extras:
@@ -232,15 +262,14 @@ for name in extras:
     trees[name] = tree(mesh, vertices)
     bpy.data.meshes.remove(mesh)
 
-# An independent check on the clinical projections. Omitted nerves and sheaths
-# are measured in the source frame only, never substituted for an atlas layer.
+# Use the assembled meshes for selected structures and upstream surfaces for any exclusions.
 landmarks = json.loads((ROOT / 'src/forearm-landmarks.json').read_text())
 report['markerToNeighbourMM'] = {}
 for key, neighbours in {
-    'tennis_elbow': [h], 'golfers_elbow': [h], 'cubital_tunnel': ['Ulnar nerve.r'],
+    'tennis_elbow': [h], 'golfers_elbow': [h], 'cubital_tunnel': ['Ulnar nerve.r', h],
     'radial_tunnel': ['Deep branch of radial nerve.r', 'Posterior interosseous nerve of forearm.r'],
     'intersection_syndrome': ['abductor_pollicis_longus', 'extensor_pollicis_brevis'],
-    'pronator_syndrome': ['Median nerve.r'], 'carpal_tunnel': ['Median nerve.r'],
+    'pronator_syndrome': ['Median nerve.r'], 'carpal_tunnel': ['Median nerve.r','flexor_retinaculum'],
     'de_quervain': ['Tendon sheath - abd. pollicis longus - ext. pollicis brevis.r'],
     'epl_rupture': ['Tendon sheath of extensor pollicis longus.r'],
     'fcr_tendinopathy': ['Tendon sheath of flexor carpi radialis.r'],
@@ -251,8 +280,28 @@ for key, neighbours in {
         point = Vector(marker['position'])
         label = key + '/' + marker['partId']
         report['markerToNeighbourMM'][label] = {
-            name: round(trees[name].find_nearest(point)[3], 3) for name in neighbours
+            lookup.get(name,name): round(trees[lookup.get(name,name)].find_nearest(point)[3], 3) for name in neighbours
         }
+
+# The visible surface is quantized. Check it separately from the editable
+# library, as a very small residual gap can disappear during compression.
+prior = set(bpy.data.objects)
+bpy.ops.import_scene.gltf(filepath=str(ROOT / 'public/models/right-forearm.glb'))
+decoded = {obj['id']: obj for obj in bpy.data.objects if obj not in prior and obj.type == 'MESH'}
+assert decoded.keys() == parts.keys()
+assert all(obj.matrix_world.is_identity for obj in decoded.values())
+surfaces = {key: tree(obj.data, [Vector((v.co.x, v.co.z, -v.co.y)) for v in obj.data.vertices])
+            for key, obj in decoded.items()}
+checked = set(repairs['contacts']) | {'flexor_retinaculum','extensor_retinaculum'}
+for key in checked:
+    for bone in [b for b, obj in parts.items() if obj['type']=='bone']:
+        assert not surfaces[key].overlap(surfaces[bone]), (key, bone, 'Draco contact')
+assert not surfaces['flexor_retinaculum'].overlap(surfaces['extensor_retinaculum'])
+errors = [surfaces[m['partId']].find_nearest(Vector(m['position']))[3]
+          for group in landmarks.values() for m in group]
+assert max(errors) < .025
+report['decodedGLB'] = {'selections':len(decoded),'checkedAgainstBones':sorted(checked),
+                        'boneIntersections':0,'markers':len(errors),'maxMarkerErrorMM':round(max(errors),5)}
 
 out = ROOT / 'assets/review/forearm-accuracy.json'
 def compact(value):

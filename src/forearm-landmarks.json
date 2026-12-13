@@ -3,9 +3,9 @@
     {
       "partId": "extensor_carpi_radialis_brevis",
       "position": [
-        4.664,
-        410.099,
-        -51.072
+        4.577,
+        410.012,
+        -51.304
       ],
       "scale": [
         5,
@@ -33,14 +33,14 @@
   ],
   "cubital_tunnel": [
     {
-      "partId": "humerus_distal",
+      "partId": "ulnar_nerve",
       "position": [
-        65.172,
-        405.625,
-        -40.909
+        66.644,
+        404.936,
+        -43.362
       ],
       "scale": [
-        6,
+        5,
         8,
         5
       ],
@@ -81,11 +81,11 @@
   ],
   "radial_tunnel": [
     {
-      "partId": "supinator",
+      "partId": "deep_radial_nerve",
       "position": [
-        -0.054,
-        372.642,
-        -22.851
+        3.013,
+        372.359,
+        -24.454
       ],
       "scale": [
         5,
@@ -99,9 +99,9 @@
     {
       "partId": "extensor_carpi_radialis_longus",
       "position": [
-        -26.002,
-        196.017,
-        0.124
+        -26.186,
+        196.064,
+        0.153
       ],
       "scale": [
         6,
@@ -145,14 +145,14 @@
   ],
   "pronator_syndrome": [
     {
-      "partId": "pronator_teres",
+      "partId": "median_nerve",
       "position": [
-        30.383,
-        376.856,
-        -14.553
+        29.994,
+        378.002,
+        -12.014
       ],
       "scale": [
-        8,
+        6,
         9,
         5
       ],
@@ -163,9 +163,9 @@
     {
       "partId": "abductor_pollicis_longus",
       "position": [
-        -37.488,
-        162.999,
-        12.45
+        -37.569,
+        162.991,
+        12.383
       ],
       "scale": [
         4,
@@ -191,16 +191,16 @@
   ],
   "carpal_tunnel": [
     {
-      "partId": "flexor_retinaculum",
+      "partId": "median_nerve",
       "position": [
-        -8.996,
-        155.97,
-        39.905
+        -8.989,
+        149.727,
+        32.565
       ],
       "scale": [
-        9,
         6,
-        4
+        8,
+        5
       ],
       "kind": "landmark"
     }

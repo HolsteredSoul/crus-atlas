@@ -7,3 +7,4 @@ output/
 .playwright-cli/
 *.zip
 *.tar.gz
+__pycache__/

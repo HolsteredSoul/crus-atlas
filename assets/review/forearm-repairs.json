@@ -1,0 +1,214 @@
+{
+  "contacts": {
+    "extensor_digitorum": {
+      "movedVertices": 1094,
+      "maxShiftMM": 1.434,
+      "boneTrianglePairsBefore": {
+        "humerus_distal": 49,
+        "capitate": 38,
+        "hamate": 100,
+        "metacarpal_3": 30,
+        "metacarpal_4": 98,
+        "finger_2_proximal": 21,
+        "finger_2_middle": 67,
+        "finger_3_proximal": 75,
+        "finger_3_middle": 85,
+        "finger_4_proximal": 4,
+        "finger_4_middle": 73,
+        "finger_5_middle": 37
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "extensor_indicis": {
+      "movedVertices": 518,
+      "maxShiftMM": 1.176,
+      "boneTrianglePairsBefore": {
+        "radius": 27,
+        "ulna": 107,
+        "trapezoid": 26,
+        "metacarpal_2": 22,
+        "finger_2_proximal": 22,
+        "finger_2_middle": 68,
+        "finger_2_distal": 45
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "supinator": {
+      "movedVertices": 1217,
+      "maxShiftMM": 1.691,
+      "boneTrianglePairsBefore": {
+        "radius": 531,
+        "ulna": 76,
+        "humerus_distal": 87
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "abductor_pollicis_longus": {
+      "movedVertices": 638,
+      "maxShiftMM": 1.436,
+      "boneTrianglePairsBefore": {
+        "radius": 44,
+        "ulna": 132,
+        "metacarpal_1": 31
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "extensor_pollicis_longus": {
+      "movedVertices": 495,
+      "maxShiftMM": 1.344,
+      "boneTrianglePairsBefore": {
+        "ulna": 149,
+        "metacarpal_1": 26,
+        "finger_1_proximal": 73,
+        "finger_1_distal": 78
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "triceps_brachii": {
+      "movedVertices": 1500,
+      "maxShiftMM": 11.77,
+      "boneTrianglePairsBefore": {
+        "ulna": 313,
+        "humerus_distal": 419
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "anconeus": {
+      "movedVertices": 598,
+      "maxShiftMM": 2.029,
+      "boneTrianglePairsBefore": {
+        "ulna": 197,
+        "humerus_distal": 79
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "flexor_carpi_ulnaris": {
+      "movedVertices": 797,
+      "maxShiftMM": 7.547,
+      "boneTrianglePairsBefore": {
+        "ulna": 167,
+        "humerus_distal": 89,
+        "triquetrum": 32,
+        "hamate": 65,
+        "pisiform": 155,
+        "metacarpal_5": 9
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "extensor_carpi_ulnaris": {
+      "movedVertices": 406,
+      "maxShiftMM": 13.34,
+      "boneTrianglePairsBefore": {
+        "ulna": 186,
+        "humerus_distal": 59,
+        "triquetrum": 41,
+        "metacarpal_5": 20
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "extensor_digiti_minimi": {
+      "movedVertices": 280,
+      "maxShiftMM": 3.818,
+      "boneTrianglePairsBefore": {
+        "finger_5_proximal": 53,
+        "metacarpal_5": 61,
+        "hamate": 6,
+        "humerus_distal": 46
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "flexor_digitorum_superficialis": {
+      "movedVertices": 1008,
+      "maxShiftMM": 3.581,
+      "boneTrianglePairsBefore": {
+        "radius": 72,
+        "humerus_distal": 61,
+        "hamate": 19,
+        "finger_2_middle": 119,
+        "finger_3_middle": 137,
+        "finger_4_middle": 98,
+        "finger_5_middle": 108
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "extensor_carpi_radialis_longus": {
+      "movedVertices": 611,
+      "maxShiftMM": 1.887,
+      "boneTrianglePairsBefore": {
+        "radius": 112,
+        "humerus_distal": 110,
+        "metacarpal_2": 43
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "extensor_carpi_radialis_brevis": {
+      "movedVertices": 509,
+      "maxShiftMM": 1.986,
+      "boneTrianglePairsBefore": {
+        "radius": 60,
+        "humerus_distal": 96,
+        "trapezoid": 28,
+        "metacarpal_3": 77
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "radial_artery": {
+      "movedVertices": 516,
+      "maxShiftMM": 1.197,
+      "boneTrianglePairsBefore": {
+        "radius": 93
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "superficial_radial_nerve": {
+      "movedVertices": 286,
+      "maxShiftMM": 0.866,
+      "boneTrianglePairsBefore": {
+        "radius": 87
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "ulnar_veins": {
+      "movedVertices": 312,
+      "maxShiftMM": 1.533,
+      "boneTrianglePairsBefore": {
+        "radius": 48,
+        "ulna": 55
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "superficial_palmar_arch": {
+      "movedVertices": 465,
+      "maxShiftMM": 1.849,
+      "boneTrianglePairsBefore": {
+        "radius": 52,
+        "lunate": 36,
+        "metacarpal_5": 64
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "common_palmar_digital_arteries": {
+      "movedVertices": 96,
+      "maxShiftMM": 1.15,
+      "boneTrianglePairsBefore": {
+        "metacarpal_2": 40
+      },
+      "boneTrianglePairsAfter": 0
+    },
+    "proper_palmar_digital_arteries": {
+      "movedVertices": 720,
+      "maxShiftMM": 1.088,
+      "boneTrianglePairsBefore": {
+        "metacarpal_2": 39,
+        "finger_1_distal": 60,
+        "finger_2_proximal": 46
+      },
+      "boneTrianglePairsAfter": 0
+    }
+  },
+  "removedIsolatedTriangleMM2": {
+    "extensor_carpi_radialis_longus": 0.026129361242055893,
+    "adductor_pollicis": 0.009043445810675621
+  },
+  "duplicateUlnarDigitalFacesRemoved": 288
+}

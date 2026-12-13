@@ -1,4 +1,8 @@
-import bindings from '../assets/forearm.json';
+import core from '../assets/forearm.json';
+import soft from '../assets/forearm-soft.json';
+import neurovascular from '../assets/forearm-neurovascular.json';
+import { neurovascularParts } from './forearm-neurovascular';
+import { softParts } from './forearm-soft';
 import { compartmentNames, typeNames, type Part } from './catalogue';
 
 const bones = {title:'OpenStax · Bones of the upper limb',url:'https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb'};
@@ -14,24 +18,38 @@ const intercarpal = {title:'Kenhub · Joints between the wrist bones',url:'https
 const pisiform = {title:'Ultrasound anatomy · Pisiform and its ligaments',url:'https://pmc.ncbi.nlm.nih.gov/articles/PMC7441134/'};
 
 const carpalCoverage = 'This selection shows one wrist bone. Most of the small ligaments between the bones are outside this model.';
-const handCoverage = 'The hand bones give context for forearm tendons. The small muscles within the hand are omitted.';
+const handCoverage = 'Compare the hand skeleton with the intrinsic muscles and digital tendons. Some small slips and joint ligaments are incomplete.';
 const muscleCoverage = 'Tendon regions stay with the muscle where present. The attachment notes describe typical anatomy. Exact attachment boundaries remain unverified.';
 const digitalCoverage = 'This muscle and its source tendon regions form one selection. Individual tendon slips and their fine attachments have not been verified.';
 
+const corrected = new Set([
+  'triceps_brachii','anconeus','supinator','extensor_indicis','abductor_pollicis_longus','extensor_pollicis_longus',
+  'flexor_carpi_ulnaris','extensor_carpi_ulnaris','extensor_digiti_minimi','flexor_digitorum_superficialis',
+  'extensor_carpi_radialis_longus','extensor_carpi_radialis_brevis','radial_artery','superficial_radial_nerve',
+  'ulnar_veins','superficial_palmar_arch','common_palmar_digital_arteries','proper_palmar_digital_arteries',
+]);
+const reconstruction:Record<string,string> = {
+  extensor_digitorum:'Reconstructed lateral bands and terminal paths for digits 3–5 use the index extensor as a template.',
+  flexor_retinaculum:'Transverse portion fitted to four carpal landmarks on the original wrist.',
+  extensor_retinaculum:'Wrist sheet margins fitted to the radius, ulnar styloid, triquetrum and pisiform.',
+};
+const bindings = [...core, ...soft, ...neurovascular];
+export type ForearmPart = typeof part;
 // Keep teaching references separate from the exact source objects used for export.
 function part(id:string, displayName:string, type:Part['type'], compartment:Part['compartment'],
   description:string, origin:string, insertion:string, action:string, coverage:string,
   teachingReferences:NonNullable<Part['teachingReferences']>):Part {
   const binding=bindings.find(entry=>entry.id===id);
   if(!binding) throw new Error(`Missing forearm source for ${id}`);
+  const adaptation = reconstruction[id] ?? (corrected.has(id) ? 'Source surface locally adjusted to clear the neighbouring bones.' : undefined);
   return {
     id, displayName, type, compartment, laterality:'right',
     group:compartmentNames[compartment], parentGroup:typeNames[type],
     description, attachments:{origin,insertion}, action, coverage, teachingReferences,
     provenance:{
-      kind:'source_mesh', source:binding.sources.join(' + '),
+      kind:adaptation?'authored_reconstruction':'source_mesh', source:binding.sources.join(' + '),
       references:['https://github.com/Z-Anatomy/Models-of-human-anatomy'],
-      review:'Z-Anatomy / BodyParts3D · Independent anatomical validation pending.'
+      review:[adaptation,'Z-Anatomy / BodyParts3D · Independent anatomical validation pending.'].filter(Boolean).join(' ')
     }
   };
 }
@@ -48,7 +66,7 @@ export const forearmCatalogue:Part[] = [
     'The trochlear notch embraces the humerus. The smaller radial notch meets the head of the radius.',
     'The ulnar head meets the radius. A disc separates it from the wrist bones.',
     'Forms the main hinge with the humerus and provides a pivot for forearm rotation.',
-    'The disc between the ulna and wrist bones is outside this model.',[bones,landmarks,joints]),
+    'The distal radioulnar disc is a separate, simplified selection. Compare it with the ulnar head and the triquetrum.',[bones,landmarks,joints]),
   part('humerus_distal','Distal humerus','bone','elbow',
     'The lower end of the upper arm bone widens at the elbow. Its two side projections, the epicondyles, anchor many forearm muscles.',
     'The shaft continues up the arm toward the shoulder.',
@@ -68,7 +86,7 @@ export const forearmCatalogue:Part[] = [
     'Look behind the pisiform on the little-finger side of the wrist. The triquetrum is the larger bone underneath it.',
     'Faces the articular disc near the ulna.','Meets the hamate toward the hand and the pisiform on the palm side.',
     'Moves with the proximal row of wrist bones and supports the pisiform.',
-    'The disc on the ulnar side of the wrist is omitted.',[bones,landmarks,intercarpal]),
+    'The distal radioulnar disc is shown as a coarse surface. Its precise boundary is uncertain.',[bones,landmarks,intercarpal]),
   part('pisiform','Pisiform','bone','wrist',
     'This pea-shaped bone sits in the tendon of flexor carpi ulnaris. A bone within a tendon is called a sesamoid.',
     'Receives the flexor carpi ulnaris tendon.','Ligaments continue toward the hook of the hamate and the fifth metacarpal.',
@@ -160,19 +178,19 @@ forearmCatalogue.push(
     'A slim muscle with a long tendon near the centre of the palm side of the wrist. Some people lack it on one or both sides.',
     commonFlexor,'The flexor retinaculum and the palmar aponeurosis, a sheet of tissue in the palm.',
     'Tightens the sheet in the palm and helps bend the wrist.',
-    'This source includes palmaris longus. The palmar aponeurosis has no separate selection.',[anterior,muscles]),
+    'Compare this tendon with the separately selectable palmar aponeurosis in the fascia layer.',[anterior,muscles]),
   part('flexor_carpi_ulnaris','Flexor carpi ulnaris','muscle','anterior',
     'Trace this wrist flexor along the little-finger side of the forearm to the pea-shaped pisiform.',
     'Medial epicondyle of the humerus, olecranon and back edge of the ulna.',
     'Pisiform, with connections through ligaments to the hook of the hamate and the base of the fifth metacarpal.',
     'Bends the wrist toward the palm and draws the hand toward the little finger. The sideways movement is called ulnar deviation.',
-    'Both heads form one selection. Part of the surface extends inside the ulna near the elbow. The distal surface reaches beyond the pisiform, but its tendon and ligament boundaries are uncertain.',[anterior,muscles,pisiform]),
+    'Both heads form one selection. The corrected surface clears the ulna. Some neighbouring muscle surfaces still overlap and the boundaries beyond the pisiform remain uncertain.',[anterior,muscles,pisiform]),
   part('flexor_digitorum_superficialis','Flexor digitorum superficialis','muscle','anterior',
     'This finger flexor lies between the superficial forearm muscles and flexor digitorum profundus. Compare where the two flexors end in each finger.',
     'Inner elbow on the humerus and ulna, with a second head from the radius.',
     'Sides of the middle phalanges of the index, middle, ring and little fingers.',
     'Bends the first hinge joint beyond each knuckle, called the proximal interphalangeal joint.',
-    'The tendon ends overlap the middle phalanges of all four fingers. Use this view to follow the overall course. The precise attachment surfaces are unreliable.',[anterior,muscles]),
+    'The paired slips approach the sides of the middle phalanges. Compare their level with the deeper flexor. Individual attachment boundaries remain approximate.',[anterior,muscles]),
   part('flexor_digitorum_profundus','Flexor digitorum profundus','muscle','anterior',
     'This deep finger flexor reaches one bone farther along each finger than flexor digitorum superficialis.',
     'Upper part of the ulna and the membrane between the forearm bones.',
@@ -199,38 +217,38 @@ forearmCatalogue.push(
     'The longer of two radial wrist extensors starts higher on the humerus. Follow its tendon across the back of the wrist toward the index finger.',
     'Lower part of the lateral ridge above the elbow.','Back of the second metacarpal base.',
     'Bends the wrist back and draws the hand toward the thumb.',
-    'The source surface overlaps the radius above the wrist. Its tendon remains part of this selection. The model cannot establish the clearance between the tendon and bone.',[posterior,muscles,wrist]),
+    'The tendon runs past the distal radius in this corrected pose. A small isolated triangle was removed. Adjacent thumb tendons still overlap locally.',[posterior,muscles,wrist]),
   part('extensor_carpi_radialis_brevis','Extensor carpi radialis brevis','muscle','posterior',
     'Compare the two radial wrist extensors. This shorter muscle pulls on the metacarpal in line with the middle finger.',
     commonExtensor,'Back of the third metacarpal base.',
     'Extends the wrist and assists movement toward the thumb side.',
-    'The wrist end overlaps the radius. The common extensor tendon at the elbow has no separate selection. Exact attachment boundaries remain unverified.',[posterior,wrist]),
+    'The tendon follows the back of the radius. The common extensor tendon at the elbow has no separate selection. Exact attachment boundaries remain unverified.',[posterior,wrist]),
   part('extensor_digitorum','Extensor digitorum','muscle','posterior',
     'The common finger extensor sends tendons across the back of the hand to the four fingers. The thumb has its own extensors.',
     commonExtensor,'Extensor expansions, the tendon sheets on the backs of the index through little fingers.',
     'Straightens the fingers at the knuckles and assists straightening at the other finger joints.',
-    'The source reaches the middle phalanges of the four fingers. It does not show the full extensor expansions continuing to the fingertips.',[posterior,muscles,wrist]),
+    'The central slips come from the original extensor. Follow the reconstructed bands towards the distal phalanges of the middle, ring and little fingers. On the index, select extensor indicis for the shared terminal course. Fine hood fibres are incomplete.',[posterior,muscles,wrist,{title:'AO Foundation · Extensor mechanism',url:'https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/further-reading/hand-extensor-tendon-mechanism'}]),
   part('extensor_digiti_minimi','Extensor digiti minimi','muscle','posterior',
     'A dedicated extensor for the little finger runs alongside extensor digitorum.',
     commonExtensor,'Typically joins the extensor expansion on the back of the little finger.',
     'Helps straighten the little finger at its knuckle and the joints beyond it.',
-    'The source ends near the little-finger knuckle and overlaps the proximal phalanx. Its continuation into the extensor expansion is incomplete.',[posterior,muscles,wrist]),
+    'The corrected tendon joins the common extensor surface near the little-finger knuckle. Select extensor digitorum to follow the shared expansion toward the tip.',[posterior,muscles,wrist]),
   part('extensor_carpi_ulnaris','Extensor carpi ulnaris','muscle','posterior',
     'This wrist extensor follows the ulna toward the little finger. Compare it with flexor carpi ulnaris on the palm side.',
     'Lateral epicondyle of the humerus and back edge of the ulna.','Base of the fifth metacarpal on the little-finger side.',
     'Bends the wrist back. It also works with flexor carpi ulnaris to draw the hand toward the little finger.',
-    'Both heads form one selection. Parts overlap the ulna, humerus and triquetrum. A material on the ulnar head is labelled “Trapezius” in the source. Its identity needs independent review.',[posterior,muscles,wrist]),
+    'Both heads are grouped. The ulnar course was repositioned behind the ulna. Neighbouring muscles still overlap locally. The upstream label “Trapezius” conflicts with the ulnar head object name and is treated as a material labelling error.',[posterior,muscles,wrist]),
   part('anconeus','Anconeus','muscle','posterior',
     'Look just behind the outer elbow for this small muscle bridging the humerus and ulna.',
     'Lateral epicondyle of the humerus.','Outer olecranon and nearby back surface of the ulna.',
     'Helps straighten and stabilise the elbow.',
-    'Its larger partner in elbow extension, triceps brachii, is outside this forearm model.',[posterior,muscles]),
+    'Compare this muscle with the cropped triceps brachii in the elbow group.',[posterior,muscles]),
   part('supinator','Supinator','muscle','posterior',
     'This deep muscle wraps around the radius just below the elbow. Compare it with the oblique course of pronator teres.',
     'Outer elbow on the humerus, nearby radial collateral and annular ligaments, and the supinator crest of the ulna.',
     'Upper third of the radius.',
     'Rotates the radius back toward a parallel position with the ulna. With the elbow bent, this turns the palm up in supination.',
-    'The annular ligament is selectable. The radial collateral ligament is outside this model.',[posterior,muscles]),
+    'Compare the annular and radial collateral ligaments at the elbow. The deep radial nerve is shown separately.',[posterior,muscles]),
   part('abductor_pollicis_longus','Abductor pollicis longus','muscle','posterior',
     'This deep thumb muscle crosses toward the outer wrist beside extensor pollicis brevis. Its tendon reaches the metacarpal before the thumb knuckle.',
     'Back of the radius, ulna and intervening membrane.','Thumb side of the first metacarpal base.',
@@ -263,18 +281,20 @@ forearmCatalogue.push(
     'The ligament curves around the radial head just below the elbow. The radial notch of the ulna completes the ring.',
     'Front edge of the ulna’s radial notch.','Back edge of the same notch.',
     'Holds the radial head against the ulna while allowing the radius to spin as the palm turns.',
-    'The ligament is one selection. Other parts of the lateral elbow ligament complex are omitted.',
+    'The annular ligament and elbow radial collateral ligament are separate selections. Fine capsular attachments remain approximate.',
     [joints,{title:'StatPearls · Annular ligament of the elbow',url:'https://www.ncbi.nlm.nih.gov/sites/books/NBK538494/?report=printable'}]),
   part('flexor_retinaculum','Flexor retinaculum of wrist','retinaculum','wrist',
     'On the palm side, a strong band bridges the arch of the wrist bones. Its transverse part forms the roof of the carpal tunnel.',
     'Thumb side at the scaphoid and trapezium.','Little-finger side at the pisiform and hook of the hamate.',
     'Keeps the long finger and thumb flexor tendons close to the wrist as they pass into the palm.',
-    'This band overlaps the extensor retinaculum and stops short of several expected bony attachments. It shows the general roof region. The median nerve is absent.',[bones,wrist]),
+    'This reconstruction shows the transverse roof over the median nerve. Its four attachment regions are approximate. The full fascial extensions are incomplete.',[bones,wrist,{title:'Carpal tunnel · Four attachment regions',url:'https://pubmed.ncbi.nlm.nih.gov/23537443/'}]),
   part('extensor_retinaculum','Extensor retinaculum of wrist','retinaculum','wrist',
     'This band crosses the back of the wrist. Beneath it, the extensor tendons normally pass through six compartments.',
     'Thumb side at the lower radius.','Little-finger side near the ulnar styloid, triquetrum and pisiform.',
     'Holds the tendons close to the wrist so they glide without lifting away as the hand bends back.',
-    'The two wrist bands overlap in this model. The extensor band stops short of some typical attachments. Its six compartments and fine partitions are not separately shown.',
+    'The corrected edges approach four bony landmarks. The six dorsal tendon sheath groups can be selected separately. Their fine partitions are incomplete.',
     [wrist,{title:'Salman and Ullah · Retinaculum attachments',url:'https://pubmed.ncbi.nlm.nih.gov/4013652/'},
-      {title:'Palmer et al. · Extensor tendon restraint',url:'https://pubmed.ncbi.nlm.nih.gov/3998587/'}])
+      {title:'Palmer et al. · Extensor tendon restraint',url:'https://pubmed.ncbi.nlm.nih.gov/3998587/'}]),
+  ...softParts(part),
+  ...neurovascularParts(part)
 );

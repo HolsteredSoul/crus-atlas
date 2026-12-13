@@ -1,4 +1,4 @@
-"""Project teaching targets onto the saved, unmodified right forearm surfaces.
+"""Project teaching targets onto the saved right forearm surfaces.
 
 Run in a clean background Blender process. Atlas coordinates in millimetres
 are X medial, Y proximal and Z anterior. The scales are symbol radii only.
@@ -21,17 +21,17 @@ meshes = {obj['id']: obj.data for obj in data.collections[0].all_objects}
 targets = [
     ('tennis_elbow', 'extensor_carpi_radialis_brevis', [6, 410, -50], [5, 9, 5], 'tendinopathy', 'tendon'),
     ('golfers_elbow', 'flexor_carpi_radialis', [59, 410, -27], [5, 8, 5], 'tendinopathy', 'tendon'),
-    ('cubital_tunnel', 'humerus_distal', [66, 405, -43], [6, 8, 5], 'landmark', 'bone'),
+    ('cubital_tunnel', 'ulnar_nerve', [66, 405, -43], [5, 8, 5], 'landmark', 'nerve'),
     ('radial_head_fracture', 'radius', [3, 389, -31], [5, 5, 7], 'fracture', 'cartilage'),
     ('olecranon_bursitis', 'ulna', [38, 401, -60], [10, 10, 5], 'fluid', 'bone'),
-    ('radial_tunnel', 'supinator', [2, 372, -24], [5, 8, 6], 'landmark', 'muscle'),
+    ('radial_tunnel', 'deep_radial_nerve', [2, 372, -24], [5, 8, 6], 'landmark', 'nerve'),
     ('intersection_syndrome', 'extensor_carpi_radialis_longus', [-26, 196, 0], [6, 9, 5], 'fluid', 'tendon'),
     ('ulnar_stress', 'ulna', [25, 275, -20], [6, 13, 6], 'stress', 'bone'),
     ('essex_lopresti', 'forearm_interosseous_membrane', [5, 262, -9], [6, 13, 4], 'landmark', 'fascia'),
-    ('pronator_syndrome', 'pronator_teres', [30, 378, -12], [8, 9, 5], 'landmark', 'muscle'),
+    ('pronator_syndrome', 'median_nerve', [30, 378, -12], [6, 9, 5], 'landmark', 'nerve'),
     ('de_quervain', 'abductor_pollicis_longus', [-37, 163, 13], [4, 8, 4], 'fluid', 'tendon'),
     ('de_quervain', 'extensor_pollicis_brevis', [-35, 163, 9], [4, 8, 4], 'fluid', 'tendon'),
-    ('carpal_tunnel', 'flexor_retinaculum', [-9, 156, 40], [9, 6, 4], 'landmark', 'retinaculum'),
+    ('carpal_tunnel', 'median_nerve', [-9, 150, 34], [6, 8, 5], 'landmark', 'nerve'),
     ('distal_radius_fracture', 'radius', [-19, 180, 4], [13, 5, 6], 'fracture', 'bone'),
     ('scaphoid_fracture', 'scaphoid', [-18, 157, 12], [4, 5, 4], 'fracture', 'bone'),
     ('thumb_cmc', 'metacarpal_1', [-38, 149, 29], [6, 5, 6], 'landmark', 'cartilage'),

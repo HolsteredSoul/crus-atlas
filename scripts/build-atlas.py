@@ -51,7 +51,8 @@ for toe, ordinal in enumerate(['first','second','third','fourth','fifth'],1):
   bindings[f'toe_{toe}_{segment}']=[(f'{segment.title()} phalanx of {ordinal} finger of foot.r','all')]
 
 if forearm:
- registry=json.loads((ROOT/'assets/forearm.json').read_text())
+ registry=[row for file in ('forearm','forearm-soft','forearm-neurovascular')
+           for row in json.loads((ROOT/f'assets/{file}.json').read_text())]
  bindings={p['id']:[(name,'all') for name in p['sources']] for p in registry}
  if len(bindings)!=len(registry) or set(bindings)!=set(metadata):raise RuntimeError('Invalid forearm membership')
  names=[name for row in bindings.values() for name,_ in row]
@@ -106,8 +107,8 @@ def finish(part_id,mesh,source_names):
  part=metadata[part_id]
  bm=bmesh.new();bm.from_mesh(mesh)
  bmesh.ops.delete(bm,geom=[v for v in bm.verts if not v.link_faces],context='VERTS')
- if part_id in ('femur_distal','humerus_distal'):
-  # Humerus cut at source Z 1233 mm, above the most proximal retained muscle.
+ if part_id=='femur_distal' or (forearm and any(v.co.z>535 for v in bm.verts)):
+  # Crop every crossing arm tissue at the same plane as the humerus.
   cut=535 if forearm else 590
   bmesh.ops.bisect_plane(bm,geom=list(bm.verts)+list(bm.edges)+list(bm.faces),dist=.0001,plane_co=(0,0,cut),plane_no=(0,0,1),clear_outer=True)
   boundary=[e for e in bm.edges if e.is_boundary and all(abs(v.co.z-cut)<.01 for v in e.verts)]
@@ -115,7 +116,7 @@ def finish(part_id,mesh,source_names):
    cap=bmesh.ops.holes_fill(bm,edges=boundary,sides=0);cl=bm.loops.layers.float_color.get('Color')
    if cl:
     for face in cap['faces']:
-     for loop in face.loops:loop[cl]=rgba('bone')
+     for loop in face.loops:loop[cl]=rgba(part['type'])
  bm.to_mesh(mesh);bm.free();mesh.validate(verbose=False,clean_customdata=False);mesh.update()
  if not mesh.polygons:raise RuntimeError('No source faces for '+part_id)
  mesh.materials.clear();mesh.materials.append(white)
@@ -172,6 +173,17 @@ for part_id,sources in bindings.items():
  for face,color in zip(mesh.polygons,colors):
   for loop in face.loop_indices:attribute.data[loop].color=color
  finish(part_id,mesh,[n for n,_ in sources])
+
+if forearm:
+ sys.path.insert(0,str(ROOT/'scripts'))
+ from forearm_repairs import repair
+ meshes={obj['id']:obj.data for obj in out.objects}
+ evidence=repair(meshes,rgba)
+ for key,mesh in meshes.items():
+  xyz=[(v.co.x,v.co.z,-v.co.y) for v in mesh.vertices]
+  manifest[key].update(vertices=len(xyz),polygons=len(mesh.polygons),
+      min=[min(row) for row in zip(*xyz)],max=[max(row) for row in zip(*xyz)])
+ (ROOT/'assets/review/forearm-repairs.json').write_text(json.dumps(evidence,indent=2)+'\n')
 
 partition_audit={}
 for entry in supplements:

@@ -1,5 +1,8 @@
 # CRUS right forearm delivery plan
 
+This plan records the first two deliveries. The [repair and expansion plan](FOREARM-REPAIR-PLAN.md)
+supersedes their coverage limits and records the current clinical placements.
+
 Keep the 94-entry leg at the default address and make the right lower arm a
 separate model at `?model=forearm`. Both belong to the same atlas. The forearm
 extends from a cropped distal humerus to the fingertips so the learner can

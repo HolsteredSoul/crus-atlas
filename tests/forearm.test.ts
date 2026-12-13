@@ -3,7 +3,10 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { Box3, Group, Mesh, Vector3 } from 'three';
-import registry from '../assets/forearm.json';
+import core from '../assets/forearm.json';
+import soft from '../assets/forearm-soft.json';
+import neurovascular from '../assets/forearm-neurovascular.json';
+import repairs from '../assets/review/forearm-repairs.json';
 import source from '../assets/source.json';
 import { byId as legById, type Part } from '../src/catalogue.ts';
 import { forearmCatalogue } from '../src/forearm.ts';
@@ -25,6 +28,7 @@ function readModel(file:string) {
  return {gltf,nodes,root};
 }
 
+const registry=[...core,...soft,...neurovascular];
 const manifest=JSON.parse(readFileSync(new URL('../public/models/forearm-manifest.json',import.meta.url),'utf8'));
 const items=forearmCatalogue.map(({id,type,compartment})=>{
  const {min,max}=manifest.parts[id];
@@ -80,6 +84,7 @@ test('forearm Draco meshes, teaching metadata and provenance match the right-sid
   assert.ok(primitive.attributes.COLOR_0!==undefined,id);
   const positions=gltf.accessors[primitive.attributes.POSITION];
   assert.ok(positions.count>0&&[...positions.min,...positions.max].every(Number.isFinite),id);
+  assert.ok(positions.max[1]<=535.01 && positions.min[1]>=0,id);
   // Allow sub-millimetre rounding between the Blender manifest and GLB accessors.
   for(const bound of ['min','max']) for(let axis=0;axis<3;axis++)
    assert.ok(Math.abs(positions[bound][axis]-record[bound][axis])<.05,`${id}: ${bound} axis ${axis}`);
@@ -96,6 +101,7 @@ test('right forearm keeps its lateral radius and separates flexors from extensor
  const offsets=explodeOffsets(items,'compartment');
  assert.ok(offsets.get('flexor_carpi_radialis')!.z>0);
  assert.ok(offsets.get('extensor_digitorum')!.z<0);
+ for(const p of items.filter(p=>p.type==='muscle'&&p.compartment==='hand'))assert.ok(offsets.get(p.id)!.length()>0,p.id);
  for(const p of items.filter(p=>p.type==='bone')) assert.equal(offsets.get(p.id)!.length(),0,p.id);
 });
 
@@ -116,8 +122,49 @@ test('both clinical explorers have separate, sourced cards and selectable relate
   assert.equal(c.parts[0],c.markers[0].partId,c.id);
   assert.ok(c.markers.every(m=>m.kind===c.kind&&c.parts.includes(m.partId)),c.id);
  }
- assert.match(forearmConditions.find(c=>c.id==='carpal_tunnel')!.illustration!,/roof.*median nerve is absent/i);
+ for(const [id,nerve] of Object.entries({carpal_tunnel:'median_nerve',pronator_syndrome:'median_nerve',cubital_tunnel:'ulnar_nerve',radial_tunnel:'deep_radial_nerve'})){
+  const card=forearmConditions.find(c=>c.id===id)!;
+  assert.equal(card.markers[0].partId,nerve);
+  assert.equal(registration.regions[id as keyof typeof registration.regions][0].tissue,'nerve');
+ }
  assert.equal(forearmConditions.find(c=>c.id==='de_quervain')!.markers.length,2);
+});
+
+test('forearm repairs have surface evidence and the expanded anatomy retains its verified sources',()=>{
+ const ids=new Map(forearmCatalogue.map(p=>[p.id,p]));
+ for(const key of ['hand_lumbricals','hand_dorsal_interossei','hand_palmar_interossei','biceps_brachii','triceps_brachii',
+  'antebrachial_fascia','palmar_aponeurosis','elbow_capsule','elbow_ulnar_collateral','distal_radioulnar_disc',
+  'radial_artery','ulnar_artery','basilic_vein','cephalic_vein','median_nerve','ulnar_nerve','radial_nerve',
+  'apl_epb_sheath','radial_extensor_sheath','epl_sheath','ed_ei_sheath','edm_sheath','ecu_sheath','common_flexor_sheath'])
+  assert.ok(ids.has(key),key);
+ const fitted=new Set([...Object.keys(repairs.contacts),'flexor_retinaculum','extensor_retinaculum']);
+ assert.deepEqual(new Set(forearmCatalogue.filter(p=>p.provenance?.kind==='authored_reconstruction').map(p=>p.id)),fitted);
+ assert.deepEqual(new Set(audit.decodedGLB.checkedAgainstBones),fitted);
+ assert.equal(audit.decodedGLB.selections,ids.size);
+ assert.equal(audit.decodedGLB.boneIntersections,0);
+ assert.equal(audit.decodedGLB.markers,forearmConditions.flatMap(c=>c.markers).length);
+ assert.ok(audit.decodedGLB.maxMarkerErrorMM<.025);
+ for(const [key,change] of Object.entries(repairs.contacts)){
+  assert.ok(change.movedVertices>0 && change.maxShiftMM>0,key);
+  assert.ok(Object.values(change.boneTrianglePairsBefore).some(n=>n>0),key);
+  assert.equal(change.boneTrianglePairsAfter,0,key);
+  assert.ok(!audit.deepestSamples.some(row=>row[1]===key),key);
+ }
+ assert.equal(repairs.duplicateUlnarDigitalFacesRemoved,audit.repeatedSourceFaces.ulnar_palmar_digital_nerves);
+ assert.ok(!('extensor_carpi_radialis_longus' in audit.openEdgeVerticesMM));
+ for(const band of [audit.targets.flexor_retinaculum, audit.targets.extensor_retinaculum]){
+  for(const [key,[distance,pairs]] of Object.entries(band)){
+   if(key!=='extensor_retinaculum')assert.ok(distance<.15,key);
+   assert.equal(pairs,0,key);
+  }
+ }
+ for(const [distance,pairs] of [audit.targets.extensor_indicis.finger_2_distal,
+  audit.targets.extensor_digitorum.finger_3_distal,audit.targets.extensor_digitorum.finger_4_distal,
+  audit.targets.extensor_digitorum.finger_5_distal]){
+  assert.ok(distance<.6);
+  assert.equal(pairs,0);
+ }
+ assert.ok(audit.targets.extensor_digiti_minimi.extensor_digitorum[1]>0);
 });
 
 test('forearm clinical markers match reviewed source faces and the audited GLB',()=>{

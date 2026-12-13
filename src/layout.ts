@@ -2,7 +2,7 @@ import { Vector3 } from 'three';
 import type { Compartment, PartType } from './catalogue';
 export type ExplodeMode='compartment'|'hierarchical'|'inventory';
 export interface LayoutItem {id:string;center:Vector3;size:Vector3;type:PartType;compartment:Compartment;}
-const normals:Partial<Record<Compartment,[number,number,number]>>={anterior:[0,0,1],lateral:[-1,0,0],superficial_posterior:[0,0,-1],deep_posterior:[.8,0,-.6],ankle:[1,0,0],neurovascular:[-1,0,0],posterior:[0,0,-1],elbow:[-1,0,0],wrist:[1,0,0]};
+const normals:Partial<Record<Compartment,[number,number,number]>>={anterior:[0,0,1],lateral:[-1,0,0],superficial_posterior:[0,0,-1],deep_posterior:[.8,0,-.6],ankle:[1,0,0],neurovascular:[-1,0,0],posterior:[0,0,-1],elbow:[-1,0,0],wrist:[1,0,0],hand:[.8,0,.6]};
 export function explodeOffsets(items:LayoutItem[],mode:ExplodeMode):Map<string,Vector3>{
  const offsets=new Map<string,Vector3>();
  if(mode==='inventory'){

@@ -1,5 +1,11 @@
 # Right forearm accuracy and coverage
 
+**Baseline at `52445af`.** The measurements below describe the original
+54 selections. See the [correction plan and final checks](../FOREARM-REPAIR-PLAN.md)
+for the expanded 148-selection model. The linked JSON reports and collection
+are regenerated on export. Use the baseline revision to reproduce the original
+numbers and original marker positions.
+
 **13 December 2026 · Technical review.** The 54 selections cover the principal
 forearm bones and muscles and the hand skeleton in a consistent right-sided
 pose. They support teaching gross location and course. **Fine attachment

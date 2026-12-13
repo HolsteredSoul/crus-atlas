@@ -1,5 +1,5 @@
 {
-  "glbSha256": "e9f89a6bf8d4c985350d7c5dc3d329ad6d31c9458dda617a3bb0cc7de970c8ac",
+  "glbSha256": "e51fb4be8c216919769e4a94793e002e88713557557fef3ec7d22157bb11b34d",
   "coordinates": "+X medial, +Y proximal, +Z anterior, mm",
   "regions": {
     "tennis_elbow": [
@@ -13,11 +13,11 @@
         ],
         "sourceFace": 2861,
         "position": [
-          4.664,
-          410.099,
-          -51.072
+          4.577,
+          410.012,
+          -51.304
         ],
-        "targetDistanceMm": 1.7158
+        "targetDistanceMm": 1.9302
       }
     ],
     "golfers_elbow": [
@@ -40,20 +40,20 @@
     ],
     "cubital_tunnel": [
       {
-        "partId": "humerus_distal",
-        "tissue": "bone",
+        "partId": "ulnar_nerve",
+        "tissue": "nerve",
         "target": [
           66,
           405,
           -43
         ],
-        "sourceFace": 1503,
+        "sourceFace": 243,
         "position": [
-          65.172,
-          405.625,
-          -40.909
+          66.644,
+          404.936,
+          -43.362
         ],
-        "targetDistanceMm": 2.334
+        "targetDistanceMm": 0.7414
       }
     ],
     "radial_head_fracture": [
@@ -94,20 +94,20 @@
     ],
     "radial_tunnel": [
       {
-        "partId": "supinator",
-        "tissue": "muscle",
+        "partId": "deep_radial_nerve",
+        "tissue": "nerve",
         "target": [
           2,
           372,
           -24
         ],
-        "sourceFace": 578,
+        "sourceFace": 181,
         "position": [
-          -0.054,
-          372.642,
-          -22.851
+          3.013,
+          372.359,
+          -24.454
         ],
-        "targetDistanceMm": 2.4396
+        "targetDistanceMm": 1.1665
       }
     ],
     "intersection_syndrome": [
@@ -119,13 +119,13 @@
           196,
           0
         ],
-        "sourceFace": 407,
+        "sourceFace": 440,
         "position": [
-          -26.002,
-          196.017,
-          0.124
+          -26.186,
+          196.064,
+          0.153
         ],
-        "targetDistanceMm": 0.1254
+        "targetDistanceMm": 0.2495
       }
     ],
     "ulnar_stress": [
@@ -166,20 +166,20 @@
     ],
     "pronator_syndrome": [
       {
-        "partId": "pronator_teres",
-        "tissue": "muscle",
+        "partId": "median_nerve",
+        "tissue": "nerve",
         "target": [
           30,
           378,
           -12
         ],
-        "sourceFace": 1933,
+        "sourceFace": 780,
         "position": [
-          30.383,
-          376.856,
-          -14.553
+          29.994,
+          378.002,
+          -12.014
         ],
-        "targetDistanceMm": 2.8233
+        "targetDistanceMm": 0.0148
       }
     ],
     "de_quervain": [
@@ -193,11 +193,11 @@
         ],
         "sourceFace": 255,
         "position": [
-          -37.488,
-          162.999,
-          12.45
+          -37.569,
+          162.991,
+          12.383
         ],
-        "targetDistanceMm": 0.7352
+        "targetDistanceMm": 0.8392
       },
       {
         "partId": "extensor_pollicis_brevis",
@@ -218,20 +218,20 @@
     ],
     "carpal_tunnel": [
       {
-        "partId": "flexor_retinaculum",
-        "tissue": "retinaculum",
+        "partId": "median_nerve",
+        "tissue": "nerve",
         "target": [
           -9,
-          156,
-          40
+          150,
+          34
         ],
-        "sourceFace": 59,
+        "sourceFace": 1932,
         "position": [
-          -8.996,
-          155.97,
-          39.905
+          -8.989,
+          149.727,
+          32.565
         ],
-        "targetDistanceMm": 0.0994
+        "targetDistanceMm": 1.4608
       }
     ],
     "distal_radius_fracture": [
