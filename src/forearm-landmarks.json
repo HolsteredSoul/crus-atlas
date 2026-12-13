@@ -99,9 +99,9 @@
     {
       "partId": "extensor_carpi_radialis_longus",
       "position": [
-        -26.186,
-        196.064,
-        0.153
+        -26.182,
+        196.063,
+        0.15
       ],
       "scale": [
         6,
@@ -131,9 +131,9 @@
     {
       "partId": "forearm_interosseous_membrane",
       "position": [
-        4.978,
+        4.984,
         262.12,
-        -8.384
+        -8.382
       ],
       "scale": [
         6,
@@ -163,9 +163,9 @@
     {
       "partId": "abductor_pollicis_longus",
       "position": [
-        -37.569,
-        162.991,
-        12.383
+        -36.729,
+        162.976,
+        13.032
       ],
       "scale": [
         4,
@@ -177,9 +177,9 @@
     {
       "partId": "extensor_pollicis_brevis",
       "position": [
-        -34.986,
-        163.109,
-        9.147
+        -34.993,
+        163.036,
+        9.048
       ],
       "scale": [
         4,
@@ -225,9 +225,9 @@
     {
       "partId": "scaphoid",
       "position": [
-        -17.243,
-        153.405,
-        13.092
+        -17.331,
+        153.582,
+        13.049
       ],
       "scale": [
         4,
@@ -241,9 +241,9 @@
     {
       "partId": "metacarpal_1",
       "position": [
-        -37.908,
-        149.145,
-        29.014
+        -38.181,
+        148.726,
+        29.003
       ],
       "scale": [
         6,
@@ -257,9 +257,9 @@
     {
       "partId": "extensor_pollicis_longus",
       "position": [
-        -17.894,
-        167.678,
-        -0.81
+        -18.27,
+        168.393,
+        0.751
       ],
       "scale": [
         5,
@@ -273,9 +273,9 @@
     {
       "partId": "flexor_carpi_radialis",
       "position": [
-        -20.532,
+        -20.528,
         151.16,
-        34.461
+        34.466
       ],
       "scale": [
         4,
@@ -289,9 +289,9 @@
     {
       "partId": "finger_4_distal",
       "position": [
-        -5.017,
-        21.084,
-        85.068
+        -5.018,
+        21.087,
+        85.071
       ],
       "scale": [
         3,
@@ -321,9 +321,9 @@
     {
       "partId": "metacarpal_3",
       "position": [
-        -21.985,
-        76.917,
-        42.618
+        -21.983,
+        76.91,
+        42.557
       ],
       "scale": [
         5,

@@ -50,13 +50,17 @@ for toe, ordinal in enumerate(['first','second','third','fourth','fifth'],1):
   if toe==1 and segment=='middle':continue
   bindings[f'toe_{toe}_{segment}']=[(f'{segment.title()} phalanx of {ordinal} finger of foot.r','all')]
 
+donors={}
 if forearm:
+ hand=json.loads((ROOT/'assets/authored/forearm-palmar-interossei.json').read_text())
+ assert hand['source']['id']=='FJ1511' and [p['digit'] for p in hand['parts']]==[2,4]
+ donors['BodyParts3D 4.3/FJ1511']=hand['parts']
  registry=[row for file in ('forearm','forearm-soft','forearm-neurovascular')
            for row in json.loads((ROOT/f'assets/{file}.json').read_text())]
  bindings={p['id']:[(name,'all') for name in p['sources']] for p in registry}
  if len(bindings)!=len(registry) or set(bindings)!=set(metadata):raise RuntimeError('Invalid forearm membership')
  names=[name for row in bindings.values() for name,_ in row]
- if len(set(names))!=len(names) or not all(name.endswith('.r') for name in names):raise RuntimeError('Invalid forearm sources')
+ if len(set(names))!=len(names) or not all(name.endswith('.r') or name in donors for name in names):raise RuntimeError('Invalid forearm sources')
 supplements=[] if forearm else json.loads((ROOT/'assets/supplements.json').read_text())
 for entry in supplements:
  bindings[entry['id']]=entry['sources']
@@ -67,7 +71,7 @@ face_uses={}
 work=bpy.data.scenes.get(prefix+'_Workshop') or bpy.data.scenes.new(prefix+'_Workshop')
 bpy.context.window.scene=work
 with bpy.data.libraries.load(str(SOURCE),link=False) as (src,dst):
- needed={name for sources in bindings.values() for name,_ in sources}
+ needed={name for sources in bindings.values() for name,_ in sources if name not in donors}
  missing=needed-set(src.objects)
  if missing:raise RuntimeError('Missing source anatomy: '+str(sorted(missing)))
  ordered=sorted(needed)
@@ -132,6 +136,15 @@ def finish(part_id,mesh,source_names):
 for part_id,sources in bindings.items():
  vertices=[];faces=[];colors=[];part=metadata[part_id]
  for name,region in sources:
+  if name in donors:
+   assert part_id=='hand_palmar_interossei'
+   for course in donors[name]:
+    offset=len(vertices)
+    vertices.extend(Vector((x,-z,y)) for x,y,z in course['vertices'])
+    for tri in course['faces']:
+     faces.append([offset+i for i in tri])
+     colors.append(rgba(part['type']))
+   continue
   original=source_objects[name];evaluated=original.evaluated_get(depsgraph)
   mesh=bpy.data.meshes.new_from_object(evaluated,depsgraph=depsgraph)
   offset=len(vertices);world=[original.matrix_world@v.co for v in mesh.vertices];vertices.extend([transform(v) for v in world])
@@ -178,7 +191,7 @@ if forearm:
  sys.path.insert(0,str(ROOT/'scripts'))
  from forearm_repairs import repair
  meshes={obj['id']:obj.data for obj in out.objects}
- evidence=repair(meshes,rgba)
+ evidence=repair(meshes,rgba,metadata)
  for key,mesh in meshes.items():
   xyz=[(v.co.x,v.co.z,-v.co.y) for v in mesh.vertices]
   manifest[key].update(vertices=len(xyz),polygons=len(mesh.polygons),
@@ -217,5 +230,5 @@ bpy.context.view_layer.objects.active=next(iter(out.objects))
 target=ROOT/'public/models'/('right-forearm.glb' if forearm else 'right-lower-leg.glb');target.parent.mkdir(parents=True,exist_ok=True)
 bpy.ops.export_scene.gltf(filepath=str(target),export_format='GLB',use_selection=True,use_active_scene=True,export_extras=True,export_yup=True,export_apply=True,export_draco_mesh_compression_enable=True,export_draco_mesh_compression_level=6,export_draco_position_quantization=16,export_draco_normal_quantization=10,export_draco_color_quantization=10,export_materials='EXPORT',export_animations=False,export_cameras=False,export_lights=False)
 manifest_path=target.with_name('forearm-manifest.json' if forearm else 'manifest.json')
-manifest_path.write_text(json.dumps({'source':'Z-Anatomy','sourcePin':source_info,'license':'CC BY-SA 4.0','coordinates':'+X medial, +Y proximal, +Z anterior; millimetres','parts':manifest},indent=2))
+manifest_path.write_text(json.dumps({'source':'Z-Anatomy','sourcePin':source_info,**({'additionalSource': hand['source']} if forearm else {}),'license':'CC BY-SA 4.0','coordinates':'+X medial, +Y proximal, +Z anterior; millimetres','parts':manifest},indent=2))
 print(json.dumps({'exported':str(target),'bytes':target.stat().st_size,'parts':len(manifest),'polygons':sum(p['polygons'] for p in manifest.values())}))

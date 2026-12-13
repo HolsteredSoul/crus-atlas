@@ -11,7 +11,7 @@
   {"id":"opponens_digiti_minimi","sources":["Opponens digiti minimi muscle of hand.r"]},
   {"id":"hand_lumbricals","sources":["Lumbrical muscles of hand.r"]},
   {"id":"hand_dorsal_interossei","sources":["Dorsal interossei muscles of hand.r"]},
-  {"id":"hand_palmar_interossei","sources":["Palmar interossei muscles.r"]},
+  {"id":"hand_palmar_interossei","sources":["Palmar interossei muscles.r","BodyParts3D 4.3/FJ1511"]},
   {"id":"antebrachial_fascia","sources":["Antebrachial fascia.r"]},
   {"id":"palmar_aponeurosis","sources":["Palmar aponeurosis.r"]},
   {"id":"dorsal_hand_fascia","sources":["Dorsal fascia of hand.r"]},

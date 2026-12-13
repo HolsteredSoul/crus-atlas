@@ -5,12 +5,15 @@ from itertools import combinations
 import json
 from pathlib import Path
 import struct
+import sys
 
 import bpy
 from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / 'scripts'))
+from forearm_surfaces import _NEIGHBOURS
 SOURCE = ROOT / 'output/review/source/Z-Anatomy.blend'
 pin = json.loads((ROOT / 'assets/source.json').read_text())
 assert sha256(SOURCE.read_bytes()).hexdigest() == pin['sha256']
@@ -19,11 +22,17 @@ core_ids = {row['id'] for row in registry}
 for file in ['forearm-soft', 'forearm-neurovascular']:
     registry.extend(json.loads((ROOT/f'assets/{file}.json').read_text()))
 repairs = json.loads((ROOT/'assets/review/forearm-repairs.json').read_text())
-edited = set(repairs['contacts']) | {'flexor_retinaculum', 'extensor_retinaculum',
-                                    'extensor_digitorum', 'adductor_pollicis'}
+edited = (set(repairs['contacts']) | set(repairs['bones']) | set(repairs['supports']) |
+          set(repairs['neighbours']) | set(repairs['ulnarBranches']) | set(repairs['exportMargins']) |
+          set(repairs['interfaces']['changes']) | {'flexor_retinaculum', 'extensor_retinaculum'})
+hand_file = ROOT/'assets/authored/forearm-palmar-interossei.json'
+hand = json.loads(hand_file.read_text())
+donor = 'BodyParts3D 4.3/FJ1511'
 bindings = {p['id']: p['sources'] for p in registry}
 names = [name for group in bindings.values() for name in group]
 assert len(bindings) == len(registry) and len(set(names)) == len(names)
+assert bindings['hand_palmar_interossei'] == ['Palmar interossei muscles.r', donor]
+names.remove(donor)
 assert all(name.endswith('.r') for name in names)
 with bpy.data.libraries.load(str(ROOT / 'assets/generated/right-forearm.blend')) as (src, dst):
     dst.collections = ['Right forearm']
@@ -40,6 +49,7 @@ export = {n['extras']['id']: n for n in nodes}
 assert len(nodes) == len(parts) and export.keys() == parts.keys()
 assert glb[end+4:end+8] == b'BIN\0'
 report = {'sourceSHA256': pin['sha256'], 'glbBinSHA256': sha256(glb[end+8:]).hexdigest(),
+          'handSHA256': sha256(hand_file.read_text().encode()).hexdigest(),
           'selectionCounts': dict(Counter(parts[key]['type'] for key in bindings))}
 
 # Keep the original sample set. Resolve new selections and record remaining omissions.
@@ -95,6 +105,39 @@ def tree(mesh, vertices):
     return BVHTree.FromPolygons(vertices, [tuple(t.vertices) for t in mesh.loop_triangles],
                                 all_triangles=True)
 
+
+def palm_courses(mesh, vertices, surfaces):
+    # Test each course independently. A minimum over the whole grouped
+    # selection can hide a duplicated slip or a missing finger.
+    neighbours = {v.index: set() for v in mesh.vertices}
+    for edge in mesh.edges:
+        i, j = edge.vertices
+        neighbours[i].add(j)
+        neighbours[j].add(i)
+    groups = []
+    while neighbours:
+        stack = [next(iter(neighbours))]
+        group = []
+        while stack:
+            i = stack.pop()
+            if i in neighbours:
+                stack.extend(neighbours.pop(i))
+                group.append(vertices[i])
+        groups.append(group)
+    assert len(groups) == 3, [len(g) for g in groups]
+    result = {}
+    for digit, group in zip([2, 4, 5], sorted(groups, key=lambda g: min(p.x for p in g))):
+        mc, ph = surfaces[f'metacarpal_{digit}'], surfaces[f'finger_{digit}_proximal']
+        mc_dist = min(mc.find_nearest(p)[3] for p in group)
+        near = [ph.find_nearest(p) for p in group]
+        ph_dist = min(hit[3] for hit in near)
+        assert max(mc_dist, ph_dist) < .6, (digit, mc_dist, ph_dist)
+        # Index lies on the medial side, ring and little on the lateral side.
+        assert all((n.x > 0) == (digit == 2) for _, n, _, d in near if d < 1), digit
+        result[str(digit)] = {'vertices': len(group), 'metacarpalMM': round(mc_dist,3),
+                              'proximalPhalanxMM': round(ph_dist,3)}
+    return result
+
 points, trees, open_edges, materials, duplicates = {}, {}, {}, {}, {}
 matched = 0
 signature = sha256()
@@ -119,6 +162,11 @@ for key, group in bindings.items():
     signature.update(json.dumps(saved, separators=(',', ':')).encode())
     expected = []
     for name in group:
+        if name == donor:
+            for course in hand['parts']:
+                vertices = [Vector(p) for p in course['vertices']]
+                expected.extend(tuple(sorted(tuple(vertices[i]) for i in f)) for f in course['faces'])
+            continue
         raw, vertices = upstream(name)
         expected.extend(faces(raw, vertices))
         if key in ('extensor_carpi_ulnaris', 'flexor_carpi_ulnaris', 'extensor_digiti_minimi',
@@ -140,6 +188,8 @@ for key, group in bindings.items():
     expected = Counter(expected.keys())
     assert len(saved) == len(actual), key
     if key in edited:
+        if key not in report['cropped'] and key not in ('extensor_digitorum','flexor_retinaculum','extensor_retinaculum'):
+            assert len(actual) + int(key in repairs['removedIsolatedTriangleMM2']) == len(expected), key
         report['editedFaces'][key] = {'removedOrMoved': sum((expected-actual).values()),
                                       'addedOrMoved': sum((actual-expected).values())}
     else:
@@ -148,6 +198,8 @@ for key, group in bindings.items():
 report.update(geometrySHA256=signature.hexdigest(), matchedSourceFaces=matched,
               repeatedSourceFaces=duplicates, openEdgeVerticesMM=open_edges,
               sourceFaceMaterials=materials)
+palm = 'hand_palmar_interossei'
+report['palmarInterossei'] = palm_courses(parts[palm].data, points[palm], trees)
 
 # Whole-target screens, not footprint annotations. ED, EDM and EI use phalanges
 # as regional references because the extensor expansions are not separate objects.
@@ -177,7 +229,7 @@ for key in targets:
 targets.update({
     'hand_lumbricals': ['flexor_digitorum_profundus','extensor_digitorum'],
     'hand_dorsal_interossei': [f'metacarpal_{i}' for i in range(1,6)],
-    'hand_palmar_interossei': ['metacarpal_5','finger_5_proximal'],
+    'hand_palmar_interossei': [target for d in (2,4,5) for target in (f'metacarpal_{d}', f'finger_{d}_proximal')],
     'extensor_indicis': [u, m, middle[0], distal[0], 'extensor_digitorum'],
     'median_nerve': ['flexor_retinaculum','pronator_teres'],
     'ulnar_nerve': [h, u, 'flexor_carpi_ulnaris'],
@@ -211,7 +263,7 @@ for a, group in targets.items():
         values[b] = [round(distance, 3), crossings.get((a,b), 0)]
 report['distalExtremaMM'] = {key: rounded(min(points[key], key=lambda p:p.y)) for key in targets}
 
-# Screen for enclosed muscle vertices in closed bone meshes. Require odd
+# Screen all other selections for enclosed vertices in each bone. Require odd
 # intersection parity along three oblique rays to reduce grazing-hit artefacts.
 directions = [Vector(d).normalized() for d in [(1,.31,.13), (.17,1,-.27), (-.32,.15,1)]]
 def odd_hits(bvh, point, direction):
@@ -230,7 +282,7 @@ for bone, obj in parts.items():
     assert bone not in open_edges
     low, high = [[fn(row) for row in zip(*points[bone])] for fn in (min, max)]
     for muscle in parts:
-        if parts[muscle]['type'] not in ('muscle', 'nerve', 'vessel', 'retinaculum'):
+        if bone == muscle:
             continue
         samples_inside = []
         for p in points[muscle]:
@@ -242,11 +294,10 @@ for bone, obj in parts.items():
         if samples_inside:
             depth, where = max(samples_inside)
             inside.append([round(depth,3), muscle, bone, where, len(samples_inside)])
-report['insideColumns'] = ['maximum sampled depth (mm)', 'muscle', 'bone', 'point (mm)', 'vertices >0.01 mm inside']
+report['insideColumns'] = ['maximum sampled depth (mm)', 'selection', 'bone', 'point (mm)', 'vertices >0.01 mm inside']
 report['deepestSamples'] = sorted(inside, reverse=True)
-assert not any(row[1] in repairs['contacts'] for row in inside)
-for key in repairs['contacts']:
-    assert all((key,b) not in crossings for b, obj in parts.items() if obj['type']=='bone'), key
+assert not inside, inside[:8]
+assert not [k for k in counts if 'bone' in k], counts
 for band in ['extensor_retinaculum', 'flexor_retinaculum']:
     assert all(distance < .15 and not count for distance, count in list(report['targets'][band].values())[:4])
 assert ('extensor_retinaculum', 'flexor_retinaculum') not in crossings
@@ -290,17 +341,41 @@ bpy.ops.import_scene.gltf(filepath=str(ROOT / 'public/models/right-forearm.glb')
 decoded = {obj['id']: obj for obj in bpy.data.objects if obj not in prior and obj.type == 'MESH'}
 assert decoded.keys() == parts.keys()
 assert all(obj.matrix_world.is_identity for obj in decoded.values())
-surfaces = {key: tree(obj.data, [Vector((v.co.x, v.co.z, -v.co.y)) for v in obj.data.vertices])
-            for key, obj in decoded.items()}
-checked = set(repairs['contacts']) | {'flexor_retinaculum','extensor_retinaculum'}
-for key in checked:
-    for bone in [b for b, obj in parts.items() if obj['type']=='bone']:
-        assert not surfaces[key].overlap(surfaces[bone]), (key, bone, 'Draco contact')
+decoded_points = {key: [Vector((v.co.x, v.co.z, -v.co.y)) for v in obj.data.vertices]
+                  for key, obj in decoded.items()}
+surfaces = {key: tree(obj.data, decoded_points[key]) for key, obj in decoded.items()}
+report['palmarInterosseiGLB'] = palm_courses(decoded[palm].data, decoded_points[palm], surfaces)
+checked = [(a,b) for a,b in combinations(bindings,2) if 'bone' in (parts[a]['type'],parts[b]['type'])]
+collisions = [(a,b,len(hits)) for a,b in checked if (hits := surfaces[a].overlap(surfaces[b]))]
+assert not collisions, ('Draco contacts', collisions)
+neighbours = [(k, b) for k, targets in _NEIGHBOURS.items() for b in targets]
+neighbours.extend([('superficial_ulnar_nerve','radiocarpal_capsule'),
+                   ('superficial_ulnar_nerve','flexor_retinaculum'),
+                   ('deep_ulnar_nerve','flexor_retinaculum'),
+                   ('deep_ulnar_nerve','flexor_digitorum_superficialis')])
+report['wristBranchGapsMM'] = {}
+for label, geometry, positions in [('editable', trees, points), ('decoded', surfaces, decoded_points)]:
+    hits = [(a,b) for a,b in neighbours if geometry[a].overlap(geometry[b])]
+    assert not hits, (label, hits)
+    branch = 'superficial_ulnar_nerve'
+    gaps = {k: round(min(geometry[a].find_nearest(p)[3]
+                         for a,b in [(branch,k), (k,branch)] for p in positions[b]), 4)
+            for k in ('ulnar_nerve', 'deep_ulnar_nerve', 'ulnar_palmar_digital_nerves')}
+    assert max(gaps.values()) < .05, (label, gaps)
+    report['wristBranchGapsMM'][label] = gaps
+report['clearedNeighbours'] = [a+'/'+b for a,b in neighbours]
+report['muscleInterfacesGLB'] = {}
+for pair, stats in repairs['interfaces']['pairs'].items():
+    a, b = pair.split('/')
+    n = len(surfaces[a].overlap(surfaces[b]))
+    report['muscleInterfacesGLB'][pair] = n
+    if stats['after']['trianglePairs'] == 0:
+        assert not n, (pair, n)
 assert not surfaces['flexor_retinaculum'].overlap(surfaces['extensor_retinaculum'])
 errors = [surfaces[m['partId']].find_nearest(Vector(m['position']))[3]
           for group in landmarks.values() for m in group]
 assert max(errors) < .025
-report['decodedGLB'] = {'selections':len(decoded),'checkedAgainstBones':sorted(checked),
+report['decodedGLB'] = {'selections':len(decoded),'pairsCheckedAgainstBones':len(checked),
                         'boneIntersections':0,'markers':len(errors),'maxMarkerErrorMM':round(max(errors),5)}
 
 out = ROOT / 'assets/review/forearm-accuracy.json'

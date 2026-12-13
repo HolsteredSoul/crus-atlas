@@ -6,6 +6,7 @@ import { Box3, Group, Mesh, Vector3 } from 'three';
 import core from '../assets/forearm.json';
 import soft from '../assets/forearm-soft.json';
 import neurovascular from '../assets/forearm-neurovascular.json';
+import palm from '../assets/authored/forearm-palmar-interossei.json';
 import repairs from '../assets/review/forearm-repairs.json';
 import source from '../assets/source.json';
 import { byId as legById, type Part } from '../src/catalogue.ts';
@@ -57,6 +58,7 @@ test('forearm Draco meshes, teaching metadata and provenance match the right-sid
  assert.deepEqual(new Set(Object.keys(manifest.parts)),ids);
  assert.deepEqual(new Set(forearmCatalogue.map(p=>p.id)),ids);
  assert.deepEqual(manifest.sourcePin,source);
+ assert.deepEqual(manifest.additionalSource,palm.source);
  assert.equal(manifest.license,source.license);
  assert.ok(gltf.extensionsRequired.includes('KHR_draco_mesh_compression'));
  for(const {id,sources} of registry){
@@ -65,7 +67,8 @@ test('forearm Draco meshes, teaching metadata and provenance match the right-sid
   const node=nodes.find(n=>n.extras.id===id)!;
   assert.ok(!legById.has(id),id);
   assert.equal(part.laterality,'right',id);
-  assert.ok(sources.length&&sources.every(name=>name.endsWith('.r')),id);
+  if(id==='hand_palmar_interossei')assert.deepEqual(sources,['Palmar interossei muscles.r','BodyParts3D 4.3/FJ1511']);
+  else assert.ok(sources.length&&sources.every(name=>name.endsWith('.r')),id);
   assert.deepEqual(record.sources,sources,id);
   assert.ok(part.provenance&&record.polygons>0&&record.vertices>0,id);
   assert.equal(part.provenance.source,sources.join(' + '),id);
@@ -137,9 +140,15 @@ test('forearm repairs have surface evidence and the expanded anatomy retains its
   'radial_artery','ulnar_artery','basilic_vein','cephalic_vein','median_nerve','ulnar_nerve','radial_nerve',
   'apl_epb_sheath','radial_extensor_sheath','epl_sheath','ed_ei_sheath','edm_sheath','ecu_sheath','common_flexor_sheath'])
   assert.ok(ids.has(key),key);
- const fitted=new Set([...Object.keys(repairs.contacts),'flexor_retinaculum','extensor_retinaculum']);
+ const fitted=new Set([...Object.keys(repairs.contacts),...Object.keys(repairs.bones),...Object.keys(repairs.supports),
+  ...Object.keys(repairs.interfaces.changes),...Object.keys(repairs.exportMargins),...Object.keys(repairs.neighbours),
+  ...Object.keys(repairs.ulnarBranches),'flexor_retinaculum','extensor_retinaculum']);
  assert.deepEqual(new Set(forearmCatalogue.filter(p=>p.provenance?.kind==='authored_reconstruction').map(p=>p.id)),fitted);
- assert.deepEqual(new Set(audit.decodedGLB.checkedAgainstBones),fitted);
+ assert.deepEqual(new Set(Object.keys(audit.editedFaces)),fitted);
+ const bones=forearmCatalogue.filter(p=>p.type==='bone').length;
+ assert.equal(audit.decodedGLB.pairsCheckedAgainstBones,bones*(ids.size-bones)+bones*(bones-1)/2);
+ assert.deepEqual(audit.deepestSamples,[]);
+ assert.ok(Object.keys(audit.intersectingPartPairs).every(k=>!k.split('/').includes('bone')));
  assert.equal(audit.decodedGLB.selections,ids.size);
  assert.equal(audit.decodedGLB.boneIntersections,0);
  assert.equal(audit.decodedGLB.markers,forearmConditions.flatMap(c=>c.markers).length);
@@ -148,7 +157,6 @@ test('forearm repairs have surface evidence and the expanded anatomy retains its
   assert.ok(change.movedVertices>0 && change.maxShiftMM>0,key);
   assert.ok(Object.values(change.boneTrianglePairsBefore).some(n=>n>0),key);
   assert.equal(change.boneTrianglePairsAfter,0,key);
-  assert.ok(!audit.deepestSamples.some(row=>row[1]===key),key);
  }
  assert.equal(repairs.duplicateUlnarDigitalFacesRemoved,audit.repeatedSourceFaces.ulnar_palmar_digital_nerves);
  assert.ok(!('extensor_carpi_radialis_longus' in audit.openEdgeVerticesMM));
@@ -165,6 +173,40 @@ test('forearm repairs have surface evidence and the expanded anatomy retains its
   assert.equal(pairs,0);
  }
  assert.ok(audit.targets.extensor_digiti_minimi.extensor_digitorum[1]>0);
+});
+
+test('registered palm retains index, ring and little finger courses in the editable and decoded arm',()=>{
+ const file=readFileSync(new URL('../assets/authored/forearm-palmar-interossei.json',import.meta.url),'utf8');
+ assert.equal(createHash('sha256').update(file.replace(/\r\n/g,'\n')).digest('hex'),audit.handSHA256);
+ assert.equal(palm.source.id,'FJ1511');
+ assert.deepEqual(palm.parts.map(p=>p.digit),[2,4]);
+ assert.ok(!('hand_palmar_interossei' in audit.openEdgeVerticesMM));
+ for(const courses of [audit.palmarInterossei,audit.palmarInterosseiGLB]){
+  assert.deepEqual(Object.keys(courses),['2','4','5']);
+  for(const course of Object.values(courses)){
+   assert.ok(course.vertices>0 && course.metacarpalMM<.6 && course.proximalPhalanxMM<.6);
+  }
+ }
+});
+
+test('reviewed muscle contacts improve on export and cleared interfaces stay clear',()=>{
+ assert.deepEqual(Object.keys(audit.muscleInterfacesGLB).sort(),Object.keys(repairs.interfaces.pairs).sort());
+ for(const [key,{before,after}] of Object.entries(repairs.interfaces.pairs)){
+  const n=audit.muscleInterfacesGLB[key as keyof typeof audit.muscleInterfacesGLB];
+  assert.ok(after.trianglePairs<before.trianglePairs && n<before.trianglePairs,key);
+  if(!after.trianglePairs)assert.equal(n,0,key);
+ }
+ assert.equal(audit.muscleInterfacesGLB['extensor_carpi_ulnaris/flexor_carpi_ulnaris'],0);
+ assert.equal(audit.muscleInterfacesGLB['extensor_carpi_radialis_longus/extensor_pollicis_brevis'],0);
+ assert.ok(audit.clearedNeighbours.includes('superficial_ulnar_nerve/radiocarpal_capsule'));
+ for(const gaps of [audit.wristBranchGapsMM.editable,audit.wristBranchGapsMM.decoded]){
+  assert.ok(Math.max(gaps.ulnar_nerve,gaps.deep_ulnar_nerve,gaps.ulnar_palmar_digital_nerves)<.05);
+ }
+ for(const change of [...Object.values(repairs.bones),...Object.values(repairs.supports),
+  ...Object.values(repairs.neighbours),...Object.values(repairs.ulnarBranches),
+  ...Object.values(repairs.interfaces.changes),...Object.values(repairs.exportMargins)]){
+  assert.ok(change.movedVertices>0 && change.minProjectedAreaRatio>.34);
+ }
 });
 
 test('forearm clinical markers match reviewed source faces and the audited GLB',()=>{

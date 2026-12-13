@@ -217,7 +217,10 @@ def remove_speck(mesh):
     return area
 
 
-def repair(meshes, rgba):
+def repair(meshes, rgba, metadata):
+    from forearm_residual import repair_residual_contacts
+    from forearm_interfaces import repair_interfaces
+    from forearm_surfaces import repair_supports
     from forearm_contacts import repair_contacts
     # The fitted offsets use the original index tendon as their reference.
     donor = meshes['extensor_indicis'].copy()
@@ -239,8 +242,11 @@ def repair(meshes, rgba):
     bm.to_mesh(digital)
     bm.free()
     digital.update()
+    contacts.update(repair_residual_contacts(meshes))
     wrist(meshes)
     extensor_graft(meshes, rgba, donor)
     bpy.data.meshes.remove(donor)
-    return {'contacts': contacts, 'removedIsolatedTriangleMM2': specks,
+    interfaces = repair_interfaces(meshes)
+    supports = repair_supports(meshes, metadata)
+    return {'contacts': contacts, 'interfaces': interfaces, **supports, 'removedIsolatedTriangleMM2': specks,
             'duplicateUlnarDigitalFacesRemoved': len(repeated)}

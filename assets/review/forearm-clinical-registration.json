@@ -1,5 +1,5 @@
 {
-  "glbSha256": "e51fb4be8c216919769e4a94793e002e88713557557fef3ec7d22157bb11b34d",
+  "glbSha256": "7695a696a0177ac395ab39147d5d3e69b1c0c4d5573a729b05c6fd37b5dbd795",
   "coordinates": "+X medial, +Y proximal, +Z anterior, mm",
   "regions": {
     "tennis_elbow": [
@@ -121,11 +121,11 @@
         ],
         "sourceFace": 440,
         "position": [
-          -26.186,
-          196.064,
-          0.153
+          -26.182,
+          196.063,
+          0.15
         ],
-        "targetDistanceMm": 0.2495
+        "targetDistanceMm": 0.244
       }
     ],
     "ulnar_stress": [
@@ -157,11 +157,11 @@
         ],
         "sourceFace": 1400,
         "position": [
-          4.978,
+          4.984,
           262.12,
-          -8.384
+          -8.382
         ],
-        "targetDistanceMm": 0.6281
+        "targetDistanceMm": 0.63
       }
     ],
     "pronator_syndrome": [
@@ -191,13 +191,13 @@
           163,
           13
         ],
-        "sourceFace": 255,
+        "sourceFace": 264,
         "position": [
-          -37.569,
-          162.991,
-          12.383
+          -36.729,
+          162.976,
+          13.032
         ],
-        "targetDistanceMm": 0.8392
+        "targetDistanceMm": 0.2735
       },
       {
         "partId": "extensor_pollicis_brevis",
@@ -209,11 +209,11 @@
         ],
         "sourceFace": 309,
         "position": [
-          -34.986,
-          163.109,
-          9.147
+          -34.993,
+          163.036,
+          9.048
         ],
-        "targetDistanceMm": 0.1838
+        "targetDistanceMm": 0.0602
       }
     ],
     "carpal_tunnel": [
@@ -263,11 +263,11 @@
         ],
         "sourceFace": 361,
         "position": [
-          -17.243,
-          153.405,
-          13.092
+          -17.331,
+          153.582,
+          13.049
         ],
-        "targetDistanceMm": 3.8325
+        "targetDistanceMm": 3.6377
       }
     ],
     "thumb_cmc": [
@@ -281,11 +281,11 @@
         ],
         "sourceFace": 435,
         "position": [
-          -37.908,
-          149.145,
-          29.014
+          -38.181,
+          148.726,
+          29.003
         ],
-        "targetDistanceMm": 0.1722
+        "targetDistanceMm": 0.3285
       }
     ],
     "epl_rupture": [
@@ -297,13 +297,13 @@
           168,
           0
         ],
-        "sourceFace": 584,
+        "sourceFace": 582,
         "position": [
-          -17.894,
-          167.678,
-          -0.81
+          -18.27,
+          168.393,
+          0.751
         ],
-        "targetDistanceMm": 0.8777
+        "targetDistanceMm": 0.8893
       }
     ],
     "fcr_tendinopathy": [
@@ -317,11 +317,11 @@
         ],
         "sourceFace": 66,
         "position": [
-          -20.532,
+          -20.528,
           151.16,
-          34.461
+          34.466
         ],
-        "targetDistanceMm": 0.7216
+        "targetDistanceMm": 0.722
       }
     ],
     "jersey_finger": [
@@ -335,11 +335,11 @@
         ],
         "sourceFace": 124,
         "position": [
-          -5.017,
-          21.084,
-          85.068
+          -5.018,
+          21.087,
+          85.071
         ],
-        "targetDistanceMm": 0.1095
+        "targetDistanceMm": 0.1137
       }
     ],
     "hamate_hook": [
@@ -371,11 +371,11 @@
         ],
         "sourceFace": 162,
         "position": [
-          -21.985,
-          76.917,
-          42.618
+          -21.983,
+          76.91,
+          42.557
         ],
-        "targetDistanceMm": 0.3915
+        "targetDistanceMm": 0.4525
       }
     ]
   }

@@ -22,13 +22,21 @@ const handCoverage = 'Compare the hand skeleton with the intrinsic muscles and d
 const muscleCoverage = 'Tendon regions stay with the muscle where present. The attachment notes describe typical anatomy. Exact attachment boundaries remain unverified.';
 const digitalCoverage = 'This muscle and its source tendon regions form one selection. Individual tendon slips and their fine attachments have not been verified.';
 
-const corrected = new Set([
-  'triceps_brachii','anconeus','supinator','extensor_indicis','abductor_pollicis_longus','extensor_pollicis_longus',
-  'flexor_carpi_ulnaris','extensor_carpi_ulnaris','extensor_digiti_minimi','flexor_digitorum_superficialis',
-  'extensor_carpi_radialis_longus','extensor_carpi_radialis_brevis','radial_artery','superficial_radial_nerve',
-  'ulnar_veins','superficial_palmar_arch','common_palmar_digital_arteries','proper_palmar_digital_arteries',
+const fittedBranches = new Set([
+  'median_nerve','deep_ulnar_nerve','dorsal_ulnar_nerve','superficial_ulnar_nerve',
+  'cephalic_vein','dorsal_carpal_arteries','dorsal_hand_veins','median_antebrachial_vein',
+  'median_palmar_digital_nerves','radial_dorsal_digital_nerves','ulnar_palmar_digital_nerves',
+  'superficial_radial_nerve','ulnar_veins','radial_artery','superficial_palmar_arch',
+  'common_palmar_digital_arteries','proper_palmar_digital_arteries','basilic_vein',
+  'dorsal_metacarpal_arteries','radial_veins','recurrent_interosseous_artery',
+]);
+const unchangedSurfaces = new Set([
+  'humerus_distal','radius','ulna','palmaris_longus','fcr_sheath',
+  'deep_transverse_metacarpal_ligament','superficial_transverse_metacarpal_ligament',
 ]);
 const reconstruction:Record<string,string> = {
+  hand_palmar_interossei:'Index and ring courses registered from the BodyParts3D right hand and fitted alongside the original little-finger course.',
+  radiocarpal_capsule:'Approximate sleeve fitted around the wrist bones, including the ulnar styloid and pisotriquetral region.',
   extensor_digitorum:'Reconstructed lateral bands and terminal paths for digits 3–5 use the index extensor as a template.',
   flexor_retinaculum:'Transverse portion fitted to four carpal landmarks on the original wrist.',
   extensor_retinaculum:'Wrist sheet margins fitted to the radius, ulnar styloid, triquetrum and pisiform.',
@@ -41,14 +49,18 @@ function part(id:string, displayName:string, type:Part['type'], compartment:Part
   teachingReferences:NonNullable<Part['teachingReferences']>):Part {
   const binding=bindings.find(entry=>entry.id===id);
   if(!binding) throw new Error(`Missing forearm source for ${id}`);
-  const adaptation = reconstruction[id] ?? (corrected.has(id) ? 'Source surface locally adjusted to clear the neighbouring bones.' : undefined);
+  const fitted = type==='nerve' || type==='vessel' ? fittedBranches.has(id) : !unchangedSurfaces.has(id);
+  const adaptation = reconstruction[id] ?? (fitted ? type==='bone'
+    ? 'Opposing joint surfaces locally adjusted to remove intersections.'
+    : 'Surface locally adjusted for clearance from adjacent structures.' : undefined);
   return {
     id, displayName, type, compartment, laterality:'right',
     group:compartmentNames[compartment], parentGroup:typeNames[type],
     description, attachments:{origin,insertion}, action, coverage, teachingReferences,
     provenance:{
       kind:adaptation?'authored_reconstruction':'source_mesh', source:binding.sources.join(' + '),
-      references:['https://github.com/Z-Anatomy/Models-of-human-anatomy'],
+      references:['https://github.com/Z-Anatomy/Models-of-human-anatomy',
+        ...(id==='hand_palmar_interossei'?['https://doi.org/10.5281/zenodo.22727173']:[])],
       review:[adaptation,'Z-Anatomy / BodyParts3D · Independent anatomical validation pending.'].filter(Boolean).join(' ')
     }
   };
@@ -217,7 +229,7 @@ forearmCatalogue.push(
     'The longer of two radial wrist extensors starts higher on the humerus. Follow its tendon across the back of the wrist toward the index finger.',
     'Lower part of the lateral ridge above the elbow.','Back of the second metacarpal base.',
     'Bends the wrist back and draws the hand toward the thumb.',
-    'The tendon runs past the distal radius in this corrected pose. A small isolated triangle was removed. Adjacent thumb tendons still overlap locally.',[posterior,muscles,wrist]),
+    'The tendon runs past the distal radius in this corrected pose. A small isolated triangle was removed. The precise tendon boundaries near the wrist remain approximate.',[posterior,muscles,wrist]),
   part('extensor_carpi_radialis_brevis','Extensor carpi radialis brevis','muscle','posterior',
     'Compare the two radial wrist extensors. This shorter muscle pulls on the metacarpal in line with the middle finger.',
     commonExtensor,'Back of the third metacarpal base.',

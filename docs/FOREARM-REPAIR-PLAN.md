@@ -1,5 +1,8 @@
 # Right forearm correction and expansion
 
+This records the assembly at `28d7a22`. See the [subsequent contact audit
+and source review](FOREARM-OVERLAP-PLAN.md) for the current measurements.
+
 The [first review](reviews/FOREARM-ACCURACY.md) and commit `52445af` define
 the baseline. Retain the 54 original selections and the independent leg.
 The goal is to correct the documented defects and add the omitted anatomy

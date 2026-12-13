@@ -51,10 +51,12 @@ Use **Solo** for Nerves or Vessels, or under Muscles for **Hand**. Fascia,
 capsules and sheaths start hidden. The disputed interosseous artery course
 also starts hidden. Tendons and most cartilage stay with their parent structures.
 
-The [repair plan and review](docs/FOREARM-REPAIR-PLAN.md) identify the edited
-surfaces, source gaps and residual overlaps. The wrist attachments and
-reconstructed finger extensor paths are approximate. Some intrinsic muscles,
-ligaments, branches and fine insertions remain incomplete.
+Search for **Palmar interossei** to see the index, ring and little-finger
+courses together. The [contact audit and source review](docs/FOREARM-OVERLAP-PLAN.md)
+identify the edited surfaces, source gaps and residual overlaps. All tested
+bone interfaces are clear in the assembled GLB. Soft-tissue crossings remain.
+The wrist attachments, nerve branches and reconstructed finger extensor
+paths are approximate. Some muscles, ligaments and vessels are incomplete.
 
 In **Clinical explorer**, filter by **Elbow** (6 cards), **Forearm** (4) or
 **Wrist & hand** (10). Choose a card to frame its landmark and open the clinical
@@ -174,6 +176,7 @@ Selected references for the leg include the following.
 - `src/catalogue.ts` — leg catalogue, shared types and material colours.
 - `src/forearm.ts`, `src/forearm-soft.ts` and `src/forearm-neurovascular.ts` — teaching catalogue. Matching JSON files in `assets/` bind the right-side sources.
 - `scripts/forearm_contacts.py` and `scripts/forearm_repairs.py` — bone contact adjustments, wrist attachment fits, duplicate removal and finger extensor reconstruction.
+- `scripts/forearm_residual.py`, `scripts/forearm_interfaces.py` and `scripts/forearm_surfaces.py` — further bone and muscle clearance, joint surfaces, support layers and neighbouring tissues.
 - `src/conditions.ts` — leg cards, shared marker loading and overlay colours. The forearm uses `src/forearm-proximal.ts`, `src/forearm-distal.ts` and `src/forearm-landmarks.json`.
 - `src/model.ts` — source materials and validated GLB loading.
 - `src/layout.ts` — pure explode layout and non-overlapping inventory packing.
@@ -220,6 +223,10 @@ Outputs are `public/models/right-forearm.glb`, `public/models/forearm-manifest.j
 and `assets/generated/right-forearm.blend`. Use **File > Append > right-forearm.blend
 > Collection > Right forearm** in Blender and set the scene unit scale to 0.001.
 The active-scene export keeps the existing leg and its marker registration intact.
+The forearm also reads the registered right-hand surfaces from
+`assets/authored/forearm-palmar-interossei.json`. Retain the [source and
+adaptation credits](public/models/ATTRIBUTION.txt) and see the [hand source
+review](docs/reviews/FOREARM-HAND-SOURCES.md) for registration and licensing.
 
 ### Right lower leg
 
