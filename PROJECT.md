@@ -14,9 +14,9 @@ The requested structures are independently selectable under a stable metadata co
 
 ## Status — where we are
 - **Phase:** 2 — Supplemented source atlas delivered; explicit anatomical gaps remain.
-- **Last done:** On 2026-12-13, expanded the separate right forearm from 54 to 148 selections. Corrected 19 muscle and neurovascular surfaces, fitted the two wrist bands, reconstructed three terminal extensor paths and re-registered the clinical overlays. The editable model and decoded GLB passed the targeted bone contact checks. Verified 17 tests, both production builds and desktop/mobile browser flows. See the [session plan, measurements and remaining limits](docs/FOREARM-REPAIR-PLAN.md). Local only. No deployment.
-- **Next action:** Pause for user review of the repaired forearm. Remaining submillimetre bone overlaps, soft-tissue contacts and missing anatomy require further source evidence and independent review. Physical-device testing, accessibility/lifecycle, performance and signed-in private Site review remain open. The leg’s plantar-interossei and FHB exclusions still apply.
-- **Synced to:** 28d7a22 — forearm geometry repairs and expanded anatomy.
+- **Last done:** On 2026-12-13, cleared all 297 intersecting bone-related pairs in the editable forearm and verified zero intersections in all 3,975 bone-related pairs in the decoded GLB. Added index and ring palmar interossei to the existing group. Improved all 24 targeted muscle pairs, clearing 15. Re-registered the 21 markers. All 19 tests, both builds and desktop and mobile browser checks passed. See the [sessions, measurements and alternative sources](docs/FOREARM-OVERLAP-PLAN.md). The user authorized publication to master.
+- **Next action:** Pause for review of the published forearm. Soft-tissue contacts remain, including the wrist capsule and radioscaphocapitate ligament. Review new source candidates for fit and reuse before adapting them. Independent anatomical validation, physical-device checks, performance and signed-in private Site review remain open. The leg’s plantar-interossei and FHB exclusions still apply.
+- **Synced to:** 72a4ba9 — lower-arm contact correction, additional hand muscles and source review.
 
 ## Slips
 - Treated procedural fallback permission as acceptable final anatomical quality; pursued publishing before visually verifying the model. User screenshots exposed the failure.
