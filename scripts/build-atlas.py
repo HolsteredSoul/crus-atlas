@@ -1,5 +1,5 @@
 """Run inside Blender. Import licensed Z-Anatomy, preserve surface regions, export one Draco GLB."""
-import bpy, bmesh, json, math, os, hashlib
+import bpy, bmesh, json, math, os, hashlib, sys
 from pathlib import Path
 from mathutils import Vector
 
@@ -7,7 +7,12 @@ ROOT = Path(os.environ.get('CRUS_ROOT', str(Path(__file__).resolve().parent.pare
 SOURCE = ROOT / 'output/review/source/Z-Anatomy.blend'
 source_info=json.loads((ROOT/'assets/source.json').read_text())
 if hashlib.sha256(SOURCE.read_bytes()).hexdigest()!=source_info['sha256']:raise RuntimeError('Source checksum mismatch: review and pin the intended source before export')
-metadata = {p['id']: p for p in json.loads((ROOT / 'output/review/catalogue.json').read_text(encoding='utf-8-sig'))}
+args=sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else []
+if args not in ([],['forearm']):raise RuntimeError('Expected no model argument (leg) or -- forearm')
+forearm=args==['forearm']
+prefix='Forearm' if forearm else 'CRUS'
+catalogue_file='forearm.json' if forearm else 'catalogue.json'
+metadata = {p['id']: p for p in json.loads((ROOT / 'output/review' / catalogue_file).read_text(encoding='utf-8-sig'))}
 # An optional second tuple entry selects existing source material regions, never guessed anatomy.
 bindings = {
  'tibia':[('Tibia.r','all')], 'fibula':[('Fibula.r','all')], 'femur_distal':[('Femur.r','all')], 'patella':[('Patella.r','all')],
@@ -45,14 +50,20 @@ for toe, ordinal in enumerate(['first','second','third','fourth','fifth'],1):
   if toe==1 and segment=='middle':continue
   bindings[f'toe_{toe}_{segment}']=[(f'{segment.title()} phalanx of {ordinal} finger of foot.r','all')]
 
-supplements=json.loads((ROOT/'assets/supplements.json').read_text())
+if forearm:
+ registry=json.loads((ROOT/'assets/forearm.json').read_text())
+ bindings={p['id']:[(name,'all') for name in p['sources']] for p in registry}
+ if len(bindings)!=len(registry) or set(bindings)!=set(metadata):raise RuntimeError('Invalid forearm membership')
+ names=[name for row in bindings.values() for name,_ in row]
+ if len(set(names))!=len(names) or not all(name.endswith('.r') for name in names):raise RuntimeError('Invalid forearm sources')
+supplements=[] if forearm else json.loads((ROOT/'assets/supplements.json').read_text())
 for entry in supplements:
  bindings[entry['id']]=entry['sources']
  if 'splitFrom' in entry:bindings[entry['splitFrom']]=[(name,'muscle') for name in entry['muscleSources']]
  if 'partitionFrom' in entry:bindings[entry['partitionFrom']]=entry['parentSources']
 face_uses={}
 
-work=bpy.data.scenes.get('CRUS_Workshop') or bpy.data.scenes.new('CRUS_Workshop')
+work=bpy.data.scenes.get(prefix+'_Workshop') or bpy.data.scenes.new(prefix+'_Workshop')
 bpy.context.window.scene=work
 with bpy.data.libraries.load(str(SOURCE),link=False) as (src,dst):
  needed={name for sources in bindings.values() for name,_ in sources}
@@ -69,18 +80,21 @@ for name in needed:
   obj=obj.parent
 bpy.context.view_layer.update()
 depsgraph=bpy.context.evaluated_depsgraph_get()
-out=bpy.data.collections.get('CRUS_Export')
+out=bpy.data.collections.get(prefix+'_Export')
 if out:
  for obj in list(out.objects):bpy.data.objects.remove(obj,do_unlink=True)
 else:
- out=bpy.data.collections.new('CRUS_Export');work.collection.children.link(out)
+ out=bpy.data.collections.new(prefix+'_Export');work.collection.children.link(out)
 
 palette={k:v.lstrip('#') for k,v in json.loads((ROOT/'src/tissue-palette.json').read_text()).items()}
 
 def rgba(key):
  h=palette.get(key,'a54e40');v=[int(h[i:i+2],16)/255 for i in (0,2,4)]
  return tuple(c/12.92 if c<=.04045 else ((c+.055)/1.055)**2.4 for c in v)+(1,)
-def transform(v):return Vector(((v.x+.075112879)*1000,(v.y-.035191711)*1000,v.z*1000))
+def transform(v):
+ # One translation for the whole forearm keeps the original resting pose and tissue registration.
+ if forearm:return Vector((v.x*1000+252,v.y*1000,v.z*1000-698))
+ return Vector(((v.x+.075112879)*1000,(v.y-.035191711)*1000,v.z*1000))
 white=bpy.data.materials.get('CRUS_Vertex_Surface') or bpy.data.materials.new('CRUS_Vertex_Surface')
 white.use_nodes=True
 nodes=white.node_tree.nodes;bsdf=nodes.get('Principled BSDF');bsdf.inputs['Base Color'].default_value=(1,1,1,1);bsdf.inputs['Roughness'].default_value=.65
@@ -92,9 +106,11 @@ def finish(part_id,mesh,source_names):
  part=metadata[part_id]
  bm=bmesh.new();bm.from_mesh(mesh)
  bmesh.ops.delete(bm,geom=[v for v in bm.verts if not v.link_faces],context='VERTS')
- if part_id=='femur_distal':
-  bmesh.ops.bisect_plane(bm,geom=list(bm.verts)+list(bm.edges)+list(bm.faces),dist=.0001,plane_co=(0,0,590),plane_no=(0,0,1),clear_outer=True)
-  boundary=[e for e in bm.edges if e.is_boundary and all(abs(v.co.z-590)<.01 for v in e.verts)]
+ if part_id in ('femur_distal','humerus_distal'):
+  # Humerus cut at source Z 1233 mm, above the most proximal retained muscle.
+  cut=535 if forearm else 590
+  bmesh.ops.bisect_plane(bm,geom=list(bm.verts)+list(bm.edges)+list(bm.faces),dist=.0001,plane_co=(0,0,cut),plane_no=(0,0,1),clear_outer=True)
+  boundary=[e for e in bm.edges if e.is_boundary and all(abs(v.co.z-cut)<.01 for v in e.verts)]
   if boundary:
    cap=bmesh.ops.holes_fill(bm,edges=boundary,sides=0);cl=bm.loops.layers.float_color.get('Color')
    if cl:
@@ -172,10 +188,11 @@ for entry in supplements:
    allocation[owners[0]]+=1
  if sum(manifest[i]['polygons'] for i in ids)!=sum(allocation.values()):raise RuntimeError('Geometry cleanup changed partition face count: '+entry['id'])
  partition_audit[entry['id']]={'sourceFaces':expected,'allocation':allocation,'allFacesAssignedExactlyOnce':True}
-(ROOT/'public/models/partition-audit.json').write_text(json.dumps(partition_audit,indent=2))
+if not forearm:(ROOT/'public/models/partition-audit.json').write_text(json.dumps(partition_audit,indent=2))
 
 # Immutable accepted envelopes: tendon partitioning must not redefine compartments.
-for part_id,data in json.loads((ROOT/'assets/compartment-baseline.json').read_text()).items():
+envelopes={} if forearm else json.loads((ROOT/'assets/compartment-baseline.json').read_text())
+for part_id,data in envelopes.items():
  mesh=bpy.data.meshes.new(part_id+'_geometry');mesh.from_pydata(data['vertices'],[],data['faces'])
  attr=mesh.color_attributes.new(name='Color',type='FLOAT_COLOR',domain='CORNER')
  for value in attr.data:value.color=rgba('fascia')
@@ -185,7 +202,8 @@ if set(manifest)!=set(metadata):raise RuntimeError('Catalogue/export mismatch '+
 for obj in work.objects:obj.select_set(False)
 for obj in out.objects:obj.select_set(True);obj.hide_set(False);obj.hide_render=False
 bpy.context.view_layer.objects.active=next(iter(out.objects))
-target=ROOT/'public/models/right-lower-leg.glb';target.parent.mkdir(parents=True,exist_ok=True)
+target=ROOT/'public/models'/('right-forearm.glb' if forearm else 'right-lower-leg.glb');target.parent.mkdir(parents=True,exist_ok=True)
 bpy.ops.export_scene.gltf(filepath=str(target),export_format='GLB',use_selection=True,use_active_scene=True,export_extras=True,export_yup=True,export_apply=True,export_draco_mesh_compression_enable=True,export_draco_mesh_compression_level=6,export_draco_position_quantization=16,export_draco_normal_quantization=10,export_draco_color_quantization=10,export_materials='EXPORT',export_animations=False,export_cameras=False,export_lights=False)
-(ROOT/'public/models/manifest.json').write_text(json.dumps({'source':'Z-Anatomy','sourcePin':source_info,'license':'CC BY-SA 4.0','coordinates':'+X medial, +Y proximal, +Z anterior; millimetres','parts':manifest},indent=2))
+manifest_path=target.with_name('forearm-manifest.json' if forearm else 'manifest.json')
+manifest_path.write_text(json.dumps({'source':'Z-Anatomy','sourcePin':source_info,'license':'CC BY-SA 4.0','coordinates':'+X medial, +Y proximal, +Z anterior; millimetres','parts':manifest},indent=2))
 print(json.dumps({'exported':str(target),'bytes':target.stat().st_size,'parts':len(manifest),'polygons':sum(p['polygons'] for p in manifest.values())}))

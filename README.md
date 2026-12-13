@@ -1,6 +1,6 @@
-# CRUS — lower leg anatomy atlas
+# CRUS — lower leg and forearm anatomy atlas
 
-A static Vite + TypeScript + Three.js browser app for exploring the **right lower leg**, ankle and distal knee. Includes 94 individually selectable entries (including one explicitly disputed source entry), compartment layers, camera presets, three explode modes and 20 source-linked clinical cards.
+A static Vite + TypeScript + Three.js atlas with two separately loaded right-side models. Choose **Lower leg** (default, 94 entries and 20 clinical cards) or **Forearm** (54 entries) in the header. Both support search, layers, focus, isolation, clipping, camera presets and three explode modes. A model change opens its own URL with fresh viewer state.
 
 Public repository: [HolsteredSoul/crus-atlas](https://github.com/HolsteredSoul/crus-atlas). Original application code/scripts are MIT; anatomical derivatives remain CC BY-SA 4.0. See [LICENSE.md](LICENSE.md).
 
@@ -36,7 +36,24 @@ npm run preview
 
 Deploy the contents of `dist/` to a static host. No backend, API key, account or database is required by the application. The Google Fonts stylesheet is optional: local sans-serif fallbacks work without it. Draco decoders are bundled under `public/draco/`, not loaded from a CDN.
 
-## Explore
+## Explore the right forearm
+
+Select **Forearm** or open `?model=forearm` at the atlas root. Start with **Explore
+the radius**. Hide the muscle layer to compare the two forearm bones. Choose
+**Elbow**, **Wrist** or **Hand** for a close-up. The anterior and posterior
+muscle groups separate in opposite directions in Compartment mode. Each
+structure includes linked anatomy references and a model coverage note.
+
+The model includes 30 bone selections (radius, ulna, distal humerus and 27 hand
+bones), 20 muscles, the interosseous membrane, the annular ligament of the radius
+and both wrist retinacula. The membrane starts hidden. Tendon and cartilage
+regions remain coloured within their parent selections. The model omits
+intrinsic hand muscles, nerves, vessels, most ligaments and tendon sheaths.
+The forearm has no clinical overlays. The little-finger extensor has limited
+distal coverage and a material label on the ulnar wrist extensor is disputed.
+See the [delivery plan, reviews and limitations](docs/FOREARM-PLAN.md).
+
+## Explore the right lower leg
 
 - Left: search, expand systems/compartments, select individual parts, toggle eyes, solo a system or compartment, X-ray bones, fade others and restore the default layer state.
 - Centre: drag to orbit, right-drag to pan, wheel/pinch to zoom. Double-click a part to focus it. OrbitControls uses damping and allows inspection underneath the foot while keeping a small limit at each pole to avoid inversion.
@@ -73,9 +90,9 @@ The GLB is about 0.70 MB, with 130,758 exported pre-triangulation polygons. `man
 
 Third-party runtime components: Three.js (MIT), Lucide (ISC), GSAP (Standard No Charge licence linked by its package metadata), and Google Draco (Apache-2.0). Draco decoder files are copied from the installed Three.js distribution. See `THIRD_PARTY_NOTICES.md`.
 
-## Swap in one Draco GLB
+## Replace the lower leg GLB
 
-The interface and clinical data use `src/catalogue.ts` IDs, not display names or mesh ordering. The bundled model loads by default; an invalid replacement displays an error. There is no primitive fallback.
+The interface and clinical data use `src/catalogue.ts` IDs, not display names or mesh ordering. The bundled model loads by default. The optional `VITE_ATLAS_GLB_URL` override applies only to the leg. Each loader validates the selected catalogue and displays an error for incompatible files. There is no primitive fallback.
 
 1. Obtain a licensed right-leg model and document the source URL, creator, licence, modifications and required attribution. Do not assume an asset aggregator owns every uploaded mesh.
 2. Crop the femur below mid-femur, preserving the condyles and relevant origins. Keep the ankle and required insertion landmarks. Do not mirror a left leg without correcting metadata and geometry.
@@ -140,7 +157,8 @@ Primary/professional references (linked on the corresponding cards):
 
 ## Code map and validation
 
-- `src/catalogue.ts` — canonical metadata, attachments, functions and material colours.
+- `src/catalogue.ts` — leg catalogue, shared types and material colours.
+- `src/forearm.ts` and `assets/forearm.json` — forearm teaching catalogue and right-side source bindings.
 - `src/conditions.ts` — clinical cards, references, spatial markers and overlay colour language.
 - `src/model.ts` — source materials and validated GLB loading.
 - `src/layout.ts` — pure explode layout and non-overlapping inventory packing.
@@ -154,7 +172,7 @@ npm run build
 
 The Node suite checks real GLB Draco/colour/metadata, explicit membership, source bounds, rejected identity/provenance, clinical references and marker bounds, inventory separation, hierarchical weights, partition face conservation and pickable fascia/sheath opacity. It also checks explicit teaching-reference integrity and agreement between catalogue and exported teaching/coverage metadata. Actual test, build and browser results and their limits are recorded in the itemised and pillar reviews. This is not a complete accessibility or clinical validation audit. Representative-device frame-rate measurement remains unperformed. The build emits the standard warning for the approximately 533 kB minified Three.js chunk (135 kB gzip).
 
-## Rebuild the source asset
+## Rebuild the source assets
 
 Blender 5.2.1 LTS with its glTF/Draco exporter was used. Download the archive identified by `assets/source.json` and extract its stated member to `output/review/source/Z-Anatomy.blend`. The exporter verifies SHA-256 before importing. Source archives, dependencies and temporary outputs are ignored; selected review images and compact Blender libraries are committed. Scripts resolve the repository from their own file paths, or the optional `CRUS_ROOT` environment variable.
 
@@ -163,6 +181,24 @@ Prepare metadata in the project terminal:
 ```sh
 node --import tsx scripts/prepare-export.ts
 ```
+
+### Right forearm
+
+Use the same pinned source and metadata preparation above. Run these commands
+from the project root with Blender on the path (verified with Blender 5.3.0).
+Keep `-- forearm` at the end of each command. Omitting it selects the leg.
+
+```sh
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python scripts/build-atlas.py --python scripts/save-editable-assets.py -- forearm
+blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python scripts/verify-editable-assets.py -- forearm
+```
+
+Outputs are `public/models/right-forearm.glb`, `public/models/forearm-manifest.json`
+and `assets/generated/right-forearm.blend`. Use **File > Append > right-forearm.blend
+> Collection > Right forearm** in Blender and set the scene unit scale to 0.001.
+The active-scene export keeps the existing leg and its marker registration intact.
+
+### Right lower leg
 
 Open and run `scripts/build-atlas.py` in Blender's Text Editor. It creates a separate workshop/export collection and writes the matching GLB, manifest and partition audit. Reimports always use fresh upstream objects, so edits in the workshop cannot silently contaminate a rebuild. Run `scripts/save-editable-assets.py` to save the compact `assets/generated/crus-atlas.blend` library. Use **File > Append > crus-atlas.blend > Collection > Crus atlas** for editable source-derived meshes; covering layers are hidden initially. Set the destination scene unit scale to 0.001 for numeric millimetres. Keep future authored geometry in `assets/authored/`, which regeneration never overwrites.
 

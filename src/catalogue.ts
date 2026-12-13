@@ -1,7 +1,7 @@
 import supplements from '../assets/supplements.json';
 import tissuePalette from './tissue-palette.json';
 export type PartType = 'bone'|'cartilage'|'joint'|'muscle'|'tendon'|'ligament'|'fascia'|'nerve'|'vessel'|'bursa'|'retinaculum'|'skin'|'sheath';
-export type Compartment = 'anterior'|'lateral'|'superficial_posterior'|'deep_posterior'|'knee'|'ankle'|'foot'|'neurovascular'|'none';
+export type Compartment = 'anterior'|'lateral'|'superficial_posterior'|'deep_posterior'|'knee'|'ankle'|'foot'|'neurovascular'|'none'|'posterior'|'elbow'|'wrist'|'hand';
 export type Representation = 'source_mesh'|'source_partition'|'authored_reconstruction'|'derived_illustration';
 export interface Provenance { kind:Representation; source:string; references:string[]; review:string; }
 export interface Part {
@@ -11,7 +11,7 @@ export interface Part {
   attachments?: {origin: string; insertion: string}; action: string; description: string; wikiUrl?: string;
   teachingReferences?: {title:string;url:string}[]; coverage?:string;
 }
-export const compartmentNames: Record<Compartment,string> = {anterior:'Anterior',lateral:'Lateral',superficial_posterior:'Superficial posterior',deep_posterior:'Deep posterior',knee:'Knee',ankle:'Ankle',foot:'Foot',neurovascular:'Neurovascular',none:'Supporting structures'};
+export const compartmentNames: Record<Compartment,string> = {anterior:'Anterior',lateral:'Lateral',superficial_posterior:'Superficial posterior',deep_posterior:'Deep posterior',knee:'Knee',ankle:'Ankle',foot:'Foot',neurovascular:'Neurovascular',none:'Supporting structures',posterior:'Posterior',elbow:'Elbow',wrist:'Wrist',hand:'Hand'};
 export const typeNames: Record<PartType,string> = {bone:'Bones',cartilage:'Cartilage',joint:'Joints',muscle:'Muscles',tendon:'Tendons',ligament:'Ligaments',fascia:'Fascia & compartments',nerve:'Nerves',vessel:'Vessels',bursa:'Bursae',retinaculum:'Retinacula',skin:'Skin',sheath:'Tendon sheaths'};
 const p = (id:string,displayName:string,type:PartType,compartment:Compartment,origin:string,insertion:string,action:string,description='',latinName?:string):Part => ({id,displayName,type,compartment,laterality:'right',group:compartmentNames[compartment],parentGroup:typeNames[type],attachments:{origin,insertion},action,description:description || action,latinName,wikiUrl:`https://en.wikipedia.org/wiki/${encodeURIComponent(displayName.replaceAll(' ','_'))}`});
 export const catalogue: Part[] = [

@@ -6,12 +6,13 @@ import { OutlinePass } from 'three/addons/postprocessing/OutlinePass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import gsap from 'gsap';
 import { disposeModel, loadAtlasGLB } from './model';
-import { byId, partOpacity, hiddenByDefault, type Part } from './catalogue';
+import { catalogue, partOpacity, hiddenByDefault, type Part } from './catalogue';
 import { overlayColors, type Condition } from './conditions';
 import { explodeOffsets, type ExplodeMode, type LayoutItem } from './layout';
 
 export const presets=['Anterior','Posterior','Medial','Lateral','Knee plateau','Ankle mortise','Foot','Sole'] as const;
-export type Preset=typeof presets[number]|'Reset';
+export const forearmPresets=['Anterior','Posterior','Medial','Lateral','Elbow','Wrist','Hand'] as const;
+export type Preset=typeof presets[number]|typeof forearmPresets[number]|'Reset';
 interface Piece {mesh:THREE.Mesh<THREE.BufferGeometry,THREE.MeshStandardMaterial>;base:THREE.Vector3;size:THREE.Vector3;part:Part;}
 export class AtlasViewer {
  readonly scene=new THREE.Scene(); readonly camera=new THREE.PerspectiveCamera(34,1,1,16000);
@@ -24,10 +25,10 @@ export class AtlasViewer {
  private observer:ResizeObserver;private plane=new THREE.Plane(new THREE.Vector3(0,-1,0),600);private cutEnabled=false;
  private label:HTMLDivElement;private dead=false;private dirty=true;private lastFrame=0;private reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
  onSelect:(id:string|null)=>void=()=>{};onStatus:(message:string)=>void=()=>{};onModel:()=>void=()=>{};
- constructor(private host:HTMLElement){
+ constructor(private host:HTMLElement,private parts:readonly Part[]=catalogue,private isForearm=false){
   this.renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'});
   this.renderer.setPixelRatio(Math.min(devicePixelRatio,1.65));this.renderer.outputColorSpace=THREE.SRGBColorSpace;this.renderer.toneMapping=THREE.ACESFilmicToneMapping;this.renderer.toneMappingExposure=1.0;this.renderer.localClippingEnabled=true;
-  this.renderer.domElement.setAttribute('aria-label','Interactive 3D right lower leg. Use the structure tree for keyboard selection.');this.renderer.domElement.tabIndex=0;
+  this.renderer.domElement.setAttribute('aria-label',`Interactive 3D right ${isForearm?'forearm':'lower leg'}. Use the structure tree for keyboard selection.`);this.renderer.domElement.tabIndex=0;
   host.prepend(this.renderer.domElement);
   this.scene.add(new THREE.HemisphereLight(0xd3e4ea,0x28302a,1.5));
   const key=new THREE.DirectionalLight(0xffeee2,2.1);key.position.set(-180,480,370);this.scene.add(key);
@@ -52,10 +53,11 @@ export class AtlasViewer {
  }
  private replace(root:THREE.Group){
   this.scene.remove(this.root);disposeModel(this.root);this.root=root;this.scene.add(root);this.pieces.clear();
+  const byId=new Map(this.parts.map(p=>[p.id,p]));
   root.traverse(obj=>{if(obj instanceof THREE.Mesh){const mesh=obj as Piece['mesh'];mesh.geometry.computeBoundingBox();this.pieces.set(mesh.userData.id,{mesh,base:mesh.position.clone(),size:mesh.geometry.boundingBox!.getSize(new THREE.Vector3()),part:byId.get(mesh.userData.id)!});}});
   this.hidden=new Set([...this.pieces.values()].filter(p=>hiddenByDefault(p.part)).map(p=>p.part.id));this.apply();
  }
- async load(url:string){try{const root=await loadAtlasGLB(url);if(this.dead){disposeModel(root);return;}this.clearGroup(this.overlays);this.clearGroup(this.leaders);this.condition=null;this.conditionRevealed.clear();this.explodeAmount=0;this.selected=null;this.isolated=null;this.replace(root);this.preset('Reset');this.onModel();this.onStatus('Z-Anatomy model loaded');}catch(error){this.onStatus(`Model unavailable: ${error instanceof Error?error.message:'could not load the anatomical GLB'}`);}}
+ async load(url:string){try{const root=await loadAtlasGLB(url,this.parts);if(this.dead){disposeModel(root);return;}this.clearGroup(this.overlays);this.clearGroup(this.leaders);this.condition=null;this.conditionRevealed.clear();this.explodeAmount=0;this.selected=null;this.isolated=null;this.replace(root);this.preset('Reset');this.onModel();this.onStatus('Z-Anatomy model loaded');}catch(error){this.onStatus(`Model unavailable: ${error instanceof Error?error.message:'could not load the anatomical GLB'}`);}}
  private resize(){const {width,height}=this.host.getBoundingClientRect();if(width<1||height<1)return;this.camera.aspect=width/height;this.camera.updateProjectionMatrix();this.renderer.setSize(width,height);this.composer.setSize(width,height);this.dirty=true;}
  private hit(event:PointerEvent|MouseEvent){const r=this.renderer.domElement.getBoundingClientRect();this.pointer.set((event.clientX-r.left)/r.width*2-1,-(event.clientY-r.top)/r.height*2+1);this.raycaster.setFromCamera(this.pointer,this.camera);
   const selectable=[...this.pieces.values()].filter(p=>p.mesh.visible&&p.mesh.material.opacity>.15).map(p=>p.mesh);
@@ -79,10 +81,38 @@ export class AtlasViewer {
  setClip(enabled:boolean,height=300){this.cutEnabled=enabled;this.plane.constant=height;this.apply();this.overlays.traverse(o=>{if(o instanceof THREE.Mesh){o.material.clippingPlanes=enabled?[this.plane]:[];o.material.needsUpdate=true;}});}
  private travel(target:THREE.Vector3,position:THREE.Vector3,animate=true){const duration=animate&&!this.reduced?.75:0;gsap.to(this.controls.target,{x:target.x,y:target.y,z:target.z,duration,ease:'power2.inOut',overwrite:true,onUpdate:()=>this.dirty=true});gsap.to(this.camera.position,{x:position.x,y:position.y,z:position.z,duration,ease:'power2.inOut',overwrite:true,onUpdate:()=>this.dirty=true});this.dirty=true;}
  preset(name:Preset,animate=true){
+  const directions:Record<Preset,THREE.Vector3>={
+   Anterior:new THREE.Vector3(0,70,1050),Posterior:new THREE.Vector3(0,70,-1050),Medial:new THREE.Vector3(1050,70,0),Lateral:new THREE.Vector3(-1050,70,0),
+   'Knee plateau':new THREE.Vector3(0,230,180),'Ankle mortise':new THREE.Vector3(-60,50,330),Foot:new THREE.Vector3(-220,230,420),Sole:new THREE.Vector3(-30,-600,90),
+   Elbow:new THREE.Vector3(-1,.2,1),Wrist:new THREE.Vector3(-.25,.1,1),Hand:new THREE.Vector3(0,0,1),Reset:new THREE.Vector3(-540,145,1080)
+  };
+  const direction=directions[name];
+  if(this.isForearm&&this.pieces.size){
+   // Frame assembled anatomy, even while the pieces are moving back from an exploded view.
+   const box=new THREE.Box3();
+   if(name==='Elbow'){
+    const {base,size}=this.pieces.get('humerus_distal')!;
+    const joint=base.clone();joint.y-=size.y/2;
+    box.setFromCenterAndSize(joint,new THREE.Vector3(size.x+20,145,size.z+20));
+   }else{
+    for(const {base,size,part} of this.pieces.values()){
+     if(name==='Wrist'&&part.compartment!=='wrist')continue;
+     if(name==='Hand'&&part.compartment!=='hand'&&part.compartment!=='wrist')continue;
+     box.union(new THREE.Box3().setFromCenterAndSize(base,size));
+    }
+    if(name==='Wrist')box.expandByScalar(20);
+   }
+   const target=box.getCenter(new THREE.Vector3());
+   // Size the view in camera axes, allowing for perspective on the nearest face.
+   const view=new THREE.Matrix4().lookAt(direction,new THREE.Vector3(),this.camera.up).transpose();
+   const size=box.applyMatrix4(view).getSize(new THREE.Vector3());
+   const distance=size.z/2+Math.max(size.y,size.x/this.camera.aspect)*.62/Math.tan(THREE.MathUtils.degToRad(this.camera.fov/2));
+   this.travel(target,target.clone().add(direction.setLength(distance)),animate);
+   return;
+  }
   const footView=name==='Foot'||name==='Sole';
   const target=new THREE.Vector3(footView?-20:0,name==='Knee plateau'?425:name==='Ankle mortise'?75:footView?55:285,name==='Sole'?80:footView?100:0);
-  const directions:Record<Preset,THREE.Vector3>={Anterior:new THREE.Vector3(0,70,1050),Posterior:new THREE.Vector3(0,70,-1050),Medial:new THREE.Vector3(1050,70,0),Lateral:new THREE.Vector3(-1050,70,0),'Knee plateau':new THREE.Vector3(0,230,180),'Ankle mortise':new THREE.Vector3(-60,50,330),Foot:new THREE.Vector3(-220,230,420),Sole:new THREE.Vector3(-30,-600,90),Reset:new THREE.Vector3(-540,145,1080)};
-  const direction=directions[name].clone();if(['Anterior','Posterior','Medial','Lateral','Reset'].includes(name)){const fit=Math.max(1, .85/this.camera.aspect);direction.multiplyScalar(fit);}
+  if(['Anterior','Posterior','Medial','Lateral','Reset'].includes(name)){const fit=Math.max(1, .85/this.camera.aspect);direction.multiplyScalar(fit);}
   this.travel(target,target.clone().add(direction),animate);
  }
  focus(id?:string){

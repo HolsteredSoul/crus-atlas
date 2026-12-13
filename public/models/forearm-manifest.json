@@ -1,0 +1,1372 @@
+{
+  "source": "Z-Anatomy",
+  "sourcePin": {
+    "project": "Z-Anatomy",
+    "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+    "revision": "bb293be456f6d2245191f37752d14ec76894740d",
+    "revisionDate": "2024-06-07T14:53:15Z",
+    "archiveUrl": "https://github.com/Z-Anatomy/Models-of-human-anatomy/raw/bb293be456f6d2245191f37752d14ec76894740d/Z-Anatomy.zip",
+    "archiveMember": "Z-Anatomy/Startup.blend",
+    "retrieved": "2026-09-06",
+    "sha256": "9f08a17ea0115fed80b2a73ecdf0a1bc2ab2f6956f37c593ce23d513ea35afcd",
+    "license": "CC BY-SA 4.0"
+  },
+  "license": "CC BY-SA 4.0",
+  "coordinates": "+X medial, +Y proximal, +Z anterior; millimetres",
+  "parts": {
+    "radius": {
+      "sources": [
+        "Radius.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Radius.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 394,
+      "polygons": 719,
+      "min": [
+        -36.666934967041016,
+        158.3236541748047,
+        -41.94076919555664
+      ],
+      "max": [
+        25.123056411743164,
+        395.3313293457031,
+        26.730316162109375
+      ]
+    },
+    "ulna": {
+      "sources": [
+        "Ulna.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Ulna.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 454,
+      "polygons": 875,
+      "min": [
+        -3.630195140838623,
+        157.5802764892578,
+        -60.388031005859375
+      ],
+      "max": [
+        48.762794494628906,
+        413.0197448730469,
+        22.851459503173828
+      ]
+    },
+    "humerus_distal": {
+      "sources": [
+        "Humerus.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Humerus.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 1059,
+      "polygons": 2033,
+      "min": [
+        3.1672229766845703,
+        389.0224304199219,
+        -53.62620162963867
+      ],
+      "max": [
+        68.49986267089844,
+        535.0,
+        -19.92803955078125
+      ]
+    },
+    "scaphoid": {
+      "sources": [
+        "Scaphoid bone.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Scaphoid bone.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 197,
+      "polygons": 390,
+      "min": [
+        -30.088369369506836,
+        148.49986267089844,
+        10.125587463378906
+      ],
+      "max": [
+        -5.528781890869141,
+        164.70761108398438,
+        26.014148712158203
+      ]
+    },
+    "lunate": {
+      "sources": [
+        "Lunate bone.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Lunate bone.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 1046,
+      "polygons": 1044,
+      "min": [
+        -9.053621292114258,
+        149.78189086914062,
+        9.509373664855957
+      ],
+      "max": [
+        8.043478965759277,
+        162.5213165283203,
+        26.11616325378418
+      ]
+    },
+    "triquetrum": {
+      "sources": [
+        "Triquetrum bone.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Triquetrum bone.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 90,
+      "polygons": 176,
+      "min": [
+        1.207615852355957,
+        140.8751678466797,
+        13.432685852050781
+      ],
+      "max": [
+        12.308220863342285,
+        155.15232849121094,
+        29.362577438354492
+      ]
+    },
+    "pisiform": {
+      "sources": [
+        "Pisiform bone.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Pisiform bone.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 836,
+      "polygons": 834,
+      "min": [
+        3.9137561321258545,
+        141.77699279785156,
+        26.879344940185547
+      ],
+      "max": [
+        12.37706470489502,
+        153.86767578125,
+        37.29867172241211
+      ]
+    },
+    "trapezium": {
+      "sources": [
+        "Trapezium bone.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Trapezium bone.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 252,
+      "polygons": 500,
+      "min": [
+        -39.059078216552734,
+        137.67916870117188,
+        16.677717208862305
+      ],
+      "max": [
+        -21.387550354003906,
+        158.4766082763672,
+        34.202552795410156
+      ]
+    },
+    "trapezoid": {
+      "sources": [
+        "Trapezoid bone.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Trapezoid bone.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 184,
+      "polygons": 364,
+      "min": [
+        -30.371700286865234,
+        134.5560760498047,
+        12.277450561523438
+      ],
+      "max": [
+        -18.657480239868164,
+        147.69168090820312,
+        27.82203483581543
+      ]
+    },
+    "capitate": {
+      "sources": [
+        "Capitate bone.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Capitate bone.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 238,
+      "polygons": 470,
+      "min": [
+        -21.160398483276367,
+        133.87985229492188,
+        8.971390724182129
+      ],
+      "max": [
+        -4.548762321472168,
+        157.28970336914062,
+        26.944557189941406
+      ]
+    },
+    "hamate": {
+      "sources": [
+        "Hamate bone.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Hamate bone.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 270,
+      "polygons": 536,
+      "min": [
+        -8.333806037902832,
+        132.9404296875,
+        10.051164627075195
+      ],
+      "max": [
+        7.76549768447876,
+        153.14169311523438,
+        33.46100616455078
+      ]
+    },
+    "metacarpal_1": {
+      "sources": [
+        "First metacarpal bone.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "First metacarpal bone.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 343,
+      "polygons": 682,
+      "min": [
+        -67.84418487548828,
+        111.36669921875,
+        22.560606002807617
+      ],
+      "max": [
+        -29.180023193359375,
+        149.74571228027344,
+        54.04023361206055
+      ]
+    },
+    "metacarpal_2": {
+      "sources": [
+        "Second metacarpal bone.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Second metacarpal bone.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 384,
+      "polygons": 764,
+      "min": [
+        -50.35254669189453,
+        68.54672241210938,
+        15.932493209838867
+      ],
+      "max": [
+        -18.260334014892578,
+        139.07785034179688,
+        42.632442474365234
+      ]
+    },
+    "metacarpal_3": {
+      "sources": [
+        "Third metacarpal bone.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Third metacarpal bone.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 356,
+      "polygons": 708,
+      "min": [
+        -29.412242889404297,
+        70.58699035644531,
+        11.006231307983398
+      ],
+      "max": [
+        -8.62309741973877,
+        137.27529907226562,
+        42.72035598754883
+      ]
+    },
+    "metacarpal_4": {
+      "sources": [
+        "Fourth metacarpal bone.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Fourth metacarpal bone.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 323,
+      "polygons": 642,
+      "min": [
+        -10.272893905639648,
+        75.12361907958984,
+        14.743083953857422
+      ],
+      "max": [
+        2.817284107208252,
+        137.19244384765625,
+        41.8851432800293
+      ]
+    },
+    "metacarpal_5": {
+      "sources": [
+        "Fifth metacarpal bone.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Fifth metacarpal bone.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 258,
+      "polygons": 503,
+      "min": [
+        -1.4331083297729492,
+        82.12674713134766,
+        18.93842315673828
+      ],
+      "max": [
+        19.482027053833008,
+        139.08531188964844,
+        44.4462890625
+      ]
+    },
+    "finger_1_proximal": {
+      "sources": [
+        "Proximal phalanx of first finger of hand.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Proximal phalanx of first finger of hand.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 166,
+      "polygons": 328,
+      "min": [
+        -77.28842163085938,
+        85.9407958984375,
+        42.339759826660156
+      ],
+      "max": [
+        -56.36087417602539,
+        118.47718048095703,
+        65.36842346191406
+      ]
+    },
+    "finger_1_distal": {
+      "sources": [
+        "Distal phalanx of first finger of hand.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Distal phalanx of first finger of hand.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 113,
+      "polygons": 222,
+      "min": [
+        -82.62458801269531,
+        68.85613250732422,
+        57.37582778930664
+      ],
+      "max": [
+        -68.61296844482422,
+        92.98493194580078,
+        74.13418579101562
+      ]
+    },
+    "finger_2_proximal": {
+      "sources": [
+        "Proximal phalanx of second finger of hand.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Proximal phalanx of second finger of hand.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 209,
+      "polygons": 414,
+      "min": [
+        -60.72089385986328,
+        34.38593292236328,
+        33.4655647277832
+      ],
+      "max": [
+        -37.97319793701172,
+        73.29590606689453,
+        57.17704391479492
+      ]
+    },
+    "finger_2_middle": {
+      "sources": [
+        "Middle phalanx of second finger of hand.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Middle phalanx of second finger of hand.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 159,
+      "polygons": 314,
+      "min": [
+        -67.17530059814453,
+        19.06700325012207,
+        51.22669219970703
+      ],
+      "max": [
+        -52.04597473144531,
+        40.3829345703125,
+        72.8484115600586
+      ]
+    },
+    "finger_2_distal": {
+      "sources": [
+        "Distal phalanx of second finger of hand.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Distal phalanx of second finger of hand.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 127,
+      "polygons": 250,
+      "min": [
+        -69.57418060302734,
+        9.790851593017578,
+        70.28477478027344
+      ],
+      "max": [
+        -59.13776397705078,
+        24.090721130371094,
+        87.93048095703125
+      ]
+    },
+    "finger_3_proximal": {
+      "sources": [
+        "Proximal phalanx of third finger of hand.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Proximal phalanx of third finger of hand.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 222,
+      "polygons": 439,
+      "min": [
+        -34.610870361328125,
+        32.84849166870117,
+        34.58346939086914
+      ],
+      "max": [
+        -15.655343055725098,
+        74.99696350097656,
+        64.75221252441406
+      ]
+    },
+    "finger_3_middle": {
+      "sources": [
+        "Middle phalanx of third finger of hand.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Middle phalanx of third finger of hand.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 182,
+      "polygons": 360,
+      "min": [
+        -37.47734832763672,
+        10.251773834228516,
+        58.01948928833008
+      ],
+      "max": [
+        -23.259136199951172,
+        36.51060104370117,
+        81.83427429199219
+      ]
+    },
+    "finger_3_distal": {
+      "sources": [
+        "Distal phalanx of third finger of hand.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Distal phalanx of third finger of hand.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 98,
+      "polygons": 192,
+      "min": [
+        -38.111244201660156,
+        0.6861228942871094,
+        79.13007354736328
+      ],
+      "max": [
+        -28.249208450317383,
+        14.594449996948242,
+        97.03092193603516
+      ]
+    },
+    "finger_4_proximal": {
+      "sources": [
+        "Proximal phalanx of fourth finger of hand.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Proximal phalanx of fourth finger of hand.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 186,
+      "polygons": 368,
+      "min": [
+        -10.169957160949707,
+        38.689090728759766,
+        35.10085678100586
+      ],
+      "max": [
+        3.779660701751709,
+        79.12171936035156,
+        62.374114990234375
+      ]
+    },
+    "finger_4_middle": {
+      "sources": [
+        "Middle phalanx of fourth finger of hand.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Middle phalanx of fourth finger of hand.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 225,
+      "polygons": 446,
+      "min": [
+        -11.073176383972168,
+        17.859054565429688,
+        56.63780212402344
+      ],
+      "max": [
+        1.4901716709136963,
+        42.699649810791016,
+        81.69010925292969
+      ]
+    },
+    "finger_4_distal": {
+      "sources": [
+        "Distal phalanx of fourth finger of hand.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Distal phalanx of fourth finger of hand.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 69,
+      "polygons": 134,
+      "min": [
+        -9.946142196655273,
+        12.760235786437988,
+        79.66981506347656
+      ],
+      "max": [
+        -1.3382177352905273,
+        22.36713409423828,
+        95.84969329833984
+      ]
+    },
+    "finger_5_proximal": {
+      "sources": [
+        "Proximal phalanx of fifth finger of hand.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Proximal phalanx of fifth finger of hand.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 282,
+      "polygons": 560,
+      "min": [
+        7.78540563583374,
+        52.53841018676758,
+        38.21039962768555
+      ],
+      "max": [
+        22.623414993286133,
+        86.34437561035156,
+        59.8465690612793
+      ]
+    },
+    "finger_5_middle": {
+      "sources": [
+        "Middle phalanx of fifth finger of hand.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Middle phalanx of fifth finger of hand.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 148,
+      "polygons": 292,
+      "min": [
+        13.87247085571289,
+        36.19487380981445,
+        54.928382873535156
+      ],
+      "max": [
+        25.924484252929688,
+        56.647193908691406,
+        72.21357727050781
+      ]
+    },
+    "finger_5_distal": {
+      "sources": [
+        "Distal phalanx of fifth finger of hand.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Distal phalanx of fifth finger of hand.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 98,
+      "polygons": 192,
+      "min": [
+        17.332340240478516,
+        24.95093536376953,
+        68.76537322998047
+      ],
+      "max": [
+        25.91451644897461,
+        38.08338928222656,
+        83.56413269042969
+      ]
+    },
+    "pronator_teres": {
+      "sources": [
+        "Superficial head of pronator teres.r",
+        "Deep head of pronator teres.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Superficial head of pronator teres.r + Deep head of pronator teres.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 1832,
+      "polygons": 3660,
+      "min": [
+        -13.811056137084961,
+        275.9322509765625,
+        -35.01751708984375
+      ],
+      "max": [
+        58.36295700073242,
+        426.55047607421875,
+        1.0553542375564575
+      ]
+    },
+    "flexor_carpi_radialis": {
+      "sources": [
+        "Flexor carpi radialis.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Flexor carpi radialis.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 835,
+      "polygons": 1666,
+      "min": [
+        -29.04183006286621,
+        132.4674072265625,
+        -31.554733276367188
+      ],
+      "max": [
+        61.59025192260742,
+        418.30462646484375,
+        36.07144546508789
+      ]
+    },
+    "palmaris_longus": {
+      "sources": [
+        "Palmaris longus muscle.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Palmaris longus muscle.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 2177,
+      "polygons": 4374,
+      "min": [
+        -48.168575286865234,
+        83.2718734741211,
+        -30.955904006958008
+      ],
+      "max": [
+        67.00801086425781,
+        414.609619140625,
+        49.638587951660156
+      ]
+    },
+    "flexor_carpi_ulnaris": {
+      "sources": [
+        "Humeral head of flexor carpi ulnaris.r",
+        "Ulnar head of flexor carpi ulnaris.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Humeral head of flexor carpi ulnaris.r + Ulnar head of flexor carpi ulnaris.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 2679,
+      "polygons": 5378,
+      "min": [
+        -2.573225975036621,
+        133.2612762451172,
+        -55.9370002746582
+      ],
+      "max": [
+        68.42266845703125,
+        408.9673156738281,
+        36.21315383911133
+      ]
+    },
+    "flexor_digitorum_superficialis": {
+      "sources": [
+        "Humero-ulnar head of flexor digitorum superficialis.r",
+        "Radial head of flexor digitorum superficialis.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Humero-ulnar head of flexor digitorum superficialis.r + Radial head of flexor digitorum superficialis.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 7041,
+      "polygons": 14074,
+      "min": [
+        -63.9759635925293,
+        24.1092586517334,
+        -35.11836624145508
+      ],
+      "max": [
+        68.03528594970703,
+        413.8564453125,
+        68.62360382080078
+      ]
+    },
+    "flexor_digitorum_profundus": {
+      "sources": [
+        "Flexor digitorum profundus.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Flexor digitorum profundus.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 3559,
+      "polygons": 7110,
+      "min": [
+        -64.98295593261719,
+        13.497486114501953,
+        -33.955265045166016
+      ],
+      "max": [
+        41.476261138916016,
+        378.498046875,
+        88.11619567871094
+      ]
+    },
+    "flexor_pollicis_longus": {
+      "sources": [
+        "Flexor pollicis longus.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Flexor pollicis longus.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 833,
+      "polygons": 1666,
+      "min": [
+        -72.36692810058594,
+        85.635498046875,
+        -14.404706001281738
+      ],
+      "max": [
+        5.685608386993408,
+        323.7679748535156,
+        66.42306518554688
+      ]
+    },
+    "pronator_quadratus": {
+      "sources": [
+        "Pronator quadratus.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Pronator quadratus.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 512,
+      "polygons": 1020,
+      "min": [
+        -28.717491149902344,
+        173.1096649169922,
+        0.6968472003936768
+      ],
+      "max": [
+        17.925153732299805,
+        225.24913024902344,
+        25.373109817504883
+      ]
+    },
+    "brachioradialis": {
+      "sources": [
+        "Brachioradialis muscle.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Brachioradialis muscle.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 3658,
+      "polygons": 7312,
+      "min": [
+        -37.79787063598633,
+        162.40240478515625,
+        -47.272647857666016
+      ],
+      "max": [
+        37.01747512817383,
+        511.4767150878906,
+        22.080974578857422
+      ]
+    },
+    "extensor_carpi_radialis_longus": {
+      "sources": [
+        "Extensor carpi radialis longus.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Extensor carpi radialis longus.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 1857,
+      "polygons": 3705,
+      "min": [
+        -35.00703430175781,
+        130.83572387695312,
+        -50.20319747924805
+      ],
+      "max": [
+        24.732704162597656,
+        463.96142578125,
+        20.04574203491211
+      ]
+    },
+    "extensor_carpi_radialis_brevis": {
+      "sources": [
+        "Extensor carpi radialis brevis.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Extensor carpi radialis brevis.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 1573,
+      "polygons": 3142,
+      "min": [
+        -29.721323013305664,
+        127.66249084472656,
+        -53.13890075683594
+      ],
+      "max": [
+        16.115005493164062,
+        440.34918212890625,
+        14.770763397216797
+      ]
+    },
+    "extensor_digitorum": {
+      "sources": [
+        "Extensor digitorum.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Extensor digitorum.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 3201,
+      "polygons": 6410,
+      "min": [
+        -63.059898376464844,
+        26.391996383666992,
+        -58.261112213134766
+      ],
+      "max": [
+        22.196407318115234,
+        420.9868469238281,
+        62.72813034057617
+      ]
+    },
+    "extensor_digiti_minimi": {
+      "sources": [
+        "Extensor digiti minimi.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Extensor digiti minimi.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 1078,
+      "polygons": 2152,
+      "min": [
+        0.7871348857879639,
+        74.45962524414062,
+        -49.44989776611328
+      ],
+      "max": [
+        17.593111038208008,
+        410.35467529296875,
+        43.10736083984375
+      ]
+    },
+    "extensor_carpi_ulnaris": {
+      "sources": [
+        "Humeral head of extensor carpi ulnaris.r",
+        "Ulnar head of extensor carpi ulnaris.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Humeral head of extensor carpi ulnaris.r + Ulnar head of extensor carpi ulnaris.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 703,
+      "polygons": 1412,
+      "min": [
+        7.044400691986084,
+        131.3285369873047,
+        -59.5843505859375
+      ],
+      "max": [
+        31.69324493408203,
+        432.4436950683594,
+        24.785354614257812
+      ]
+    },
+    "anconeus": {
+      "sources": [
+        "Anconeus muscle.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Anconeus muscle.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 723,
+      "polygons": 1442,
+      "min": [
+        15.069287300109863,
+        317.1993103027344,
+        -61.82540512084961
+      ],
+      "max": [
+        38.86876678466797,
+        421.8282165527344,
+        -35.6192741394043
+      ]
+    },
+    "supinator": {
+      "sources": [
+        "Supinator.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Supinator.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 1379,
+      "polygons": 2754,
+      "min": [
+        -10.462258338928223,
+        289.33477783203125,
+        -46.99037170410156
+      ],
+      "max": [
+        22.43822479248047,
+        417.2850341796875,
+        -11.380721092224121
+      ]
+    },
+    "abductor_pollicis_longus": {
+      "sources": [
+        "Abductor pollicis longus.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Abductor pollicis longus.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 1233,
+      "polygons": 2462,
+      "min": [
+        -46.98378372192383,
+        140.94253540039062,
+        -32.60539245605469
+      ],
+      "max": [
+        17.060380935668945,
+        328.74603271484375,
+        31.212247848510742
+      ]
+    },
+    "extensor_pollicis_brevis": {
+      "sources": [
+        "Extensor pollicis brevis.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Extensor pollicis brevis.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 590,
+      "polygons": 1173,
+      "min": [
+        -69.65086364746094,
+        109.4315185546875,
+        -11.017831802368164
+      ],
+      "max": [
+        9.357731819152832,
+        249.75033569335938,
+        47.603363037109375
+      ]
+    },
+    "extensor_pollicis_longus": {
+      "sources": [
+        "Extensor pollicis longus.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Extensor pollicis longus.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 803,
+      "polygons": 1602,
+      "min": [
+        -78.02459716796875,
+        83.19474792480469,
+        -26.7938289642334
+      ],
+      "max": [
+        20.226564407348633,
+        292.3318786621094,
+        63.83795928955078
+      ]
+    },
+    "extensor_indicis": {
+      "sources": [
+        "Extensor indicis.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Extensor indicis.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 573,
+      "polygons": 1142,
+      "min": [
+        -65.75048065185547,
+        16.878677368164062,
+        -6.712599754333496
+      ],
+      "max": [
+        14.954383850097656,
+        222.9242401123047,
+        74.36979675292969
+      ]
+    },
+    "forearm_interosseous_membrane": {
+      "sources": [
+        "Interosseous membrane of forearm.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Interosseous membrane of forearm.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 1385,
+      "polygons": 2766,
+      "min": [
+        -6.91488790512085,
+        174.57254028320312,
+        -32.485897064208984
+      ],
+      "max": [
+        15.55595874786377,
+        336.0490417480469,
+        17.249019622802734
+      ]
+    },
+    "annular_ligament": {
+      "sources": [
+        "Annular ligament of radius.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Annular ligament of radius.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 190,
+      "polygons": 188,
+      "min": [
+        1.772191047668457,
+        374.31353759765625,
+        -42.03291702270508
+      ],
+      "max": [
+        26.741724014282227,
+        391.5805358886719,
+        -19.953142166137695
+      ]
+    },
+    "flexor_retinaculum": {
+      "sources": [
+        "Flexor retinaculum of wrist.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Flexor retinaculum of wrist.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 264,
+      "polygons": 273,
+      "min": [
+        -41.94924545288086,
+        139.31210327148438,
+        6.46019983291626
+      ],
+      "max": [
+        18.430795669555664,
+        180.44175720214844,
+        40.77250289916992
+      ]
+    },
+    "extensor_retinaculum": {
+      "sources": [
+        "Extensor retinaculum of wrist.r"
+      ],
+      "provenance": {
+        "kind": "source_mesh",
+        "source": "Extensor retinaculum of wrist.r",
+        "references": [
+          "https://github.com/Z-Anatomy/Models-of-human-anatomy"
+        ],
+        "review": "Z-Anatomy / BodyParts3D \u00b7 Independent anatomical validation pending."
+      },
+      "vertices": 186,
+      "polygons": 194,
+      "min": [
+        -41.970375061035156,
+        138.83985900878906,
+        -4.394511699676514
+      ],
+      "max": [
+        15.666436195373535,
+        178.8415985107422,
+        18.767087936401367
+      ]
+    }
+  }
+}

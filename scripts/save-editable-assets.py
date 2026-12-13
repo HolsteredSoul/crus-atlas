@@ -1,14 +1,19 @@
 """Save compact editable libraries; never save the downloaded whole-body workshop.
 Run after build-atlas.py (and optionally inspect-ligament-candidates.py).
 """
-import bpy, os, json
+import bpy, os, json, sys
 from pathlib import Path
 root=Path(os.environ.get('CRUS_ROOT',str(Path(__file__).resolve().parent.parent)))
-metadata={p['id']:p for p in json.loads((root/'output/review/catalogue.json').read_text(encoding='utf-8-sig'))}
-for source,relative in [('CRUS_Export','assets/generated/crus-atlas.blend'),('CRUS_Candidates','assets/review/ligament-candidates.blend')]:
+forearm='--' in sys.argv and sys.argv[sys.argv.index('--')+1:]==['forearm']
+catalogue_file='forearm.json' if forearm else 'catalogue.json'
+metadata={p['id']:p for p in json.loads((root/'output/review'/catalogue_file).read_text(encoding='utf-8-sig'))}
+libraries=[('Forearm_Export','assets/generated/right-forearm.blend','Right forearm')] if forearm else [
+ ('CRUS_Export','assets/generated/crus-atlas.blend','Crus atlas'),
+ ('CRUS_Candidates','assets/review/ligament-candidates.blend','Unaccepted ligament candidates')]
+for source,relative,name in libraries:
  if source not in bpy.data.collections:continue
  # Collection-only libraries avoid a Blender 5.2 scene-copy crash in libraries.write.
- library=bpy.data.collections.new('Crus atlas' if source=='CRUS_Export' else 'Unaccepted ligament candidates')
+ library=bpy.data.collections.new(name)
  library['coordinates']='Blender Z proximal, -Y anterior, X medial; numeric millimetres; use scene unit scale .001'
  library['license']='Z-Anatomy derivative CC BY-SA 4.0; see repository attribution'
  groups={}
