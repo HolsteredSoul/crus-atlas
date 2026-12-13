@@ -1,7 +1,7 @@
 # CRUS
 
 ## Mission
-Build a static, interactive educational atlas of the right lower leg, ankle and distal knee, with searchable anatomy layers and clinical landmarks. The app is not a medical device or diagnostic/surgical tool.
+Build a static, interactive educational atlas with separate right lower leg and right forearm models. Both have searchable anatomy layers. The leg includes clinical landmarks. The app is not a medical device or diagnostic/surgical tool.
 
 ## Definition of done
 The requested structures are independently selectable under a stable metadata contract; layer controls, focus/presets, three explode modes and all requested clinical topics are implemented. A runnable Vite app, catalogue, conditions, model attribution and GLB replacement instructions are delivered. The user rejected the initial procedural stand-in; acceptance now requires source-derived anatomy and visual review.
@@ -14,9 +14,9 @@ The requested structures are independently selectable under a stable metadata co
 
 ## Status — where we are
 - **Phase:** 2 — Supplemented source atlas delivered; explicit anatomical gaps remain.
-- **Last done:** On 2026-12-13, published the existing atlas to the owner-only CRUS ChatGPT Site as version 1 (Site source bd0bc15). GitHub Pages remains public and unchanged. All 11 tests and the production build passed. The 3D model rendered in local preview. Sites confirmed publication and owner-only access, and the live URL required sign-in. The signed-in live view was not checked. See docs/pillars/BATCH3-ACCEPTANCE.md for the previous mobile and anatomy checks.
-- **Next action:** User review of the private Site while signed in. Pause before another refinement or anatomy candidate. Existing accessibility/lifecycle, physical-device, representative-performance and independent anatomical validation work remains open. Plantar-interossei and FHB revival requirements are recorded in memory/rejected-approaches.md. Neither is an accepted model addition.
-- **Synced to:** 29fa362 — source used for the private deployment, including the mobile navigation changes in c1dd0e6.
+- **Last done:** On 2026-12-13, added a separate 54-entry right forearm at `?model=forearm`, preserving the default 94-entry leg, its geometry checksum and 20 clinical cards. Verified the Blender collection, 14 tests, production builds and desktop/mobile browser flows. See [the session plan and evidence](docs/FOREARM-PLAN.md). Local only. GitHub Pages and the owner-only CRUS Site v1 (Site source bd0bc15) still serve the prior release.
+- **Next action:** User visual review of the local forearm. Pause before further work or publishing. The signed-in review of the private Site, physical-device testing, accessibility/lifecycle, performance and independent anatomical validation remain open. The plantar-interossei and FHB exclusions still apply.
+- **Synced to:** f541bb6 — separate right forearm model and atlas selector.
 
 ## Slips
 - Treated procedural fallback permission as acceptable final anatomical quality; pursued publishing before visually verifying the model. User screenshots exposed the failure.
@@ -25,7 +25,7 @@ The requested structures are independently selectable under a stable metadata co
 - Initially stopped at pillar-session setup; the user clarified that PM must actively monitor, share working tooling and direct progress. Applied that workflow through the first verified batch.
 
 ## Stack
-Vite 7, strict TypeScript, Three.js 0.180+, GLTFLoader/DRACOLoader, OrbitControls, GSAP, Lucide and a custom semantic HTML/CSS tree. Static app with bundled source-derived Draco GLB; no primitive fallback. No framework or server needed.
+Vite 7, strict TypeScript, Three.js 0.180+, GLTFLoader/DRACOLoader, OrbitControls, GSAP, Lucide and a custom semantic HTML/CSS tree. Static app with two source-derived Draco GLBs loaded individually. No primitive fallback, framework or backend.
 
 ## Roadmap
 - [x] **Phase 0 — Feasibility.** Dependencies obtainable; real GLB missing, explicitly authorized procedural fallback used.
